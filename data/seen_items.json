@@ -1239,10 +1239,18 @@
     "5d6a08a116f503687e4e3e5b7dedcbac4a5f71dbab3b25d6bb2fa5a6a99c2ee6",
     "439d2d91ec3d283c72944f21fbbd090f28d43decaf3ab1daf46dee91f7178f19",
     "4e5705259cc8db80da06b859bebf7554c2f63de016b62d079d0f0cb2590b6f89",
-    "1662c9bdc4c374d0b012568457d818ae0e820716ad205447298ec07084e66d90"
+    "1662c9bdc4c374d0b012568457d818ae0e820716ad205447298ec07084e66d90",
+    "c8e6e976f1ef8e175738b9fb518819f92ddf8a139cbfe97a30e3037bd78d4a71",
+    "64ca4b4afda6382b51984c0cf039af691210bcf53cf13af2853c1f8badf503e1",
+    "327c1a869313cc410cdb6219af8261f78d66061ddfe95110c8df6600501a1d0b",
+    "e19e388eaa5af83358e52bfca7544d15ef3fa8b97be88a00aa49a3a1bc51fb22",
+    "bcb1e7420892d88667ae87c71b3eaa8b8b776ce53cd94b6013cc6722bd5659a9",
+    "b21d9794577f4ea3f69a9b62e81fee0ecade6523f2886da9adcac983933c2c7c",
+    "960823b8507ea7f1931d0d8f12c46531b02943c858f835477b18d1b203d3c91d",
+    "418aaeaaee0ab5010fac70b3f19173a8155df62208292b0fe2648705fe41697a"
   ],
   "snapshots": {
-    "https://nta.ac.in": "81ff5f246860dd8152fe0beb5f1161f745be6feda6dc2997e38cfe67d7ed9229",
+    "https://nta.ac.in": "c8e6e976f1ef8e175738b9fb518819f92ddf8a139cbfe97a30e3037bd78d4a71",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1390,14 +1398,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "b19994679bd996d946962d06b16a36cad55507c62243f2c2a012381048258beb",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "64ca4b4afda6382b51984c0cf039af691210bcf53cf13af2853c1f8badf503e1",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "439d2d91ec3d283c72944f21fbbd090f28d43decaf3ab1daf46dee91f7178f19",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "4e5705259cc8db80da06b859bebf7554c2f63de016b62d079d0f0cb2590b6f89",
-    "https://www.csir.res.in/hi/career-opportunities": "1662c9bdc4c374d0b012568457d818ae0e820716ad205447298ec07084e66d90",
-    "https://www.csir.res.in/hi/notification": "61a27b2111c6decde909fe42c20038046a46f54f335529b92232c6869ae68e36",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "e19e388eaa5af83358e52bfca7544d15ef3fa8b97be88a00aa49a3a1bc51fb22",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "bcb1e7420892d88667ae87c71b3eaa8b8b776ce53cd94b6013cc6722bd5659a9",
+    "https://www.csir.res.in/hi/career-opportunities": "b21d9794577f4ea3f69a9b62e81fee0ecade6523f2886da9adcac983933c2c7c",
+    "https://www.csir.res.in/hi/notification": "960823b8507ea7f1931d0d8f12c46531b02943c858f835477b18d1b203d3c91d",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "34de89c80a2e051fcd8521696f47b70ccd035f7053753555a84ebe415186c9fd",
     "https://www.icmr.gov.in/career-results": "940ebf8d1f11d345014236624b1169fa4220975da1a1ac9fac3ca682c79bb102",
@@ -1528,11 +1536,11 @@
     "https://www.keralapsc.gov.in/index.php/question-paper-descriptive-exam": "03c27b9f25363c3a73f1204cb1fe3245d14c798eeac4fb191c540340819991f2",
     "https://www.keralapsc.gov.in/index.php/notifications": "d7d7e3dea6dc6e99a26643b32b09d828de869574fa20a0949f770f9a5b5434a2",
     "https://www.ugc.gov.in/recruitment": "d934af49191a9d6295686a66dbbece9a258bc5543c0a16262b358626c14a051d",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "5d6a08a116f503687e4e3e5b7dedcbac4a5f71dbab3b25d6bb2fa5a6a99c2ee6",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "327c1a869313cc410cdb6219af8261f78d66061ddfe95110c8df6600501a1d0b",
     "https://www.ugc.gov.in/pdfnews/9707555_Kashi-Tamil-Sangamam-KTS.pdf": "8e62c6a730a1e2705a5918f12c74a46e551697b278e30fa5a97fca7205925004",
     "https://www.icmr.gov.in/icmrobject/uploads/Events/1794455805_srma_workshopflyer_f.pdf": "557a12ba280ca3c4ae0e19c81f5675b49e0daade523bf8e13863cd38cba5045c",
     "https://www.ibps.in/index.php/careers": "d51626015fb6a4ff1b31d1a2e5483beb31d4cf63a2e933e7952785a711662291",
-    "https://www.ibps.in/index.php/rural-bank-xv": "740bbe620491ecebd57460d364cc64e6591b65e535982457a38da86fe47416a2",
+    "https://www.ibps.in/index.php/rural-bank-xv": "418aaeaaee0ab5010fac70b3f19173a8155df62208292b0fe2648705fe41697a",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf": "9379acfcad5750585ead182b5b0660fde89b324a8a2fa79dce9a9a9e69f73ebe",
     "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf": "2293242c12b406cdee2e6c47693048a77bfdb2980606cf8a3e66e7e3d72154bd",
@@ -3680,13 +3688,13 @@
       "updated_at": "2026-11-27T21:36:51.607406+00:00"
     },
     "8f1ea1de02a5d43a1a29ae7663d0e2d46bf523ced87e1d719ca106a6eb975f27": {
-      "id": "fe1cff44df8c9239",
+      "id": "54e07fea9bd2dfcf",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
-        "post_category": "vacancy",
-        "event_type": null,
-        "event_evidence": null,
+        "post_category": null,
+        "event_type": "vacancy",
+        "event_evidence": "सीएसआईआर-नेशनल केमिकल लेबोरेटरी (सीएसआईआर-एनसीएल), पुणे में डायरेक्टर के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
         "exam_name": "CSIR NCL Pune Director Recruitment 2026",
         "cycle_label": "2026",
         "related_exams": [],
@@ -3697,7 +3705,7 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-नेशनल केमिकल लेबोरेटरी (सीएसआईआर-एनसीएल), पुणे में डायरेक्टर के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
-        "notice_type": "Vacancy Advertisement",
+        "notice_type": "Recruitment Notice",
         "post_title": "CSIR NCL Pune Director Recruitment 2026",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
@@ -3712,16 +3720,16 @@
         "application_fee": null,
         "selection_process": null,
         "official_notification_url": null,
-        "application_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara",
+        "application_url": null,
         "important_dates": [
           "Application deadline: 2026-11-30"
         ],
-        "summary": "The Council of Scientific & Industrial Research has published an advertisement for recruitment to the post of Director at CSIR-National Chemical Laboratory (CSIR-NCL), Pune. Eligible candidates can submit their applications until November 30, 2026.",
+        "summary": "The Council of Scientific and Industrial Research (CSIR) has released an advertisement for the post of Director at CSIR-National Chemical Laboratory (CSIR-NCL), Pune. Interested candidates must submit their applications by November 30, 2026.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.6-flash"
+        "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-11-03T10:06:51.224163+00:00"
+      "updated_at": "2026-11-28T20:41:20.110617+00:00"
     },
     "738528aae8ba822240f06879f184c35f131a49522d27e62f3149c8ceec6fea8c": {
       "id": "b137fe89a3fe01b4",
@@ -8163,15 +8171,15 @@
       "updated_at": "2026-11-27T21:36:09.952444+00:00"
     },
     "aed1b67623df7fa0cc6e0cb78ee82cf36d44c472fb38f8ed2a67e7324eea96dd": {
-      "id": "86bcbabc79d54fdb",
+      "id": "7acd5b8327bde3e4",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
-        "post_category": "vacancy",
-        "event_type": "walk_in_interview",
-        "event_evidence": "सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति - प्रोजेक्ट 'सीएसआईआर जिज्ञासा: आर&डी आउटरीच और इनोवेशन के लिए वैज्ञानिकों और स्कूली छात्रों को जोड़ना' (HCP002601) के अंतर्गत (वॉक-इन इंटरव्यू 30/11/2026)",
-        "exam_name": "CSIR-HRDG Project Staff Recruitment (CSIR Jigyasa HCP002601)",
-        "cycle_label": null,
+        "post_category": "interview_schedule",
+        "event_type": "interview_schedule",
+        "event_evidence": "वॉक-इन इंटरव्यू 30/11/2026",
+        "exam_name": "CSIR-HRDG Project Staff Recruitment 2026 (Project Jigyasa HCP002601)",
+        "cycle_label": "2026",
         "related_exams": [],
         "result_url": null,
         "result_declared": false,
@@ -8180,11 +8188,11 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति",
-        "notice_type": "vacancy",
-        "post_title": "CSIR HRDG Project Staff Walk-in Interview 2026",
+        "notice_type": "Interview Schedule",
+        "post_title": "CSIR-HRDG Project Staff Walk-in Interview 2026",
         "organisation": "CSIR-HRDG",
         "post_names": [
-          "Project Personnel"
+          "Project Staff"
         ],
         "advertisement_number": "HCP002601",
         "vacancy_count": null,
@@ -8194,17 +8202,19 @@
         "application_end_date": null,
         "application_fee": null,
         "selection_process": "Walk-in Interview",
-        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu",
+        "official_notification_url": null,
         "application_url": null,
         "important_dates": [
           "2026-11-30: Walk-in Interview"
         ],
-        "summary": "CSIR-HRDG, New Delhi has announced a walk-in interview for recruiting project personnel under the 'CSIR Jigyasa' project (HCP002601). The walk-in interview is scheduled to take place on 30 November 2026.",
-        "uncertainties": [],
+        "summary": "CSIR-HRDG has notified a walk-in interview for the recruitment of project personnel under the CSIR Jigyasa project (HCP002601). The interview is scheduled to take place on November 30, 2026.",
+        "uncertainties": [
+          "Detailed vacancy counts and qualification requirements are contained in the linked PDF document not fully expanded in the notice text."
+        ],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-11-19T21:11:50.211823+00:00"
+      "updated_at": "2026-11-28T20:38:15.029158+00:00"
     },
     "ce96821306061f7449608f773c6e8145e83228a96467b5fc44aec62dabafc81f": {
       "id": "e9d8fab6d96f75d3",
@@ -8447,27 +8457,27 @@
       "updated_at": "2026-11-13T20:16:42.390418+00:00"
     },
     "e5ec5bd26448cebb64ba27bcdfa918214da5ff1bfc0f12e8f3b4f9255b1a1a62": {
-      "id": "231eb2d8df965c8f",
+      "id": "14b818842ef18060",
       "draft": {
         "is_relevant_notice": true,
-        "is_recruitment_notice": true,
-        "post_category": "other_recruitment_update",
-        "event_type": "admit_card",
-        "event_evidence": "Link for Online Pre-Examination Training for Candidates who Opted for PET for Office Assistant (Multipurpose) under CRP-RRBs-XV",
-        "exam_name": "CRP-RRBs-XV",
+        "is_recruitment_notice": false,
+        "post_category": "admit_card",
+        "event_type": "admit_card_release",
+        "event_evidence": "28 Nov 2026 Online Preliminary Exam Call Letter for CRP-RRBs-XV- Office Assistant (Multipurpose)",
+        "exam_name": "IBPS CRP RRBs XV Office Assistant (Multipurpose)",
         "cycle_label": "CRP-RRBs-XV",
         "related_exams": [
-          "CRP-RRBs-XV"
+          "IBPS CRP RRBs XV Office Assistant (Multipurpose)"
         ],
-        "result_url": "https://www.ibps.in/index.php/rural-bank-xv/",
+        "result_url": null,
         "result_declared": false,
         "related_notice": null,
-        "event_date": "2026-11-26",
+        "event_date": "2026-11-28",
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Common Recruitment Process for CRP-RRBs-XV",
-        "notice_type": "Pre-Examination Training Link",
-        "post_title": "IBPS CRP RRBs XV Office Assistant Pre Examination Training Link",
+        "recruitment_evidence": null,
+        "notice_type": "Call Letter / Admit Card",
+        "post_title": "IBPS CRP RRBs XV Office Assistant Prelims Call Letter Released",
         "organisation": "Institute of Banking Personnel Selection",
         "post_names": [
           "Office Assistant (Multipurpose)"
@@ -8483,14 +8493,17 @@
         "official_notification_url": "https://www.ibps.in/index.php/rural-bank-xv/",
         "application_url": null,
         "important_dates": [
-          "2026-11-26: Online Pre-Examination Training link activated"
+          "28 Nov 2026: Online Preliminary Exam Call Letter issued",
+          "28 Nov 2026: Information Handout and Mock Test released",
+          "26 Nov 2026: Online Pre-Examination Training link active",
+          "01 Sep 2026: Notification for Common Recruitment Process published"
         ],
-        "summary": "IBPS has activated the online pre-examination training link for candidates who opted for PET for the Office Assistant post under CRP-RRBs-XV.",
+        "summary": "The Institute of Banking Personnel Selection (IBPS) has issued the online preliminary examination call letter for Office Assistant (Multipurpose) under CRP-RRBs-XV. Along with the call letters, information handouts in English and Hindi, scribe guidelines, and a mock test link have also been made available for candidates.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.5-flash-lite"
+        "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-11-26T11:44:02.207724+00:00"
+      "updated_at": "2026-11-28T20:49:23.228568+00:00"
     },
     "cc532cdc8d0fa8a06ef4b750f7097a807722bc7d2173f715b820432467453f9a": {
       "id": "3dae77e82569a3d7",
@@ -14997,6 +15010,50 @@
         "model": "gemini-3.5-flash-lite"
       },
       "updated_at": "2026-11-27T21:44:03.607962+00:00"
+    },
+    "885adeafaab8dcdc0e15284ff3985cab0ccc8f0308f9f8eb7e7be2f0d8bec1e2": {
+      "id": "9de0c66c20dc864a",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": null,
+        "event_type": "vacancy",
+        "event_evidence": "सीएसआईआर-केंद्रीय कांच एवं सिरेमिक अनुसंधान संस्थान (सीएसआईआर-सीजीसीआरआई), कोलकाता में निदेशक के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
+        "exam_name": "CSIR-CGCRI Director Recruitment 2026",
+        "cycle_label": null,
+        "related_exams": [],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "सीएसआईआर-केंद्रीय कांच एवं सिरेमिक अनुसंधान संस्थान (सीएसआईआर-सीजीसीआरआई), कोलकाता में निदेशक के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
+        "notice_type": "recruitment_advt",
+        "post_title": "CSIR-CGCRI Kolkata Director Recruitment 2026",
+        "organisation": "CSIR - Central Glass and Ceramic Research Institute (CSIR-CGCRI)",
+        "post_names": [
+          "Director"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2026-11-30",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": null,
+        "important_dates": [
+          "Application end date: 2026-11-30"
+        ],
+        "summary": "The Council of Scientific & Industrial Research has invited applications for the post of Director at CSIR-Central Glass and Ceramic Research Institute (CSIR-CGCRI), Kolkata. Eligible candidates can submit their applications until 30 November 2026.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.8-flash"
+      },
+      "updated_at": "2026-11-28T20:39:35.283598+00:00"
     }
   }
 }
