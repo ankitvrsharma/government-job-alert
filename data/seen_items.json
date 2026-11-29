@@ -1247,7 +1247,9 @@
     "bcb1e7420892d88667ae87c71b3eaa8b8b776ce53cd94b6013cc6722bd5659a9",
     "b21d9794577f4ea3f69a9b62e81fee0ecade6523f2886da9adcac983933c2c7c",
     "960823b8507ea7f1931d0d8f12c46531b02943c858f835477b18d1b203d3c91d",
-    "418aaeaaee0ab5010fac70b3f19173a8155df62208292b0fe2648705fe41697a"
+    "418aaeaaee0ab5010fac70b3f19173a8155df62208292b0fe2648705fe41697a",
+    "f355522b48df6246117bfab03674326a7969b6a21f9361632aaa0aabae7c10e5",
+    "a57e300866c5b97855c705d5ebf98603a7593a7708829aff7238b02d615a241a"
   ],
   "snapshots": {
     "https://nta.ac.in": "c8e6e976f1ef8e175738b9fb518819f92ddf8a139cbfe97a30e3037bd78d4a71",
@@ -1398,7 +1400,7 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "64ca4b4afda6382b51984c0cf039af691210bcf53cf13af2853c1f8badf503e1",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "f355522b48df6246117bfab03674326a7969b6a21f9361632aaa0aabae7c10e5",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
@@ -1536,7 +1538,7 @@
     "https://www.keralapsc.gov.in/index.php/question-paper-descriptive-exam": "03c27b9f25363c3a73f1204cb1fe3245d14c798eeac4fb191c540340819991f2",
     "https://www.keralapsc.gov.in/index.php/notifications": "d7d7e3dea6dc6e99a26643b32b09d828de869574fa20a0949f770f9a5b5434a2",
     "https://www.ugc.gov.in/recruitment": "d934af49191a9d6295686a66dbbece9a258bc5543c0a16262b358626c14a051d",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "327c1a869313cc410cdb6219af8261f78d66061ddfe95110c8df6600501a1d0b",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "a57e300866c5b97855c705d5ebf98603a7593a7708829aff7238b02d615a241a",
     "https://www.ugc.gov.in/pdfnews/9707555_Kashi-Tamil-Sangamam-KTS.pdf": "8e62c6a730a1e2705a5918f12c74a46e551697b278e30fa5a97fca7205925004",
     "https://www.icmr.gov.in/icmrobject/uploads/Events/1794455805_srma_workshopflyer_f.pdf": "557a12ba280ca3c4ae0e19c81f5675b49e0daade523bf8e13863cd38cba5045c",
     "https://www.ibps.in/index.php/careers": "d51626015fb6a4ff1b31d1a2e5483beb31d4cf63a2e933e7952785a711662291",
@@ -10595,25 +10597,27 @@
       "updated_at": "2026-11-20T10:26:38.447208+00:00"
     },
     "ffdc196f8aec45808f4cfef60b89449d5bf6b541913acec80e6618fc2d632f89": {
-      "id": "3f1cf25506b78579",
+      "id": "bb0dd9354b446f8e",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
-        "post_category": "Job",
-        "event_type": "walk_in_interview",
+        "post_category": "vacancy",
+        "event_type": "Walk-in Interview",
         "event_evidence": "वॉक-इन इंटरव्यू 30/11/2026",
-        "exam_name": "CSIR-HRDG Project Staff Recruitment 2026",
+        "exam_name": "CSIR HRDG Project Staff Recruitment 2026",
         "cycle_label": "HCP002601",
-        "related_exams": [],
+        "related_exams": [
+          "CSIR HRDG Project Staff Recruitment 2026"
+        ],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
         "event_date": "2026-11-30",
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति",
-        "notice_type": "recruitment_notice",
-        "post_title": "CSIR HRDG Project Staff Walk in Interview 2026",
+        "recruitment_evidence": "सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति - प्रोजेक्ट 'सीएसआईआर जिज्ञासा: आर&डी आउटरीच और इनोवेशन के लिए वैज्ञानिकों और स्कूली छात्रों को जोड़ना' (HCP002601) के अंतर्गत",
+        "notice_type": "Recruitment Notice",
+        "post_title": "CSIR HRDG Project Staff Walk-in Interview 2026",
         "organisation": "Council of Scientific & Industrial Research - Human Resource Development Group (CSIR-HRDG)",
         "post_names": [
           "Project Staff"
@@ -10629,14 +10633,14 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu",
         "application_url": null,
         "important_dates": [
-          "Walk-in Interview: 2026-11-30"
+          "Walk-in Interview Date: 2026-11-30"
         ],
-        "summary": "CSIR-HRDG, New Delhi is conducting a walk-in interview for the recruitment of Project Staff under the CSIR Jigyasa project (HCP002601). The walk-in interview is scheduled to be held on November 30, 2026.",
+        "summary": "CSIR-HRDG, New Delhi is inviting candidates for a walk-in interview to engage Project Staff under the CSIR Jigyasa project (HCP002601). The walk-in interview is scheduled to take place on November 30, 2026.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-11-25T11:48:02.789718+00:00"
+      "updated_at": "2026-11-29T11:20:49.892521+00:00"
     },
     "852ca6ec7724b2e7978d5b00da0e81053a83007e394e7152194c86563cada8c2": {
       "id": "6aa242e1cf975fa3",
