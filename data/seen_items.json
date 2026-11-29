@@ -1249,7 +1249,9 @@
     "960823b8507ea7f1931d0d8f12c46531b02943c858f835477b18d1b203d3c91d",
     "418aaeaaee0ab5010fac70b3f19173a8155df62208292b0fe2648705fe41697a",
     "f355522b48df6246117bfab03674326a7969b6a21f9361632aaa0aabae7c10e5",
-    "a57e300866c5b97855c705d5ebf98603a7593a7708829aff7238b02d615a241a"
+    "a57e300866c5b97855c705d5ebf98603a7593a7708829aff7238b02d615a241a",
+    "3932aa387811803a3ccf02d659790cd382918c2945e351e4605038995eef20f6",
+    "932e32632d909cb98624e006ba976d66204ab2f91ece7b5264cf2a231cb55103"
   ],
   "snapshots": {
     "https://nta.ac.in": "c8e6e976f1ef8e175738b9fb518819f92ddf8a139cbfe97a30e3037bd78d4a71",
@@ -1400,7 +1402,7 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "f355522b48df6246117bfab03674326a7969b6a21f9361632aaa0aabae7c10e5",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "3932aa387811803a3ccf02d659790cd382918c2945e351e4605038995eef20f6",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
@@ -1538,7 +1540,7 @@
     "https://www.keralapsc.gov.in/index.php/question-paper-descriptive-exam": "03c27b9f25363c3a73f1204cb1fe3245d14c798eeac4fb191c540340819991f2",
     "https://www.keralapsc.gov.in/index.php/notifications": "d7d7e3dea6dc6e99a26643b32b09d828de869574fa20a0949f770f9a5b5434a2",
     "https://www.ugc.gov.in/recruitment": "d934af49191a9d6295686a66dbbece9a258bc5543c0a16262b358626c14a051d",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "a57e300866c5b97855c705d5ebf98603a7593a7708829aff7238b02d615a241a",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "932e32632d909cb98624e006ba976d66204ab2f91ece7b5264cf2a231cb55103",
     "https://www.ugc.gov.in/pdfnews/9707555_Kashi-Tamil-Sangamam-KTS.pdf": "8e62c6a730a1e2705a5918f12c74a46e551697b278e30fa5a97fca7205925004",
     "https://www.icmr.gov.in/icmrobject/uploads/Events/1794455805_srma_workshopflyer_f.pdf": "557a12ba280ca3c4ae0e19c81f5675b49e0daade523bf8e13863cd38cba5045c",
     "https://www.ibps.in/index.php/careers": "d51626015fb6a4ff1b31d1a2e5483beb31d4cf63a2e933e7952785a711662291",
@@ -8128,7 +8130,7 @@
       "updated_at": "2026-11-12T20:29:06.173288+00:00"
     },
     "ac4261ac82c7ba3a8b96556ef189b71ee50d45ca40bdffc562ff964c824479fe": {
-      "id": "3261f5ecd74969b1",
+      "id": "cc004098c3a1a56b",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
@@ -8144,13 +8146,13 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Council of Scientific & Industrial Research (CSIR) has issued recruitment notices for Director positions at CSIR-CGCRI Kolkata and CSIR-NCL Pune, alongside Project Personnel selection via walk-in interview at CSIR-HRDG New Delhi, with application and walk-in date scheduled for 30 November 2026.",
-        "notice_type": "Vacancy Notification",
+        "recruitment_evidence": "1. सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति - (वॉक-इन इंटरव्यू 30/11/2026) 2. सीएसआईआर-केंद्रीय कांच एवं सिरेमिक अनुसंधान संस्थान (सीएसआईआर-सीजीसीआरआई), कोलकाता में निदेशक के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026] 3. सीएसआईआर-नेशनल केमिकल लेबोरेटरी (सीएसआईआर-एनसीएल), पुणे में डायरेक्टर के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
+        "notice_type": "vacancy",
         "post_title": "CSIR Director and Project Staff Recruitment 2026",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
           "Director",
-          "Project Personnel"
+          "Project Staff"
         ],
         "advertisement_number": "04/2026, 05/2026, HRDG/JIGYASA/01/2026",
         "vacancy_count": null,
@@ -8159,18 +8161,19 @@
         "application_start_date": null,
         "application_end_date": "2026-11-30",
         "application_fee": null,
-        "selection_process": null,
+        "selection_process": "Walk-in Interview for Project Staff",
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
         "application_url": null,
         "important_dates": [
-          "2026-11-30: Application deadline for Director posts and Walk-in Interview for Project Personnel"
+          "Application last date for Director posts: 2026-11-30",
+          "Walk-in Interview date for Project Staff post: 2026-11-30"
         ],
-        "summary": "Council of Scientific & Industrial Research (CSIR) is inviting applications for Director positions at CSIR-CGCRI Kolkata and CSIR-NCL Pune, along with Project Personnel at CSIR-HRDG New Delhi. The deadline for submitting applications and attending the walk-in interview is 30 November 2026.",
+        "summary": "The Council of Scientific & Industrial Research (CSIR) is accepting applications for Director positions at CSIR-CGCRI Kolkata and CSIR-NCL Pune, along with conducting a walk-in interview for Project Staff at CSIR-HRDG New Delhi. The deadline for applications and the walk-in interview date for these positions is November 30, 2026.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-11-27T21:36:09.952444+00:00"
+      "updated_at": "2026-11-29T21:07:12.938472+00:00"
     },
     "aed1b67623df7fa0cc6e0cb78ee82cf36d44c472fb38f8ed2a67e7324eea96dd": {
       "id": "7acd5b8327bde3e4",
@@ -8264,13 +8267,13 @@
       "updated_at": "2026-11-13T20:05:38.541291+00:00"
     },
     "ca90edd8ac1320cf087c91fd077ebcd6e77a58d4aba5d5e01b0ba98dc41314fb": {
-      "id": "af7f87b531603bd2",
+      "id": "ae57aeb6e5f42770",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "interview_schedule",
-        "event_type": "walk_in_interview",
-        "event_evidence": "वॉक-इन इंटरव्यू 30/11/2026",
+        "event_type": "Walk-in Interview",
+        "event_evidence": "वॉक-इन इंटरव्यू के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति - प्रोजेक्ट 'सीएसआईआर जिज्ञासा: आर&डी आउटरीच और इनोवेशन के लिए वैज्ञानिकों और स्कूली छात्रों को जोड़ना' (HCP002601) के अंतर्गत (वॉक-इन इंटरव्यू 30/11/2026)",
         "exam_name": "CSIR HRDG Project Staff Recruitment 2026",
         "cycle_label": "Project HCP002601",
         "related_exams": [
@@ -8283,10 +8286,11 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति",
-        "notice_type": "recruitment_notice",
+        "notice_type": "Walk-in Interview Notice",
         "post_title": "CSIR HRDG Project Staff Walk in Interview 2026",
         "organisation": "CSIR Human Resource Development Group",
         "post_names": [
+          "Project Personnel",
           "Project Staff"
         ],
         "advertisement_number": null,
@@ -8297,17 +8301,17 @@
         "application_end_date": null,
         "application_fee": null,
         "selection_process": "Walk-in Interview",
-        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu",
+        "official_notification_url": null,
         "application_url": null,
         "important_dates": [
-          "2026-11-30: Walk-in Interview"
+          "Walk-in Interview Date: 2026-11-30"
         ],
-        "summary": "CSIR-HRDG, New Delhi will conduct a walk-in interview for the engagement of Project Staff under the CSIR Jigyasa project (HCP002601). The walk-in interview is scheduled to be held on November 30, 2026.",
+        "summary": "CSIR-HRDG, New Delhi will conduct a walk-in interview for the engagement of Project Staff under the project CSIR Jigyasa (HCP002601). The interview is scheduled to be held on November 30, 2026.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-11-13T20:11:22.749879+00:00"
+      "updated_at": "2026-11-29T21:10:08.394183+00:00"
     },
     "460b0d568dc64a52878f72a52b3b7ea3b53e34a3f17886aa368a205c1502b3d6": {
       "id": "0049102f8af9972b",

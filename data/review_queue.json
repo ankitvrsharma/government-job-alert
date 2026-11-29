@@ -25735,5 +25735,136 @@
       "status": "ai_draft",
       "model": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "cc004098c3a1a56b",
+    "detected_at_utc": "2026-11-29T21:07:12.938454+00:00",
+    "source_name": "CSIR",
+    "source_page": "https://www.csir.res.in/",
+    "candidate_title": "भर्ती",
+    "candidate_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+    "document_sha256": "3932aa387811803a3ccf02d659790cd382918c2945e351e4605038995eef20f6",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "update",
+    "previous_post_id": "3261f5ecd74969b1",
+    "change_summary": [
+      "Posts: Director; Project Personnel -> Director; Project Staff",
+      "Selection process: Not stated -> Walk-in Interview for Project Staff",
+      "Important dates: 2026-11-30: Application deadline for Director posts and Walk-in Interview for Project Personnel -> Application last date for Director posts: 2026-11-30; Walk-in Interview date for Project Staff post: 2026-11-30"
+    ],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "vacancy",
+      "event_type": null,
+      "event_evidence": null,
+      "exam_name": "CSIR Director and Project Staff Recruitment 2026",
+      "cycle_label": "2026",
+      "related_exams": [],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "1. सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति - (वॉक-इन इंटरव्यू 30/11/2026) 2. सीएसआईआर-केंद्रीय कांच एवं सिरेमिक अनुसंधान संस्थान (सीएसआईआर-सीजीसीआरआई), कोलकाता में निदेशक के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026] 3. सीएसआईआर-नेशनल केमिकल लेबोरेटरी (सीएसआईआर-एनसीएल), पुणे में डायरेक्टर के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
+      "notice_type": "vacancy",
+      "post_title": "CSIR Director and Project Staff Recruitment 2026",
+      "organisation": "Council of Scientific & Industrial Research",
+      "post_names": [
+        "Director",
+        "Project Staff"
+      ],
+      "advertisement_number": "04/2026, 05/2026, HRDG/JIGYASA/01/2026",
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": "2026-11-30",
+      "application_fee": null,
+      "selection_process": "Walk-in Interview for Project Staff",
+      "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+      "application_url": null,
+      "important_dates": [
+        "Application last date for Director posts: 2026-11-30",
+        "Walk-in Interview date for Project Staff post: 2026-11-30"
+      ],
+      "summary": "The Council of Scientific & Industrial Research (CSIR) is accepting applications for Director positions at CSIR-CGCRI Kolkata and CSIR-NCL Pune, along with conducting a walk-in interview for Project Staff at CSIR-HRDG New Delhi. The deadline for applications and the walk-in interview date for these positions is November 30, 2026.",
+      "uncertainties": [],
+      "status": "ai_draft",
+      "model": "gemini-3.6-flash"
+    }
+  },
+  {
+    "id": "ae57aeb6e5f42770",
+    "detected_at_utc": "2026-11-29T21:10:08.394167+00:00",
+    "source_name": "CSIR",
+    "source_page": "https://www.csir.res.in/",
+    "candidate_title": "सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति - प्रोजेक्ट 'सीएसआईआर जिज्ञासा: आर&डी आउटरीच और इनोवेशन के लिए वैज्ञानिकों और स्कूली छात्रों को जोड़ना' (HCP002601) के अंतर्गत (वॉक-इन इंटरव्यू 30/11/2026)",
+    "candidate_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu",
+    "document_sha256": "932e32632d909cb98624e006ba976d66204ab2f91ece7b5264cf2a231cb55103",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "update",
+    "previous_post_id": "af7f87b531603bd2",
+    "change_summary": [
+      "Posts: Project Staff -> Project Personnel; Project Staff",
+      "Event type: walk_in_interview -> Walk-in Interview",
+      "Important dates: 2026-11-30: Walk-in Interview -> Walk-in Interview Date: 2026-11-30"
+    ],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "interview_schedule",
+      "event_type": "Walk-in Interview",
+      "event_evidence": "वॉक-इन इंटरव्यू के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति - प्रोजेक्ट 'सीएसआईआर जिज्ञासा: आर&डी आउटरीच और इनोवेशन के लिए वैज्ञानिकों और स्कूली छात्रों को जोड़ना' (HCP002601) के अंतर्गत (वॉक-इन इंटरव्यू 30/11/2026)",
+      "exam_name": "CSIR HRDG Project Staff Recruitment 2026",
+      "cycle_label": "Project HCP002601",
+      "related_exams": [
+        "CSIR HRDG Project Staff Recruitment 2026"
+      ],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": "2026-11-30",
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति",
+      "notice_type": "Walk-in Interview Notice",
+      "post_title": "CSIR HRDG Project Staff Walk in Interview 2026",
+      "organisation": "CSIR Human Resource Development Group",
+      "post_names": [
+        "Project Personnel",
+        "Project Staff"
+      ],
+      "advertisement_number": null,
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": null,
+      "application_fee": null,
+      "selection_process": "Walk-in Interview",
+      "official_notification_url": null,
+      "application_url": null,
+      "important_dates": [
+        "Walk-in Interview Date: 2026-11-30"
+      ],
+      "summary": "CSIR-HRDG, New Delhi will conduct a walk-in interview for the engagement of Project Staff under the project CSIR Jigyasa (HCP002601). The interview is scheduled to be held on November 30, 2026.",
+      "uncertainties": [],
+      "status": "ai_draft",
+      "model": "gemini-3.6-flash"
+    }
   }
 ]
