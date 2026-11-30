@@ -378,7 +378,8 @@
     "https://www.ibps.in/index.php/management-trainees-xvi",
     "https://www.ibps.in/wp-content/uploads/NOTICE-FOR-PERSONALITY-TEST_CRP-PO-XVI.pdf",
     "https://ibpsreg.ibps.in/iebmtmnov26",
-    "https://cms.upsc.gov.in/active-examinations/cisf-acexe-ldce-2027"
+    "https://cms.upsc.gov.in/active-examinations/cisf-acexe-ldce-2027",
+    "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1251,10 +1252,16 @@
     "f355522b48df6246117bfab03674326a7969b6a21f9361632aaa0aabae7c10e5",
     "a57e300866c5b97855c705d5ebf98603a7593a7708829aff7238b02d615a241a",
     "3932aa387811803a3ccf02d659790cd382918c2945e351e4605038995eef20f6",
-    "932e32632d909cb98624e006ba976d66204ab2f91ece7b5264cf2a231cb55103"
+    "932e32632d909cb98624e006ba976d66204ab2f91ece7b5264cf2a231cb55103",
+    "6b0d3bb208269d388e0db66274bfb3ad800aec185e3b9220694e93f0760e25ff",
+    "36b1a7bf45a6b10037bdc9bf55899d20bb803f46050d0fe276c9b093bcc6f70a",
+    "da65f3c0f6562a6efe582d2a69609f21435aadcd0e9751f7133468d5837fe51a",
+    "9f55c2f5c44e7526073bda4dbeeb53987a849fb4cac461076f9193d2886cc250",
+    "81e4be2faff592273301f859c1331b58bd0e5e02a80338e0cbbbad39504ab617",
+    "2b0e22f1d33df1e7d62fbf38c9687c0ac25fee6919cd7198d523783569af8b86"
   ],
   "snapshots": {
-    "https://nta.ac.in": "c8e6e976f1ef8e175738b9fb518819f92ddf8a139cbfe97a30e3037bd78d4a71",
+    "https://nta.ac.in": "6b0d3bb208269d388e0db66274bfb3ad800aec185e3b9220694e93f0760e25ff",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1402,12 +1409,12 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "3932aa387811803a3ccf02d659790cd382918c2945e351e4605038995eef20f6",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "da65f3c0f6562a6efe582d2a69609f21435aadcd0e9751f7133468d5837fe51a",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "e19e388eaa5af83358e52bfca7544d15ef3fa8b97be88a00aa49a3a1bc51fb22",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "bcb1e7420892d88667ae87c71b3eaa8b8b776ce53cd94b6013cc6722bd5659a9",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "81e4be2faff592273301f859c1331b58bd0e5e02a80338e0cbbbad39504ab617",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "2b0e22f1d33df1e7d62fbf38c9687c0ac25fee6919cd7198d523783569af8b86",
     "https://www.csir.res.in/hi/career-opportunities": "b21d9794577f4ea3f69a9b62e81fee0ecade6523f2886da9adcac983933c2c7c",
     "https://www.csir.res.in/hi/notification": "960823b8507ea7f1931d0d8f12c46531b02943c858f835477b18d1b203d3c91d",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
@@ -1540,7 +1547,7 @@
     "https://www.keralapsc.gov.in/index.php/question-paper-descriptive-exam": "03c27b9f25363c3a73f1204cb1fe3245d14c798eeac4fb191c540340819991f2",
     "https://www.keralapsc.gov.in/index.php/notifications": "d7d7e3dea6dc6e99a26643b32b09d828de869574fa20a0949f770f9a5b5434a2",
     "https://www.ugc.gov.in/recruitment": "d934af49191a9d6295686a66dbbece9a258bc5543c0a16262b358626c14a051d",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "932e32632d909cb98624e006ba976d66204ab2f91ece7b5264cf2a231cb55103",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "9f55c2f5c44e7526073bda4dbeeb53987a849fb4cac461076f9193d2886cc250",
     "https://www.ugc.gov.in/pdfnews/9707555_Kashi-Tamil-Sangamam-KTS.pdf": "8e62c6a730a1e2705a5918f12c74a46e551697b278e30fa5a97fca7205925004",
     "https://www.icmr.gov.in/icmrobject/uploads/Events/1794455805_srma_workshopflyer_f.pdf": "557a12ba280ca3c4ae0e19c81f5675b49e0daade523bf8e13863cd38cba5045c",
     "https://www.ibps.in/index.php/careers": "d51626015fb6a4ff1b31d1a2e5483beb31d4cf63a2e933e7952785a711662291",
@@ -1629,7 +1636,8 @@
     "https://www.ibps.in/index.php/management-trainees-xvi": "8d193a32159ec13cc6a6ce2da75bcbfb7459ec875152c0aed8ea191e367e58cd",
     "https://www.ibps.in/wp-content/uploads/NOTICE-FOR-PERSONALITY-TEST_CRP-PO-XVI.pdf": "3bd2256c445c3bfb1d37d6b6dc71a857f1098f3c181501c156eea8d49ed2f46e",
     "https://ibpsreg.ibps.in/iebmtmnov26": "92bc809279ca764ef7298b3436b0a490ee3082dba6d7ee9a366baa6c117d37c0",
-    "https://cms.upsc.gov.in/active-examinations/cisf-acexe-ldce-2027": "cfc2c92a0f72d01131791c383fb7a5b07447f7e50efbf5c0115adf79038a071b"
+    "https://cms.upsc.gov.in/active-examinations/cisf-acexe-ldce-2027": "cfc2c92a0f72d01131791c383fb7a5b07447f7e50efbf5c0115adf79038a071b",
+    "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf": "36b1a7bf45a6b10037bdc9bf55899d20bb803f46050d0fe276c9b093bcc6f70a"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -7415,25 +7423,27 @@
       "updated_at": "2026-11-15T10:06:58.185111+00:00"
     },
     "786b3d20468aa7e01f32e46d5241d743de97b0e3b93a4894e8d16bbabf4d6686": {
-      "id": "1b60ddd841d293d4",
+      "id": "d27fb04a4ec8226b",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
-        "post_category": "vacancy",
-        "event_type": null,
-        "event_evidence": null,
+        "post_category": null,
+        "event_type": "vacancy",
+        "event_evidence": "सीएसआईआर-केंद्रीय कांच एवं सिरेमिक अनुसंधान संस्थान (सीएसआईआर-सीजीसीआरआई), कोलकाता में निदेशक के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
         "exam_name": "CSIR CGCRI Director Recruitment 2026",
-        "cycle_label": null,
-        "related_exams": [],
+        "cycle_label": "2026",
+        "related_exams": [
+          "CSIR CGCRI Director Recruitment 2026"
+        ],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Advertisement for the post of Director at CSIR-Central Glass and Ceramic Research Institute (CSIR-CGCRI), Kolkata with last date 30/11/2026.",
+        "recruitment_evidence": "सीएसआईआर-केंद्रीय कांच एवं सिरेमिक अनुसंधान संस्थान (सीएसआईआर-सीजीसीआरआई), कोलकाता में निदेशक के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
         "notice_type": "recruitment_advertisement",
-        "post_title": "CSIR CGCRI Director Recruitment 2026 Notification",
+        "post_title": "CSIR CGCRI Director Recruitment 2026",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
           "Director"
@@ -7446,17 +7456,17 @@
         "application_end_date": "2026-11-30",
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana",
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaenca-evan-sairaemaika-anausandhaana",
         "application_url": null,
         "important_dates": [
-          "Application Deadline: 2026-11-30"
+          "Application End Date: 2026-11-30"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an advertisement for recruitment to the post of Director at CSIR-Central Glass and Ceramic Research Institute (CSIR-CGCRI), Kolkata. Eligible candidates must submit their applications on or before November 30, 2026.",
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an advertisement for recruitment to the post of Director at CSIR-Central Glass & Ceramic Research Institute (CGCRI), Kolkata. Interested candidates must submit their applications by November 30, 2026.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-11-22T10:18:04.005937+00:00"
+      "updated_at": "2026-11-30T12:26:55.877834+00:00"
     },
     "2b66ce491270b4373f02dc0b030dcdf83175c2b7a7cf506781a9341c4d60af71": {
       "id": "2fedc25d52ce5ef3",
@@ -8314,16 +8324,18 @@
       "updated_at": "2026-11-29T21:10:08.394183+00:00"
     },
     "460b0d568dc64a52878f72a52b3b7ea3b53e34a3f17886aa368a205c1502b3d6": {
-      "id": "0049102f8af9972b",
+      "id": "d00653092706bd27",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
-        "post_category": null,
-        "event_type": "vacancy_advertisement",
-        "event_evidence": "सीएसआईआर-नेशनल केमिकल लेबोरेटरी (सीएसआईआर-एनसीएल), पुणे में डायरेक्टर के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": null,
         "exam_name": "CSIR NCL Pune Director Recruitment 2026",
         "cycle_label": "2026",
-        "related_exams": [],
+        "related_exams": [
+          "CSIR NCL Pune Director Recruitment 2026"
+        ],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
@@ -8331,7 +8343,7 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-नेशनल केमिकल लेबोरेटरी (सीएसआईआर-एनसीएल), पुणे में डायरेक्टर के पद के लिए विज्ञापन [अंतिम तिथि: 30/11/2026]",
-        "notice_type": "job_notification",
+        "notice_type": "recruitment_notice",
         "post_title": "CSIR NCL Pune Director Recruitment 2026",
         "organisation": "CSIR - National Chemical Laboratory (NCL), Pune",
         "post_names": [
@@ -8345,17 +8357,17 @@
         "application_end_date": "2026-11-30",
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara",
+        "official_notification_url": null,
         "application_url": null,
         "important_dates": [
           "Application End Date: 2026-11-30"
         ],
-        "summary": "Council of Scientific & Industrial Research (CSIR) has released an advertisement for recruitment to the post of Director at CSIR-National Chemical Laboratory (NCL), Pune. Eligible candidates can submit their applications by November 30, 2026.",
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has issued an advertisement for the post of Director at CSIR-National Chemical Laboratory (CSIR-NCL), Pune. The deadline to submit applications is November 30, 2026.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-11-13T20:14:04.675607+00:00"
+      "updated_at": "2026-11-30T12:31:31.436826+00:00"
     },
     "0096c7600b1e906f28210d175c3d75357de43173028ffa17e8ffd2f0d4c7baa0": {
       "id": "fa853da35533bcef",
@@ -15062,6 +15074,146 @@
         "model": "gemini-3.8-flash"
       },
       "updated_at": "2026-11-28T20:39:35.283598+00:00"
+    },
+    "562669529cadb93d935061ddb83cd6ad751fd979a03343f961eed1e80bf30f10": {
+      "id": "a87fbbe050ff381f",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "application_update",
+        "event_type": "Scribe details submission window",
+        "event_evidence": "NTA is opening the online window from 30.11.2026 to 03.12.2026 (up to 11:50 PM) for the PwD/PwBD candidates (who opted their own scribe) for filling the details of scribe.",
+        "exam_name": "Joint CSIR-UGC NET December 2026",
+        "cycle_label": "December 2026",
+        "related_exams": [
+          "Joint CSIR-UGC NET December 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "Public Notice",
+        "post_title": "Joint CSIR-UGC NET December 2026 Scribe Details Window Open",
+        "organisation": "National Testing Agency",
+        "post_names": [],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-11-30",
+        "application_end_date": "2026-12-03",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf",
+        "application_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+        "important_dates": [
+          "Scribe details registration window: 30-11-2026 to 03-12-2026 (up to 11:50 PM)",
+          "Exam dates: 19-12-2026, 22-12-2026, 27-12-2026"
+        ],
+        "summary": "The National Testing Agency has opened an online window for PwD and PwBD candidates appearing in the Joint CSIR-UGC NET December 2026 to submit their scribe details. Candidates who opted to bring their own scribe must submit the required details through the candidate portal by 3 December 2026.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-11-30T12:10:52.939475+00:00"
+    },
+    "1d51a15997fa9fb1671d082c1d090e8af22e2c1f47afc0816b75d2581970152b": {
+      "id": "e456afbddd176614",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": "The Council of Scientific & Industrial Research (CSIR) published recruitment notices for Director positions at CSIR-CGCRI Kolkata (Advt No. 05/2026) and CSIR-NCL Pune (Advt No. 04/2026), as well as a walk-in interview for Project Personnel under the CSIR Jigyasa project (Advt No. HRDG/JIGYASA/01/2026).",
+        "exam_name": "CSIR Director and Project Staff Recruitment 2026",
+        "cycle_label": "2026",
+        "related_exams": [
+          "CSIR CGCRI Director Recruitment 2026 (Advt 05/2026)",
+          "CSIR NCL Director Recruitment 2026 (Advt 04/2026)",
+          "CSIR HRDG Project Personnel Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Official recruitment notifications published under Advt Nos. 05/2026, 04/2026, and HRDG/JIGYASA/01/2026 for Director and Project Personnel positions.",
+        "notice_type": "recruitment_advertisement",
+        "post_title": "CSIR Director and Project Staff Recruitment 2026",
+        "organisation": "Council of Scientific & Industrial Research",
+        "post_names": [
+          "Director",
+          "Project Personnel"
+        ],
+        "advertisement_number": "05/2026, 04/2026, HRDG/JIGYASA/01/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2026-11-30",
+        "application_fee": null,
+        "selection_process": "Walk-in Interview (for Project Personnel)",
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+        "application_url": null,
+        "important_dates": [
+          "Walk-in Interview / Last Date to Apply: 2026-11-30"
+        ],
+        "summary": "The Council of Scientific & Industrial Research has released recruitment notifications for Director positions at CSIR-CGCRI Kolkata and CSIR-NCL Pune, along with Project Personnel roles at CSIR-HRDG New Delhi. Candidates interested in these opportunities can access official notifications on the portal.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-11-30T12:23:49.743054+00:00"
+    },
+    "e073612c8374056320bbfab6b395b2510b998189b48ca84f8d03969b651b97ea": {
+      "id": "efde02105aa3727c",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "interview_schedule",
+        "event_evidence": "वॉक-इन इंटरव्यू 30/11/2026",
+        "exam_name": "CSIR HRDG Project Staff Recruitment 2026",
+        "cycle_label": "HCP002601",
+        "related_exams": [
+          "CSIR HRDG Project Staff Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": "2026-11-30",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "सीएसआईआर-एचआरडीजी, नई दिल्ली में 'वॉक-इन इंटरव्यू' के माध्यम से प्रोजेक्ट कर्मियों की नियुक्ति",
+        "notice_type": "Recruitment Notice",
+        "post_title": "CSIR HRDG Project Staff Walk-in Interview 2026",
+        "organisation": "CSIR Human Resource Development Group",
+        "post_names": [
+          "Project Staff"
+        ],
+        "advertisement_number": "HCP002601",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": "Walk-in Interview",
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu",
+        "application_url": null,
+        "important_dates": [
+          "Walk-in Interview: 2026-11-30"
+        ],
+        "summary": "CSIR Human Resource Development Group (CSIR-HRDG), New Delhi is conducting a walk-in interview for Project Staff positions under the project CSIR Jigyasa (HCP002601). The walk-in interview is scheduled for November 30, 2026.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-11-30T12:24:07.749365+00:00"
     }
   }
 }
