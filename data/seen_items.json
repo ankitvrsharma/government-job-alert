@@ -384,7 +384,11 @@
     "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf",
     "https://nta.ac.in/Download/Notice/Notice_20261130194535.pdf",
     "https://www.ugc.gov.in/pdfnews/4150184_Recruitment_Faculty_Universities_Institutions_Deemed_Universities_Colleges.pdf",
-    "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-extended-december-8-2026-till-5-30-pm"
+    "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-extended-december-8-2026-till-5-30-pm",
+    "https://www.csir.res.in/sites/default/files/2026-12/12th_csir_tkdl_iks_workshop_dec_2026.pdf",
+    "https://www.csir.res.in/sites/default/files/2026-12/ipu_lecture_dec.pdf",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada",
+    "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1287,10 +1291,22 @@
     "833370b923fe428e9a886ed70ce382b957a12564e5beac35d6e5cebc2e75607c",
     "46ed1292688c8ef900e09024a9c4f5bf5689817c6def1c7aad9227fb9ca0907f",
     "1fe9da765065eebaad7c9d8b84b64956e453624e799c7ab05f7316b3a5110532",
-    "71b2ef618a4c4194165d3b62192b101c53449174411c2e3573eac50597911cb7"
+    "71b2ef618a4c4194165d3b62192b101c53449174411c2e3573eac50597911cb7",
+    "005be2992da6b425f2bef41cef371bbd676f2670bbf32a4f29641cd56496cac1",
+    "0376be3a468f3703f43757ff97e11d7f832f6ecf30e7ee202a934006aa5b5f2e",
+    "5270eee0944ecb597f3950ba52b398581c48482cab68dd8fc6c37872e36d0f8e",
+    "8d8a6449ea7d205bc1664909235f209251ac548c1093329f82ab75b428087d7a",
+    "9ea0a2d074ef50aea8bddba547af303f4eccde675bdd33eb8fc92f16586de4ee",
+    "3daa9a27ca86782d97c2c2af027c8281f2351d6a36fe3d97350d4fbdcbe84c47",
+    "909aa036f9c86c405dba469cde8437cd178faee072a3f30addb2cf2a0f06580d",
+    "e2898b3c3dd1d129be3f41ac0bb386eae11c22e04d39de93a6281beaf3a8aee7",
+    "06875e61dddc14db4bdf9e1a3e3050224a750f2bb77a70b8854e791e8a14a002",
+    "7a24441a1b1902f4760cd2dd4dcaf5782108fa5cc231df2dd248906015dd3cda",
+    "348b7374db6b7cffebe407b0f51c0d2cbbb7cb628abdefe4a185407137482fe6",
+    "5b10e6a4f12745f1a2f55c7dbaa07e90f0110c3920edc0ef7a92b5cb2646618b"
   ],
   "snapshots": {
-    "https://nta.ac.in": "18d634b21243b1b75f9d30e0a6c162ace3bfa455a7136671c297268e962bc927",
+    "https://nta.ac.in": "005be2992da6b425f2bef41cef371bbd676f2670bbf32a4f29641cd56496cac1",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1432,23 +1448,23 @@
     "https://www.ugc.gov.in/pdfnews/4043441_India_france-year-of-innovation.pdf": "f6d33ad1fed2360f0396a0808d2dcd6733832b771afd0dcab2ce4a05f0ee39a2",
     "https://www.ugc.gov.in/pdfnews/7145009_INCP2-Letter.pdf": "a74f72ebc101db2ee0c730fe06791018a96edbd43f9773fccb3cfb84c77b07ad",
     "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf": "9eda25d8d8b02f2b7468c1f765fd848ee855d4762fbbf701381eb4d7fda84efc",
-    "https://ncs.gov.in": "02dabf8b28f696615134a908fa745bb857068177a6ba03a2c43f839f2aba2338",
-    "https://ncs.gov.in/career-counsellors": "c62f557b88c887ab2f3e290a4d8027ceda4c19c2c71597039d81a26c4dffa7da",
+    "https://ncs.gov.in": "0376be3a468f3703f43757ff97e11d7f832f6ecf30e7ee202a934006aa5b5f2e",
+    "https://ncs.gov.in/career-counsellors": "5270eee0944ecb597f3950ba52b398581c48482cab68dd8fc6c37872e36d0f8e",
     "https://ncs.gov.in/career-center": "085f48ee9e7a8ec45259d5cdbfa6591b5a58261ac77dd24bb629b8804850c8ce",
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "35330e00cce902559b04c54708944751c5f7630ed4073b3e06b121052fbcba28",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "8d8a6449ea7d205bc1664909235f209251ac548c1093329f82ab75b428087d7a",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "a0ca8e8ff36d5aeeee28e9528cccf372592ddb54743672110a7582c5dd025293",
-    "https://www.csir.res.in/hi/notification": "866ff0158e70eb41e142aa46120d17cf9273f90035e412c193cc97cab6d41168",
+    "https://www.csir.res.in/hi/career-opportunities": "e2898b3c3dd1d129be3f41ac0bb386eae11c22e04d39de93a6281beaf3a8aee7",
+    "https://www.csir.res.in/hi/notification": "06875e61dddc14db4bdf9e1a3e3050224a750f2bb77a70b8854e791e8a14a002",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
-    "https://www.icmr.gov.in/employment-opportunities": "9a12e7ab8ec16f29287fd48d60f81d81f7909c54c89e213aa93830241eae132f",
-    "https://www.icmr.gov.in/career-results": "940ebf8d1f11d345014236624b1169fa4220975da1a1ac9fac3ca682c79bb102",
+    "https://www.icmr.gov.in/employment-opportunities": "7a24441a1b1902f4760cd2dd4dcaf5782108fa5cc231df2dd248906015dd3cda",
+    "https://www.icmr.gov.in/career-results": "348b7374db6b7cffebe407b0f51c0d2cbbb7cb628abdefe4a185407137482fe6",
     "https://www.icmr.gov.in/post/recruitment-no-icmr-r-pcell-deputation-adg-a-of-assistant-director-general-admin-pay-level-12-on-deputation-basis-including-short-term-contract-at-icmr-headquarters": "edf4d330355397b1a01e7539aa59a17a9c497b094865a9e4cfedf31b369accd0",
     "https://www.icmr.gov.in/post/result-for-the-post-of-director-national-institute-of-one-health-nioh-nagpur-on-direct-recruitment-basis-advt-no-icmr-dir-sc-h-nioh-ngp-01-2026-pers": "3eb4462e500ff229f4672c4ac00fe693da62166bfa13258013d588cbd1a401e1",
     "https://www.icmr.gov.in/post/applications-are-invited-for-dissertation-training-6-months-for-students-who-are-pursuing-post-graduate-studies-all-branches-of-life-sciences-including-public-health-bioinformatics-in-universities-institutes-last-date-november-06-2026": "a3503ffabf8307e6eef75330819488ad4cd8045cc7d8ad95abbfbcc8147e1656",
@@ -1473,7 +1489,7 @@
     "https://sbi.bank.in/web/careers/roles-sbi": "3e18853bcd2e875d9e41a493168bdb1a269ad59a2b5a1e14ecbe4b5fc85a62ba",
     "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf": "5124f76a27644e210e49d71be51a100e6536d8addc76768b7a451c84c92e7ebd",
     "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf": "8f143624019bc9a242842337c5f9e35b513fe9499da7e053f9721cf717651189",
-    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "02dabf8b28f696615134a908fa745bb857068177a6ba03a2c43f839f2aba2338",
+    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "0376be3a468f3703f43757ff97e11d7f832f6ecf30e7ee202a934006aa5b5f2e",
     "https://www.csir.res.in/sites/default/files/2025-09/security-audit-2025_d10.pdf": "67f72071c007fd9042cf8eca438088a1a5ec8c7992fbbce85efcea9f2f953a45",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1791972387_carassistivetechcall_v2.pdf": "cf8c637bb2245c1c30254bb63865a674cb431e45df19b73d91af937109fe56c1",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf": "24abb00705351667dfb0689478316eb7b6387bae4c8dc68a8650ac35812c630d",
@@ -1671,7 +1687,11 @@
     "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf": "89d41d6f8b4e0567801c2b9a53795be8ca8ec4eb0810a121d44890c5e9ec1883",
     "https://nta.ac.in/Download/Notice/Notice_20261130194535.pdf": "cdc3353ef1ffa674b013f03ccc709f5deaa2f1d9659f6d14b63653c7d2a54ba8",
     "https://www.ugc.gov.in/pdfnews/4150184_Recruitment_Faculty_Universities_Institutions_Deemed_Universities_Colleges.pdf": "cf6e0ac9b742914699a033a5f1d20dcfdb50c2f4bc52818617a5dbccbd50bc41",
-    "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-extended-december-8-2026-till-5-30-pm": "d9047daf0b689f3e6d3af5e5ff53d6296bf97d913ee6f97fdd7f12c6b9b654cd"
+    "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-extended-december-8-2026-till-5-30-pm": "d9047daf0b689f3e6d3af5e5ff53d6296bf97d913ee6f97fdd7f12c6b9b654cd",
+    "https://www.csir.res.in/sites/default/files/2026-12/12th_csir_tkdl_iks_workshop_dec_2026.pdf": "9ea0a2d074ef50aea8bddba547af303f4eccde675bdd33eb8fc92f16586de4ee",
+    "https://www.csir.res.in/sites/default/files/2026-12/ipu_lecture_dec.pdf": "3daa9a27ca86782d97c2c2af027c8281f2351d6a36fe3d97350d4fbdcbe84c47",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "909aa036f9c86c405dba469cde8437cd178faee072a3f30addb2cf2a0f06580d",
+    "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027": "5b10e6a4f12745f1a2f55c7dbaa07e90f0110c3920edc0ef7a92b5cb2646618b"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -3274,13 +3294,13 @@
       "updated_at": "2026-11-02T09:57:58.006229+00:00"
     },
     "d1fade830636643ebb207a28160590985f7635b1c17b0a04d5f128b1797e3070": {
-      "id": "defad9b5a4f8fb3a",
+      "id": "d63567f506d865dc",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
-        "event_type": null,
-        "event_evidence": null,
+        "event_type": "recruitment_notice",
+        "event_evidence": "Indian Council of Medical Research has published multiple recruitment advertisements for open permanent and temporary positions across various institutes.",
         "exam_name": "ICMR Various Posts Recruitment 2026",
         "cycle_label": "2026",
         "related_exams": [],
@@ -3290,17 +3310,20 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "List of active recruitment advertisements published on ICMR Employment Opportunities portal for posts including Scientist-D, Young Professionals, Senior Consultants, Directors, and Scientific Positions.",
-        "notice_type": "vacancy",
-        "post_title": "ICMR Recruitment 2026 Advertisements Released for Various Posts",
+        "recruitment_evidence": "List of active recruitment advertisements published on ICMR portal including Scientist-C (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell), Scientist-D (Advt. No. ICMR/Rectt/Sc-D/02/2026-RPCell), Directors (Advt. No. ICMR/DIR/02/2026-R&PCell), and various consultant/project posts.",
+        "notice_type": "recruitment_notice",
+        "post_title": "ICMR Various Posts Recruitment 2026",
         "organisation": "Indian Council of Medical Research",
         "post_names": [
-          "Young Professional-II (Admin)",
-          "Scientist-D (Non-Medical)",
-          "Young Professional-I (Finance & Accounts)",
-          "Senior Consultant",
-          "Young Professional-III",
+          "Scientist-C",
+          "Scientist-D",
           "Director",
+          "Young Professional-I",
+          "Young Professional-II",
+          "Young Professional-III",
+          "Junior Consultant",
+          "Senior Resident",
+          "Senior Consultant",
           "Assistant Director General (Admin)"
         ],
         "advertisement_number": null,
@@ -3308,26 +3331,29 @@
         "qualification": null,
         "age_limit": null,
         "application_start_date": null,
-        "application_end_date": "2026-12-31",
+        "application_end_date": null,
         "application_fee": null,
         "selection_process": null,
         "official_notification_url": "https://www.icmr.gov.in/employment-opportunities",
         "application_url": "https://recruitment.icmr.org.in",
         "important_dates": [
-          "2026-11-26: Application deadline for 08 Scientific Positions at ICMR-NIE Chennai",
-          "2026-11-27: Application deadline for Young Professional-I at ICMR-Hqrs",
-          "2026-11-30: Application deadline for Senior Consultant and Director posts",
-          "2026-12-04: Application deadline for Young Professional-III at ICMR-IJMR",
-          "2026-12-06: Extended deadline for deployment of regular DHR/ICMR Medical Scientist at MRHRU",
-          "2026-12-10: Application deadline for Young Professional-II at ICMR-CHAMP Keylong",
-          "2026-12-31: Application deadline for Scientist-D at ICMR-NIRBI Kolkata"
+          "2026-12-04: Application deadline for Young Professional-III (Advt. No. ICMR/IJMR/YP-III/2026-27)",
+          "2026-12-06: Extended application deadline for DHR/ICMR Medical Scientist deployment",
+          "2026-12-08: Extended application deadline for ICMR Directors (Advt. No. ICMR/DIR/02/2026-R&PCell)",
+          "2026-12-10: Application deadline for Junior Consultant at ICMR-NIHR Bhubaneswar and Young Professional-II at ICMR-CHAMP",
+          "2026-12-14: Application deadline for Consultants under MI-PPP Unit at ICMR-Hqrs",
+          "2026-12-15: Application deadline for Senior Resident (Pathology) at ICMR-CCP",
+          "2026-12-17: Application deadline for Young Professional-I and II at ICMR-Hqrs",
+          "2026-12-18: Application deadline for Young Professional-II in Policy and Communication at ICMR-Hqrs",
+          "2026-12-31: Application deadline for Scientist-D (Non-Medical) at ICMR-NIRBI Kolkata",
+          "2027-01-04: Application deadline for Scientist-C (Medical/Non-Medical) at ICMR-CHAMP"
         ],
-        "summary": "The Indian Council of Medical Research has released multiple recruitment notifications for permanent, temporary, and deputation positions across its headquarters and various institutes. Available positions include Scientist-D, Young Professionals, Senior Consultants, and Directors, with application deadlines extending through December 31, 2026.",
+        "summary": "Indian Council of Medical Research has released notifications inviting applications for various permanent and temporary positions including Scientist-C, Scientist-D, Directors, Consultants, and Young Professionals across its headquarters and institutes. Application deadlines for open positions range between December 4, 2026, and January 4, 2027, depending on the post.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-11-25T11:51:51.294716+00:00"
+      "updated_at": "2026-12-02T11:24:31.847451+00:00"
     },
     "6a41e7f045ca956c735accf1143dbcd13f028184a17b0b0cd35eeaa5bae15411": {
       "id": "db0707fa0c93e0ab",
@@ -15740,6 +15766,191 @@
         "model": "gemini-3.5-flash-lite"
       },
       "updated_at": "2026-12-01T03:02:49.842149+00:00"
+    },
+    "c64588e51056218354609b7cebade6afab33d2ddc4989ee9aa5a4cf0eee27bb4": {
+      "id": "f2723ca4509b50b1",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "vacancy_announcement",
+        "event_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027] 02/2026",
+        "exam_name": "CSIR CMERI Security Assistant Recruitment 2026",
+        "cycle_label": "Advt. No. 02/2026",
+        "related_exams": [
+          "CSIR CMERI Security Assistant Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
+        "notice_type": "recruitment_advertisement",
+        "post_title": "CSIR CMERI Security Assistant Recruitment 2026",
+        "organisation": "CSIR - Central Mechanical Engineering Research Institute",
+        "post_names": [
+          "Security Assistant"
+        ],
+        "advertisement_number": "02/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-12",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": null,
+        "important_dates": [
+          "Application Deadline: 2027-01-12"
+        ],
+        "summary": "CSIR-CMERI has released an advertisement (No. 02/2026) for recruitment to the post of Security Assistant. Candidates can submit their applications until 12 January 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-02T11:19:02.350352+00:00"
+    },
+    "756a2d543b84034fb4822b73452cb03dbbcf0bbde077209c3beaf7c2ad8a7356": {
+      "id": "5a78300b0d3af092",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": null,
+        "exam_name": "CSIR-CMERI Security Assistant Recruitment",
+        "cycle_label": null,
+        "related_exams": [
+          "CSIR-CMERI Security Assistant Recruitment"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
+        "notice_type": "vacancy",
+        "post_title": "CSIR-CMERI Security Assistant Recruitment 2026",
+        "organisation": "CSIR - Central Mechanical Engineering Research Institute",
+        "post_names": [
+          "Security Assistant"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-12",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada",
+        "application_url": null,
+        "important_dates": [
+          "Application Deadline: 12/01/2027"
+        ],
+        "summary": "CSIR - Central Mechanical Engineering Research Institute (CSIR-CMERI) has released an advertisement for recruitment to the post of Security Assistant. Eligible candidates can submit their applications until the deadline of January 12, 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-02T11:23:36.337644+00:00"
+    },
+    "59625ec83455627e001a8eef16a3f547357b19e6fc11d1fc293bd1b60bfafec7": {
+      "id": "8d6057df1e992b49",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "result",
+        "event_type": "result_declaration",
+        "event_evidence": "Result for three (3) Young Professional-II (Technical/Scientific) on contractual basis at ICMR Hqrs, New Delhi (Advt No. Agric-Health2025-NCD-II. Youngprofessionals) published on Dec. 1, 2026",
+        "exam_name": "ICMR Young Professional II Recruitment",
+        "cycle_label": "Advt No. Agric-Health2025-NCD-II. Youngprofessionals",
+        "related_exams": [
+          "ICMR Young Professional-II (Technical/Scientific) Recruitment"
+        ],
+        "result_url": "https://www.icmr.gov.in/career-results",
+        "result_declared": true,
+        "related_notice": null,
+        "event_date": "2026-12-01",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": null,
+        "post_title": "ICMR Young Professional II Result Released",
+        "organisation": "Indian Council of Medical Research",
+        "post_names": [
+          "Young Professional-II (Technical/Scientific)"
+        ],
+        "advertisement_number": "Agric-Health2025-NCD-II. Youngprofessionals",
+        "vacancy_count": "3",
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.icmr.gov.in/career-results",
+        "application_url": null,
+        "important_dates": [
+          "2026-12-01: Result declared for Young Professional-II"
+        ],
+        "summary": "The Indian Council of Medical Research has declared the result for the recruitment of three Young Professional-II (Technical/Scientific) contractual positions at ICMR Headquarters, New Delhi. Candidates can access the official result document directly on the ICMR portal.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-02T11:24:59.312022+00:00"
+    },
+    "466a21457500d987dd1722b7513e288aee58a929533bd24aa4852f90794626a7": {
+      "id": "8564aca48ad8412b",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": null,
+        "exam_name": "ICMR Scientist-C Recruitment 2026",
+        "cycle_label": "Advt. No. ICMR/Rectt/CHAMP/01/2026-RPCell",
+        "related_exams": [
+          "ICMR Scientist-C Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027",
+        "notice_type": "recruitment_advertisement",
+        "post_title": "ICMR Scientist-C Recruitment 2026 Notification",
+        "organisation": "Indian Council of Medical Research",
+        "post_names": [
+          "Scientist-C (Medical)",
+          "Scientist-C (Non-Medical)"
+        ],
+        "advertisement_number": "ICMR/Rectt/CHAMP/01/2026-RPCell",
+        "vacancy_count": "3",
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-04",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027",
+        "application_url": null,
+        "important_dates": [
+          "Application End Date: 2027-01-04"
+        ],
+        "summary": "The Indian Council of Medical Research has invited applications for 3 Scientist-C positions (1 Medical and 2 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research. Eligible candidates can submit their applications until January 4, 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-02T11:25:48.267007+00:00"
     }
   }
 }
