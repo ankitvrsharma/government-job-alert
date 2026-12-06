@@ -1447,7 +1447,15 @@
     "0bac0b7dfeabcb686f0d962a57a0a27859cf308ab05ddce3f2137c9cd913b79f",
     "2e8ee83937d243a4ab4eba2f502bbd6e09c93b4e966ca256e32837ef1813eb62",
     "fce7ce98640b85091a2a6f8180dc41fa7119f4d187e7bf31b53ac8dcc9b9e7b0",
-    "ac81b89cbbc1be04c1d43190b5b8a4163913d5bef3635fa1cae810c19237c99a"
+    "ac81b89cbbc1be04c1d43190b5b8a4163913d5bef3635fa1cae810c19237c99a",
+    "d13f6e1aeedef525f4790ebd99057f94e9a041b65d2a640305769134d19be688",
+    "05147fd253fe564e9c5c00b736943288bf0e241ef15ace56d048295ac2f93463",
+    "2a999db664cd23a2f3e991f8749b7afac6b549247aed469dfcd4526ea2a9b3ab",
+    "8a93aab3dd266c3e6f4d2285a5c111656d23c0a4539350c184fc831362915af5",
+    "b46149b278ab640cf5a28665d187ef7b1184482bc3968264578696b36cebcdf1",
+    "84811f1dc7326b13d6d7206ba37aa9b16eab776bc85044eeb72ebb11342285d2",
+    "deb9c7f05bdab1c1cb5188294e260924fcd3567d9ecbedf64d5686bbed190be7",
+    "ec9d20c7119a0beb892f281164aea2c9c79b4728b964af56f674524fe52de316"
   ],
   "snapshots": {
     "https://nta.ac.in": "addc0cbd70483e0e942d802ba17a610a7aaa5e33c8562953bc4402e41931ebd4",
@@ -1598,14 +1606,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "d1fe73a4629eca9dd9dda9b7e48bcfb6d51730f162d2a2dce812dd5ea0f1fe2b",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "d13f6e1aeedef525f4790ebd99057f94e9a041b65d2a640305769134d19be688",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "ffaf77942f3423c89d79456e85b9feb692fa78d62e048cb6ac6a3d5de45de4b2",
-    "https://www.csir.res.in/hi/notification": "00b56bf269e75f8ec98c5c3fa09bf74a4d50f0a02fba07704f500917a35d90e2",
+    "https://www.csir.res.in/hi/career-opportunities": "8a93aab3dd266c3e6f4d2285a5c111656d23c0a4539350c184fc831362915af5",
+    "https://www.csir.res.in/hi/notification": "b46149b278ab640cf5a28665d187ef7b1184482bc3968264578696b36cebcdf1",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "18b94d6162a529f9d4381d5815cfc1f79272d798f7076217018d5f58c89c104f",
     "https://www.icmr.gov.in/career-results": "348b7374db6b7cffebe407b0f51c0d2cbbb7cb628abdefe4a185407137482fe6",
@@ -1716,9 +1724,9 @@
     "https://mpscmanipur.gov.in/interview.html": "0bbe56f7e84ac0e221f9198f7467c9464892c5deadcad414f33a329522a4deec",
     "https://mpscmanipur.gov.in/final-results.html": "425cbeed97eb9efaabc7fcbb7f4dcc5668d450f1d8a95673d1b8053b7491cb25",
     "https://npsc.nagaland.gov.in/docs/rti.pdf": "67df3f940fc0ee9db7ba986c95a16fb1c4afb97fb9816d64d41c8d2ce3caca8b",
-    "https://npsc.nagaland.gov.in/notification": "d8e346901be6c09364cbbb30e07e414b062e7fb83e1339314b33990b60d53c44",
-    "https://npsc.nagaland.gov.in": "7f6b0ccdbb90c746ac93c28969d28c0e9ef3144b9de5874b7116e237c4bb2560",
-    "https://npsc.nagaland.gov.in/advertisement": "3665ffc35bdb6b008f9b4f681ee9b05c57a7f67b45a3719992c795cb1991c41f",
+    "https://npsc.nagaland.gov.in/notification": "84811f1dc7326b13d6d7206ba37aa9b16eab776bc85044eeb72ebb11342285d2",
+    "https://npsc.nagaland.gov.in": "deb9c7f05bdab1c1cb5188294e260924fcd3567d9ecbedf64d5686bbed190be7",
+    "https://npsc.nagaland.gov.in/advertisement": "ec9d20c7119a0beb892f281164aea2c9c79b4728b964af56f674524fe52de316",
     "https://npsc.nagaland.gov.in/results": "0b930826b4eb5fe1447bf619f354b1d170f2a2c33669c4e09c02402d9614b899",
     "https://npsc.nagaland.gov.in/services/marksheet/ltd-exam": "76ecae747d44ba257803cc51b064a9b17be84838377d3e5a2df2e36c1732913c",
     "https://npsc.nagaland.gov.in/notification/179326214285643": "a6a9f8818dcac61cac8dc21f898faaa5e8635890d1fd409f91cb46ee89843585",
@@ -1834,7 +1842,7 @@
     "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-extended-december-8-2026-till-5-30-pm": "0c96c2e9fd80548415ed4cd416bd2e5c5ddd6340e3263e2da66fcbd17bfe85de",
     "https://www.csir.res.in/sites/default/files/2026-12/12th_csir_tkdl_iks_workshop_dec_2026.pdf": "9ea0a2d074ef50aea8bddba547af303f4eccde675bdd33eb8fc92f16586de4ee",
     "https://www.csir.res.in/sites/default/files/2026-12/ipu_lecture_dec.pdf": "3daa9a27ca86782d97c2c2af027c8281f2351d6a36fe3d97350d4fbdcbe84c47",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "bd0da3a72bc7608cd1402a0a4820e082eb92f10072d30cc751c7f74fec1007af",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "2a999db664cd23a2f3e991f8749b7afac6b549247aed469dfcd4526ea2a9b3ab",
     "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027": "5b10e6a4f12745f1a2f55c7dbaa07e90f0110c3920edc0ef7a92b5cb2646618b",
     "https://ibpsreg.ibps.in/psbltoct26": "59a92ebf4884deb5b6b5042aafc90f0263808dbb16407d33a4ce16686742035f",
     "https://ibpsreg.ibps.in/sbirajmoct26": "3f102fc722dbd4abc108783f7459d1720de93b6dff7c76b6c7eb417839c3b2ec",
@@ -1848,7 +1856,7 @@
     "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf": "1dbd6dc5b448413a08e2d5c9750c9c32d1b24c5ed8759e77384052547b9063ac",
     "https://www.ugc.gov.in/pdfnews/8945505_Online-Thirukkural-Quiz-under-Kashi-Tamil-Sangamam.pdf": "efca0f445ca4c935dffbeb4f28b94608e73bd4cefad851d073cd561036a99ce8",
     "https://www.ugc.gov.in/pdfnews/8283982_Public-Notice-NET-Entrance-Test-Admission-to-PhD.pdf": "4b8ad0f9effd705a5d64fb6b7a21f4bafceb026cb7b03a75c9db11453750c3ab",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "3e12d559bc55e0206ac5497469f84ad67a7a8309b6181eaa48694268ffd26176",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "05147fd253fe564e9c5c00b736943288bf0e241ef15ace56d048295ac2f93463",
     "https://npsc.nagaland.gov.in/notification/179636606193161": "cfbe4f848c43e80b64cfb6d0702911f1945e5dc7649aea4cb8bd090b37c9e099",
     "https://www.tnpsc.gov.in/English/Results.aspx": "6aab62ab6b38f8cf980f0537cccc566afb5edc01f24eb2eaece0e5b620ecdec3",
     "https://www.tnpsc.gov.in/English/question_paper_withoutkey.html": "cf40ff80822f5e80e29d119e0ec362abc89ffe4c42bbc73ad71d100ae33d9489",
@@ -17115,15 +17123,15 @@
       "updated_at": "2026-12-05T11:19:15.653332+00:00"
     },
     "f444a6ee0d6002e83b5bfd93b78a6158833a452139680866bdff3a98452d43e4": {
-      "id": "8cee728486a14b3e",
+      "id": "893761e2a63b3702",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
-        "post_category": null,
+        "post_category": "selection_update",
         "event_type": "selection_update",
         "event_evidence": "उम्मीदवार के चयन को रद्द करना और प्रतीक्षा सूची पैनल का संचालन [विज्ञापन संख्या E-I/RC/2026/2]",
         "exam_name": "CSIR Recruitment Advt No. E-I/RC/2026/2",
-        "cycle_label": "Advt No. E-I/RC/2026/2",
+        "cycle_label": "Advt. No. E-I/RC/2026/2",
         "related_exams": [
           "CSIR Recruitment Advt No. E-I/RC/2026/2"
         ],
@@ -17134,8 +17142,8 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "selection_update",
-        "post_title": "CSIR Selection Cancellation and Waitlist Notice (Advt E-I/RC/2026/2)",
+        "notice_type": "Selection Cancellation and Waitlist Operation Notice",
+        "post_title": "CSIR Recruitment 2026 Waitlist Operation Notice",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [],
         "advertisement_number": "E-I/RC/2026/2",
@@ -17149,14 +17157,14 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa",
         "application_url": null,
         "important_dates": [],
-        "summary": "The Council of Scientific & Industrial Research has issued an official notice regarding the cancellation of candidate candidature and the operation of the reserve waitlist panel under Advertisement No. E-I/RC/2026/2.",
+        "summary": "The Council of Scientific & Industrial Research has issued a notice regarding the cancellation of candidate selection and the operation of the waitlist panel under Advertisement Number E-I/RC/2026/2.",
         "uncertainties": [
-          "Specific post names and candidate details are contained inside notice_04122026.pdf and not provided in the webpage text"
+          "Specific post name and candidate details are contained inside the downloadable PDF file and not specified in the webpage text."
         ],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-05T20:51:16.316662+00:00"
+      "updated_at": "2026-12-06T10:54:11.909024+00:00"
     },
     "503d131ac31af0a86c647ae06ac62fbf25f42a7a1021b29a3b740f19d1ed7b83": {
       "id": "ae61605a8f04de6f",
@@ -17339,27 +17347,28 @@
       "updated_at": "2026-12-05T20:59:29.996131+00:00"
     },
     "851fabebb2ee3aa7bb97c358dfb07d6e5771393b0b4e5162f247628f6afd915a": {
-      "id": "218dd145514dd2be",
+      "id": "04655fb778eec39b",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "exam_schedule",
         "event_type": "exam_schedule",
-        "event_evidence": "Routine for Stenographer Examination 2026 Published on : 03-12-2026 01:56 pm",
+        "event_evidence": "Routine for Stenographer Examination 2026 New 03-12-2026 01:56 pm • routines",
         "exam_name": "NPSC Stenographer Examination 2026",
         "cycle_label": "2026",
         "related_exams": [
-          "NPSC Stenographer Examination 2026"
+          "NPSC Stenographer Examination 2026",
+          "NPSC Combined Educational Services Examination 2026"
         ],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
-        "event_date": null,
+        "event_date": "2026-12-03",
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "Exam Routine",
-        "post_title": "NPSC Stenographer Examination 2026 Routine Released",
+        "notice_type": "exam_schedule",
+        "post_title": "NPSC Stenographer Exam 2026 Routine Released",
         "organisation": "Nagaland Public Service Commission",
         "post_names": [
           "Stenographer"
@@ -17372,19 +17381,18 @@
         "application_end_date": null,
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": "https://npsc.nagaland.gov.in/routines/179628636652917",
+        "official_notification_url": "https://npsc.nagaland.gov.in/",
         "application_url": null,
         "important_dates": [
-          "Routine Published Date: 2026-12-03"
+          "2026-12-03: Routine for Stenographer Examination 2026 released",
+          "2026-12-04: Guidelines for Conducting Speed Test for Stenographers published"
         ],
-        "summary": "The Nagaland Public Service Commission has published the examination routine for the Stenographer Examination 2026. Candidates scheduled to take the exam can download the detailed schedule directly from the official NPSC website.",
-        "uncertainties": [
-          "Specific examination dates and paper timings are contained in the attached PDF routine and not detailed in the text body."
-        ],
+        "summary": "The Nagaland Public Service Commission has published the examination routine and speed test guidelines for the Stenographer Examination 2026. Candidates can view the full schedule and instructions on the official NPSC portal.",
+        "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-05T20:59:39.525825+00:00"
+      "updated_at": "2026-12-06T11:06:38.541231+00:00"
     },
     "ddb8f78c1822c79309e059604a8a52218f3280f1495c9f4bdf6780e77975f85b": {
       "id": "1712c270b00cc801",
@@ -17979,6 +17987,52 @@
         "model": "gemini-3.5-flash-lite"
       },
       "updated_at": "2026-12-05T21:02:19.660112+00:00"
+    },
+    "b4b77cfdd57e261ff07f84dbf9c91f0019d8caaee0b819e80375b26293682b7a": {
+      "id": "9de117608881e006",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": null,
+        "exam_name": "CSIR-CMERI Security Assistant Recruitment",
+        "cycle_label": null,
+        "related_exams": [],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
+        "notice_type": "Recruitment Advertisement",
+        "post_title": "CSIR CMERI Security Assistant Recruitment 2026",
+        "organisation": "CSIR - Central Mechanical Engineering Research Institute (CSIR-CMERI)",
+        "post_names": [
+          "Security Assistant"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-12",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": null,
+        "important_dates": [
+          "Application deadline: 12/01/2027"
+        ],
+        "summary": "CSIR - Central Mechanical Engineering Research Institute (CMERI) has invited applications for the post of Security Assistant. Eligible candidates can submit their applications until the closing date of January 12, 2027.",
+        "uncertainties": [
+          "Detailed notification containing eligibility criteria, vacancies, and application procedure is provided via an attached PDF file not fully parsed in the webpage body."
+        ],
+        "status": "ai_draft",
+        "model": "gemini-3.8-flash"
+      },
+      "updated_at": "2026-12-06T10:56:34.352742+00:00"
     }
   }
 }
