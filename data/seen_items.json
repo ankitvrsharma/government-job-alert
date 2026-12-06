@@ -1455,7 +1455,9 @@
     "b46149b278ab640cf5a28665d187ef7b1184482bc3968264578696b36cebcdf1",
     "84811f1dc7326b13d6d7206ba37aa9b16eab776bc85044eeb72ebb11342285d2",
     "deb9c7f05bdab1c1cb5188294e260924fcd3567d9ecbedf64d5686bbed190be7",
-    "ec9d20c7119a0beb892f281164aea2c9c79b4728b964af56f674524fe52de316"
+    "ec9d20c7119a0beb892f281164aea2c9c79b4728b964af56f674524fe52de316",
+    "492d53fd5d20ba9f4bdf95ad88ce0c11edac4258653bd3257cca8a3db2f08de1",
+    "3dd1587c4569cf4417bcf373a48adc72e15710dc731c569de339ed09a6f6677a"
   ],
   "snapshots": {
     "https://nta.ac.in": "addc0cbd70483e0e942d802ba17a610a7aaa5e33c8562953bc4402e41931ebd4",
@@ -1606,7 +1608,7 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "d13f6e1aeedef525f4790ebd99057f94e9a041b65d2a640305769134d19be688",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "492d53fd5d20ba9f4bdf95ad88ce0c11edac4258653bd3257cca8a3db2f08de1",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
@@ -1856,7 +1858,7 @@
     "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf": "1dbd6dc5b448413a08e2d5c9750c9c32d1b24c5ed8759e77384052547b9063ac",
     "https://www.ugc.gov.in/pdfnews/8945505_Online-Thirukkural-Quiz-under-Kashi-Tamil-Sangamam.pdf": "efca0f445ca4c935dffbeb4f28b94608e73bd4cefad851d073cd561036a99ce8",
     "https://www.ugc.gov.in/pdfnews/8283982_Public-Notice-NET-Entrance-Test-Admission-to-PhD.pdf": "4b8ad0f9effd705a5d64fb6b7a21f4bafceb026cb7b03a75c9db11453750c3ab",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "05147fd253fe564e9c5c00b736943288bf0e241ef15ace56d048295ac2f93463",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "3dd1587c4569cf4417bcf373a48adc72e15710dc731c569de339ed09a6f6677a",
     "https://npsc.nagaland.gov.in/notification/179636606193161": "cfbe4f848c43e80b64cfb6d0702911f1945e5dc7649aea4cb8bd090b37c9e099",
     "https://www.tnpsc.gov.in/English/Results.aspx": "6aab62ab6b38f8cf980f0537cccc566afb5edc01f24eb2eaece0e5b620ecdec3",
     "https://www.tnpsc.gov.in/English/question_paper_withoutkey.html": "cf40ff80822f5e80e29d119e0ec362abc89ffe4c42bbc73ad71d100ae33d9489",
@@ -17123,17 +17125,17 @@
       "updated_at": "2026-12-05T11:19:15.653332+00:00"
     },
     "f444a6ee0d6002e83b5bfd93b78a6158833a452139680866bdff3a98452d43e4": {
-      "id": "893761e2a63b3702",
+      "id": "b63d8429b6b08a47",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "selection_update",
-        "event_type": "selection_update",
+        "event_type": "cancellation_and_waitlist_operation",
         "event_evidence": "उम्मीदवार के चयन को रद्द करना और प्रतीक्षा सूची पैनल का संचालन [विज्ञापन संख्या E-I/RC/2026/2]",
-        "exam_name": "CSIR Recruitment Advt No. E-I/RC/2026/2",
-        "cycle_label": "Advt. No. E-I/RC/2026/2",
+        "exam_name": "CSIR Recruitment Advt No E-I/RC/2026/2",
+        "cycle_label": "Advt No E-I/RC/2026/2",
         "related_exams": [
-          "CSIR Recruitment Advt No. E-I/RC/2026/2"
+          "CSIR Recruitment Advt No E-I/RC/2026/2"
         ],
         "result_url": null,
         "result_declared": false,
@@ -17142,8 +17144,8 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "Selection Cancellation and Waitlist Operation Notice",
-        "post_title": "CSIR Recruitment 2026 Waitlist Operation Notice",
+        "notice_type": "selection_update",
+        "post_title": "CSIR Advt E-I/RC/2026/2 Cancellation and Waitlist Notice",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [],
         "advertisement_number": "E-I/RC/2026/2",
@@ -17156,15 +17158,18 @@
         "selection_process": null,
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa",
         "application_url": null,
-        "important_dates": [],
-        "summary": "The Council of Scientific & Industrial Research has issued a notice regarding the cancellation of candidate selection and the operation of the waitlist panel under Advertisement Number E-I/RC/2026/2.",
+        "important_dates": [
+          "Notice document date: 04/12/2026",
+          "Page last updated: 06/12/2026"
+        ],
+        "summary": "The Council of Scientific & Industrial Research has released an official notice regarding the cancellation of candidate selection and the operation of the waiting list panel under Advertisement No. E-I/RC/2026/2. Candidates concerned with this recruitment cycle can refer to the official document on the CSIR website for detailed proceedings.",
         "uncertainties": [
-          "Specific post name and candidate details are contained inside the downloadable PDF file and not specified in the webpage text."
+          "Specific post name and candidate details are contained in the attached PDF and not fully detailed in the webpage text."
         ],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-06T10:54:11.909024+00:00"
+      "updated_at": "2026-12-06T21:09:25.220886+00:00"
     },
     "503d131ac31af0a86c647ae06ac62fbf25f42a7a1021b29a3b740f19d1ed7b83": {
       "id": "ae61605a8f04de6f",
