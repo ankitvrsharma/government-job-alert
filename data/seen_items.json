@@ -418,7 +418,12 @@
     "https://www.tnpsc.gov.in/static_pdf/halfyearly/PROFI_NOTN_OCT_2025.pdf",
     "https://www.tnpsc.gov.in/static_pdf/halfyearly/hy_identicert1.pdf",
     "https://www.tnpsc.gov.in/static_pdf/document/check-slip-english.pdf",
-    "https://www.tnpsc.gov.in/English/dpc_schedule.html"
+    "https://www.tnpsc.gov.in/English/dpc_schedule.html",
+    "https://www.ugc.gov.in/pdfnews/2883876_Public-Notice-Equity.pdf",
+    "https://ibpsreg.ibps.in/rcfvpjul26",
+    "https://ibpsreg.ibps.in/ippbcsenov26",
+    "https://ibpsreg.ibps.in/dpaaaesep26",
+    "https://ibpsreg.ibps.in/rbiocsgaug26"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1457,10 +1462,26 @@
     "deb9c7f05bdab1c1cb5188294e260924fcd3567d9ecbedf64d5686bbed190be7",
     "ec9d20c7119a0beb892f281164aea2c9c79b4728b964af56f674524fe52de316",
     "492d53fd5d20ba9f4bdf95ad88ce0c11edac4258653bd3257cca8a3db2f08de1",
-    "3dd1587c4569cf4417bcf373a48adc72e15710dc731c569de339ed09a6f6677a"
+    "3dd1587c4569cf4417bcf373a48adc72e15710dc731c569de339ed09a6f6677a",
+    "2add3e64592220322dcd23f6d370fa3595cdee6ae6e03c4dc979ec0a928b4683",
+    "a6224a9de982d4aa5e97478c0ba5b933cbf0005741d9801b729d993a1c599aca",
+    "30d2c44b541551c4f59e6b09f78ff8f7982102800875b72aa9bd4b88fd3cdf85",
+    "2707e3a51f874e0f06c79b6b86a1a25683d5ac6e752cee8538f3b196d06ebe3a",
+    "b0dd1d2c551094b261fbdf59dfc91a2db09ad495d49d39741fb50257e13c8d14",
+    "301faf16c62c394209e1d4ccd4d67977096a72889536d7e0b19fe481f2fc43d4",
+    "1694c8f97a2f2f8da1611c31647df611684aeddaf3329bf991997876c42b02d3",
+    "be506687ede0f2160d10cdb9f454ad64a1bdcb5da25bf4db5e4e428e8eb8f653",
+    "139412517d2c8e744d73c7b7d719d27d0f06b5ac4b3c00d7387a6cfbcf8a7ce7",
+    "d11f7f79e203204121c7ab3c9297fd03aa4be1759d5fc984ba6dcb9c7f73a257",
+    "18d56f6a0be1455cdbf217674f7a1026235876f7a230b3f78184cf5177d61507",
+    "64a43dbf14027cae0d8720f6a5925531fd3f19092f1516bb72a9114e44149c9c",
+    "34149808397f717c2be39e9b3187061526246c824e76798debab8991c020df4c",
+    "7fc54cca9695f2c4200ae06892c753769452b0bd6f49b2972509c42f4f6d8736",
+    "4caabc4cb80e5547a08bad7cfedfb9f308c616f09f357237423d5351ba136149",
+    "ca0952103d36d9b12e52ac4695a165b87503eeb195767b15de6d0912427d001d"
   ],
   "snapshots": {
-    "https://nta.ac.in": "addc0cbd70483e0e942d802ba17a610a7aaa5e33c8562953bc4402e41931ebd4",
+    "https://nta.ac.in": "2add3e64592220322dcd23f6d370fa3595cdee6ae6e03c4dc979ec0a928b4683",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1602,20 +1623,20 @@
     "https://www.ugc.gov.in/pdfnews/4043441_India_france-year-of-innovation.pdf": "f6d33ad1fed2360f0396a0808d2dcd6733832b771afd0dcab2ce4a05f0ee39a2",
     "https://www.ugc.gov.in/pdfnews/7145009_INCP2-Letter.pdf": "a74f72ebc101db2ee0c730fe06791018a96edbd43f9773fccb3cfb84c77b07ad",
     "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf": "9eda25d8d8b02f2b7468c1f765fd848ee855d4762fbbf701381eb4d7fda84efc",
-    "https://ncs.gov.in": "0376be3a468f3703f43757ff97e11d7f832f6ecf30e7ee202a934006aa5b5f2e",
-    "https://ncs.gov.in/career-counsellors": "5270eee0944ecb597f3950ba52b398581c48482cab68dd8fc6c37872e36d0f8e",
+    "https://ncs.gov.in": "30d2c44b541551c4f59e6b09f78ff8f7982102800875b72aa9bd4b88fd3cdf85",
+    "https://ncs.gov.in/career-counsellors": "2707e3a51f874e0f06c79b6b86a1a25683d5ac6e752cee8538f3b196d06ebe3a",
     "https://ncs.gov.in/career-center": "085f48ee9e7a8ec45259d5cdbfa6591b5a58261ac77dd24bb629b8804850c8ce",
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "492d53fd5d20ba9f4bdf95ad88ce0c11edac4258653bd3257cca8a3db2f08de1",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "b0dd1d2c551094b261fbdf59dfc91a2db09ad495d49d39741fb50257e13c8d14",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "8a93aab3dd266c3e6f4d2285a5c111656d23c0a4539350c184fc831362915af5",
-    "https://www.csir.res.in/hi/notification": "b46149b278ab640cf5a28665d187ef7b1184482bc3968264578696b36cebcdf1",
+    "https://www.csir.res.in/hi/career-opportunities": "be506687ede0f2160d10cdb9f454ad64a1bdcb5da25bf4db5e4e428e8eb8f653",
+    "https://www.csir.res.in/hi/notification": "139412517d2c8e744d73c7b7d719d27d0f06b5ac4b3c00d7387a6cfbcf8a7ce7",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "18b94d6162a529f9d4381d5815cfc1f79272d798f7076217018d5f58c89c104f",
     "https://www.icmr.gov.in/career-results": "348b7374db6b7cffebe407b0f51c0d2cbbb7cb628abdefe4a185407137482fe6",
@@ -1643,7 +1664,7 @@
     "https://sbi.bank.in/web/careers/roles-sbi": "3e18853bcd2e875d9e41a493168bdb1a269ad59a2b5a1e14ecbe4b5fc85a62ba",
     "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf": "5124f76a27644e210e49d71be51a100e6536d8addc76768b7a451c84c92e7ebd",
     "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf": "8f143624019bc9a242842337c5f9e35b513fe9499da7e053f9721cf717651189",
-    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "0376be3a468f3703f43757ff97e11d7f832f6ecf30e7ee202a934006aa5b5f2e",
+    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "30d2c44b541551c4f59e6b09f78ff8f7982102800875b72aa9bd4b88fd3cdf85",
     "https://www.csir.res.in/sites/default/files/2025-09/security-audit-2025_d10.pdf": "67f72071c007fd9042cf8eca438088a1a5ec8c7992fbbce85efcea9f2f953a45",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1791972387_carassistivetechcall_v2.pdf": "cf8c637bb2245c1c30254bb63865a674cb431e45df19b73d91af937109fe56c1",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf": "24abb00705351667dfb0689478316eb7b6387bae4c8dc68a8650ac35812c630d",
@@ -1749,13 +1770,13 @@
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "bd0ae031e702b8aeb6ceddbcfbc3d29a8f7946214c959fe0bb9f90b4a1666320",
     "https://www.ugc.gov.in/pdfnews/9707555_Kashi-Tamil-Sangamam-KTS.pdf": "8e62c6a730a1e2705a5918f12c74a46e551697b278e30fa5a97fca7205925004",
     "https://www.icmr.gov.in/icmrobject/uploads/Events/1794455805_srma_workshopflyer_f.pdf": "557a12ba280ca3c4ae0e19c81f5675b49e0daade523bf8e13863cd38cba5045c",
-    "https://www.ibps.in/index.php/careers": "bcdecfbc12cef2e48db9355bbfebd4da7fd88be0fe6ae917adc1ff40ff4c0fab",
+    "https://www.ibps.in/index.php/careers": "d11f7f79e203204121c7ab3c9297fd03aa4be1759d5fc984ba6dcb9c7f73a257",
     "https://www.ibps.in/index.php/rural-bank-xv": "509b9e3d9f1fb48a379ded359a10cdcf6dbf8f88011321290dcb80f707a1a73e",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf": "9379acfcad5750585ead182b5b0660fde89b324a8a2fa79dce9a9a9e69f73ebe",
     "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf": "2293242c12b406cdee2e6c47693048a77bfdb2980606cf8a3e66e7e3d72154bd",
     "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf": "6f5bb1a7f660c12ab030a8080813c79e7273cd452fe3f13074615935e3b8cd40",
-    "https://www.ibps.in/index.php/recruitment": "cb0e9ad95a1d05dcaa3e887d901720a8948b63bcb9a0efcc4e03c71645b5b3a6",
+    "https://www.ibps.in/index.php/recruitment": "18d56f6a0be1455cdbf217674f7a1026235876f7a230b3f78184cf5177d61507",
     "https://www.ibps.in/index.php/services": "a3c36f3f402481d0ed6c8da271d7df8435045f7463dd69b8c70edd79d9695fb9",
     "https://mpscmanipur.gov.in/files/GAT_CE.pdf": "d71a868bfca828a98866d62fbe05804759b22b974c04cf80ce023f37815fdba2",
     "https://mpscmanipur.gov.in/files/GAT_EE.pdf": "56fdaa768bd9478916e9ef3c28df153e2c8e7e7e57864637131730d779f82398",
@@ -1793,7 +1814,7 @@
     "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-november-30-2026-till-5-30-pm": "cf8ee3719b130f84885ef8cb0dc90cd65621ccfd95a3e579c351efadf272e72c",
     "https://cms.upsc.gov.in/active-examinations": "146b71c92be39e8ae0eeed6935c9054d30a1877b8030977621f15c9285174695",
     "https://cms.upsc.gov.in/examination-calendar": "bbe1594d09c12cda437319f68e86aa517d6692b23c2426af0442b6c028e034f0",
-    "https://cms.upsc.gov.in/previous-exam-details": "2d9b5fa501412646d5a47caf374937ebc87f433bdb4875214cb83c4fd095e417",
+    "https://cms.upsc.gov.in/previous-exam-details": "ca0952103d36d9b12e52ac4695a165b87503eeb195767b15de6d0912427d001d",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list": "3961970c96b834f1344555e757b79600ed792925e6a4369b62a38909dbb51b56",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/notices": "cf985ec362f4580e92f6f083ffad7d51f3dab2770793c58607d20742674295ab",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny": "97005680b382d6da368a669de272ea0005347c461711725e9533c3f30e3e3ae0",
@@ -1844,7 +1865,7 @@
     "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-extended-december-8-2026-till-5-30-pm": "0c96c2e9fd80548415ed4cd416bd2e5c5ddd6340e3263e2da66fcbd17bfe85de",
     "https://www.csir.res.in/sites/default/files/2026-12/12th_csir_tkdl_iks_workshop_dec_2026.pdf": "9ea0a2d074ef50aea8bddba547af303f4eccde675bdd33eb8fc92f16586de4ee",
     "https://www.csir.res.in/sites/default/files/2026-12/ipu_lecture_dec.pdf": "3daa9a27ca86782d97c2c2af027c8281f2351d6a36fe3d97350d4fbdcbe84c47",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "2a999db664cd23a2f3e991f8749b7afac6b549247aed469dfcd4526ea2a9b3ab",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "1694c8f97a2f2f8da1611c31647df611684aeddaf3329bf991997876c42b02d3",
     "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027": "5b10e6a4f12745f1a2f55c7dbaa07e90f0110c3920edc0ef7a92b5cb2646618b",
     "https://ibpsreg.ibps.in/psbltoct26": "59a92ebf4884deb5b6b5042aafc90f0263808dbb16407d33a4ce16686742035f",
     "https://ibpsreg.ibps.in/sbirajmoct26": "3f102fc722dbd4abc108783f7459d1720de93b6dff7c76b6c7eb417839c3b2ec",
@@ -1858,7 +1879,7 @@
     "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf": "1dbd6dc5b448413a08e2d5c9750c9c32d1b24c5ed8759e77384052547b9063ac",
     "https://www.ugc.gov.in/pdfnews/8945505_Online-Thirukkural-Quiz-under-Kashi-Tamil-Sangamam.pdf": "efca0f445ca4c935dffbeb4f28b94608e73bd4cefad851d073cd561036a99ce8",
     "https://www.ugc.gov.in/pdfnews/8283982_Public-Notice-NET-Entrance-Test-Admission-to-PhD.pdf": "4b8ad0f9effd705a5d64fb6b7a21f4bafceb026cb7b03a75c9db11453750c3ab",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "3dd1587c4569cf4417bcf373a48adc72e15710dc731c569de339ed09a6f6677a",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "301faf16c62c394209e1d4ccd4d67977096a72889536d7e0b19fe481f2fc43d4",
     "https://npsc.nagaland.gov.in/notification/179636606193161": "cfbe4f848c43e80b64cfb6d0702911f1945e5dc7649aea4cb8bd090b37c9e099",
     "https://www.tnpsc.gov.in/English/Results.aspx": "6aab62ab6b38f8cf980f0537cccc566afb5edc01f24eb2eaece0e5b620ecdec3",
     "https://www.tnpsc.gov.in/English/question_paper_withoutkey.html": "cf40ff80822f5e80e29d119e0ec362abc89ffe4c42bbc73ad71d100ae33d9489",
@@ -1875,7 +1896,12 @@
     "https://www.tnpsc.gov.in/static_pdf/halfyearly/PROFI_NOTN_OCT_2025.pdf": "0bac0b7dfeabcb686f0d962a57a0a27859cf308ab05ddce3f2137c9cd913b79f",
     "https://www.tnpsc.gov.in/static_pdf/halfyearly/hy_identicert1.pdf": "2e8ee83937d243a4ab4eba2f502bbd6e09c93b4e966ca256e32837ef1813eb62",
     "https://www.tnpsc.gov.in/static_pdf/document/check-slip-english.pdf": "fce7ce98640b85091a2a6f8180dc41fa7119f4d187e7bf31b53ac8dcc9b9e7b0",
-    "https://www.tnpsc.gov.in/English/dpc_schedule.html": "ac81b89cbbc1be04c1d43190b5b8a4163913d5bef3635fa1cae810c19237c99a"
+    "https://www.tnpsc.gov.in/English/dpc_schedule.html": "ac81b89cbbc1be04c1d43190b5b8a4163913d5bef3635fa1cae810c19237c99a",
+    "https://www.ugc.gov.in/pdfnews/2883876_Public-Notice-Equity.pdf": "a6224a9de982d4aa5e97478c0ba5b933cbf0005741d9801b729d993a1c599aca",
+    "https://ibpsreg.ibps.in/rcfvpjul26": "64a43dbf14027cae0d8720f6a5925531fd3f19092f1516bb72a9114e44149c9c",
+    "https://ibpsreg.ibps.in/ippbcsenov26": "34149808397f717c2be39e9b3187061526246c824e76798debab8991c020df4c",
+    "https://ibpsreg.ibps.in/dpaaaesep26": "7fc54cca9695f2c4200ae06892c753769452b0bd6f49b2972509c42f4f6d8736",
+    "https://ibpsreg.ibps.in/rbiocsgaug26": "4caabc4cb80e5547a08bad7cfedfb9f308c616f09f357237423d5351ba136149"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -15855,16 +15881,18 @@
       "updated_at": "2026-12-04T03:35:37.086278+00:00"
     },
     "756a2d543b84034fb4822b73452cb03dbbcf0bbde077209c3beaf7c2ad8a7356": {
-      "id": "4862fd677c13ede2",
+      "id": "817efbf62b8f4b4d",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
-        "event_type": null,
-        "event_evidence": null,
+        "event_type": "vacancy_announcement",
+        "event_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
         "exam_name": "CSIR-CMERI Security Assistant Recruitment",
         "cycle_label": null,
-        "related_exams": [],
+        "related_exams": [
+          "CSIR-CMERI Security Assistant Recruitment"
+        ],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
@@ -15872,8 +15900,8 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
-        "notice_type": "Vacancy Notification",
-        "post_title": "CSIR CMERI Security Assistant Recruitment 2026",
+        "notice_type": "vacancy",
+        "post_title": "CSIR-CMERI Security Assistant Recruitment 2026",
         "organisation": "CSIR - Central Mechanical Engineering Research Institute",
         "post_names": [
           "Security Assistant"
@@ -15889,14 +15917,14 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada",
         "application_url": null,
         "important_dates": [
-          "Application End Date: 2027-01-12"
+          "Application deadline: 12/01/2027"
         ],
-        "summary": "CSIR - Central Mechanical Engineering Research Institute (CSIR-CMERI) has released a recruitment advertisement for the post of Security Assistant. Eligible candidates can apply on or before January 12, 2027.",
+        "summary": "CSIR-CMERI has released a recruitment notification for the post of Security Assistant. Eligible candidates can submit their applications until the deadline on January 12, 2027.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-04T03:36:01.305552+00:00"
+      "updated_at": "2026-12-08T13:47:25.955059+00:00"
     },
     "59625ec83455627e001a8eef16a3f547357b19e6fc11d1fc293bd1b60bfafec7": {
       "id": "8d6057df1e992b49",
@@ -17125,17 +17153,17 @@
       "updated_at": "2026-12-05T11:19:15.653332+00:00"
     },
     "f444a6ee0d6002e83b5bfd93b78a6158833a452139680866bdff3a98452d43e4": {
-      "id": "b63d8429b6b08a47",
+      "id": "f78f90bf57df0402",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "selection_update",
-        "event_type": "cancellation_and_waitlist_operation",
+        "event_type": "selection_update",
         "event_evidence": "उम्मीदवार के चयन को रद्द करना और प्रतीक्षा सूची पैनल का संचालन [विज्ञापन संख्या E-I/RC/2026/2]",
-        "exam_name": "CSIR Recruitment Advt No E-I/RC/2026/2",
-        "cycle_label": "Advt No E-I/RC/2026/2",
+        "exam_name": "CSIR Recruitment Advt E-I/RC/2026/2",
+        "cycle_label": "2026",
         "related_exams": [
-          "CSIR Recruitment Advt No E-I/RC/2026/2"
+          "CSIR Recruitment Advt E-I/RC/2026/2"
         ],
         "result_url": null,
         "result_declared": false,
@@ -17145,7 +17173,7 @@
         "change_reason": null,
         "recruitment_evidence": null,
         "notice_type": "selection_update",
-        "post_title": "CSIR Advt E-I/RC/2026/2 Cancellation and Waitlist Notice",
+        "post_title": "CSIR Advt E-I/RC/2026/2 Selection Cancellation and Waitlist Notice",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [],
         "advertisement_number": "E-I/RC/2026/2",
@@ -17158,18 +17186,13 @@
         "selection_process": null,
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa",
         "application_url": null,
-        "important_dates": [
-          "Notice document date: 04/12/2026",
-          "Page last updated: 06/12/2026"
-        ],
-        "summary": "The Council of Scientific & Industrial Research has released an official notice regarding the cancellation of candidate selection and the operation of the waiting list panel under Advertisement No. E-I/RC/2026/2. Candidates concerned with this recruitment cycle can refer to the official document on the CSIR website for detailed proceedings.",
-        "uncertainties": [
-          "Specific post name and candidate details are contained in the attached PDF and not fully detailed in the webpage text."
-        ],
+        "important_dates": [],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an official update concerning the cancellation of candidate selection and activation of the waiting list panel under Advertisement No. E-I/RC/2026/2.",
+        "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.8-flash"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-06T21:09:25.220886+00:00"
+      "updated_at": "2026-12-08T13:46:46.185039+00:00"
     },
     "503d131ac31af0a86c647ae06ac62fbf25f42a7a1021b29a3b740f19d1ed7b83": {
       "id": "ae61605a8f04de6f",
@@ -18038,6 +18061,328 @@
         "model": "gemini-3.8-flash"
       },
       "updated_at": "2026-12-06T10:56:34.352742+00:00"
+    },
+    "ab7c194bb462f9f7ae52dd701265bd138a71b700f49aa29632ea278a44fbe1e5": {
+      "id": "e710168734dc4a2d",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "advertisement_released",
+        "event_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027] (विज्ञापन संख्या 02/2026)",
+        "exam_name": "CSIR CMERI Security Assistant Recruitment 2026",
+        "cycle_label": "Advt. No. 02/2026",
+        "related_exams": [
+          "CSIR CMERI Security Assistant Recruitment 2026",
+          "CSIR Advt. No. E-I/RC/2026/2 Recruitment"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
+        "notice_type": "recruitment_notice",
+        "post_title": "CSIR CMERI Security Assistant Recruitment 2026",
+        "organisation": "Council of Scientific & Industrial Research",
+        "post_names": [
+          "Security Assistant"
+        ],
+        "advertisement_number": "02/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-12",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+        "application_url": null,
+        "important_dates": [
+          "Application deadline (Advt 02/2026): 2027-01-12",
+          "Notice date (Advt E-I/RC/2026/2): 2026-12-18"
+        ],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has published a recruitment notification for the post of Security Assistant at CSIR-CMERI under Advertisement No. 02/2026, with applications open until January 12, 2027. Additionally, an update regarding candidate selection cancellation and waitlist panel operation has been issued under Advertisement No. E-I/RC/2026/2.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-08T13:45:26.219455+00:00"
+    },
+    "fd0b8c0d18faaee331c6d040e96970554464110108dc37e726d6da0acf1df9df": {
+      "id": "d7529960933a1d78",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "other_recruitment_update",
+        "event_type": "Exam Centre Selection Link Released",
+        "event_evidence": "Link for Selecting Examination Centre for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis in IBPS 08 Dec 2026",
+        "exam_name": "IBPS Server Administrator, Assistant & Programming Assistant Direct Recruitment 2026",
+        "cycle_label": "2026",
+        "related_exams": [
+          "IBPS Server Administrator, Assistant & Programming Assistant Direct Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": "2026-12-08",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "Exam Centre Selection Update",
+        "post_title": "IBPS Exam Centre Selection Link Activated for Server Administrator and Other Posts 2026",
+        "organisation": "Institute of Banking Personnel Selection",
+        "post_names": [
+          "Server Administrator",
+          "Assistant",
+          "Programming Assistant"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.ibps.in/index.php/careers/",
+        "application_url": null,
+        "important_dates": [
+          "2026-12-08: Examination centre selection link activated"
+        ],
+        "summary": "The Institute of Banking Personnel Selection has released the link for candidates to select their examination centre for direct recruitment to the posts of Server Administrator, Assistant, and Programming Assistant on a regular basis. Candidates registered for this recruitment cycle can now access the portal to submit their centre preferences.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-08T13:49:56.664301+00:00"
+    },
+    "b1c7acb7b355a149d07ae3c3d558323d37e19dfbff8d14e70e1ea472d825e20e": {
+      "id": "be5ac41a934cc74f",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "application_update",
+        "event_type": "application_window",
+        "event_evidence": "Ongoing recruitment portal listing published by IBPS detailing active online application schedules for multiple organizations including RCF, IPPB, RBI, SBI, SIDBI, and MANIT.",
+        "exam_name": "IBPS Ongoing Client Recruitments December 2026",
+        "cycle_label": "December 2026",
+        "related_exams": [
+          "RCF Recruitment of Various Posts 2026",
+          "IPPB Recruitment of Cyber Security Experts 2026",
+          "DPA Recruitment of AEE and ATM 2026",
+          "RBI Recruitment for the Post of Officers 2026",
+          "PSB Lateral Recruitment of Specialist Officers 2026",
+          "SBI Recruitment of SCO (Rajbhasha Adhikari) 2026",
+          "IEB Direct Recruitment Drive for Management Trainees and Managers 2026",
+          "SIDBI Recruitment of Officers 2026",
+          "SBI Recruitment of Specialist Cadre Officers 2026",
+          "MANIT Group B & C Non-Teaching Positions 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Other Ongoing recruitments: RCF Recruitment (05-Dec-2026 to 21-Dec-2026), IPPB Recruitment (05-Dec-2026 to 25-Dec-2026), RBI Recruitment (04-Dec-2026 to 24-Dec-2026), SBI SCO (30-Nov-2026 to 20-Dec-2026), SIDBI Officers (21-Nov-2026 to 11-Dec-2026).",
+        "notice_type": "Recruitment Portal Update",
+        "post_title": "IBPS Ongoing Client Recruitments December 2026",
+        "organisation": "Institute of Banking Personnel Selection",
+        "post_names": [
+          "Cyber Security Experts",
+          "AEE",
+          "ATM",
+          "Officers",
+          "Specialist Officers",
+          "Rajbhasha Adhikari (JMGS-I)",
+          "Management Trainees",
+          "Managers",
+          "Non-Teaching Positions",
+          "Manager (Security)",
+          "Deputy Manager (Security)"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-11-04",
+        "application_end_date": "2026-12-25",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.ibps.in/index.php/recruitment",
+        "application_url": "https://www.ibps.in/index.php/recruitment",
+        "important_dates": [
+          "2026-11-04 to 2026-12-12: SBI SCO Manager/Deputy Manager Security application window",
+          "2026-11-13 to 2026-12-10: MANIT Group B & C Non-Teaching application window",
+          "2026-11-20 to 2026-12-10: SBI SCO Regular application window",
+          "2026-11-21 to 2026-12-11: SIDBI Officers application window",
+          "2026-11-27 to 2026-12-11: IEB Management Trainees & Managers application window",
+          "2026-11-30 to 2026-12-20: SBI SCO Rajbhasha Adhikari application window",
+          "2026-12-01 to 2026-12-15: PSB Lateral Specialist Officers application window",
+          "2026-12-04 to 2026-12-24: RBI Officers application window",
+          "2026-12-05 to 2026-12-21: RCF Various Posts application window",
+          "2026-12-05 to 2026-12-25: IPPB Cyber Security Experts application window"
+        ],
+        "summary": "The Institute of Banking Personnel Selection (IBPS) has updated its portal with active application schedules for multiple recruitment drives across client organizations including RCF, IPPB, RBI, SBI, SIDBI, and MANIT. Eligible candidates can submit online applications directly on the IBPS portal for their respective posts before the specified closing dates.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-08T13:50:59.238553+00:00"
+    },
+    "f0a2cdba4f5594b75a9737b3f5afc0fbda7d6c2480b9a5290d9ac8cb550a31e7": {
+      "id": "6bc80ec9811062f0",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": "Commencement of online registration of application 05/12/2026 at 10:00 AM Closure of registration of application 25/12/2026 at 11:59 PM",
+        "exam_name": "IPPB Cyber Security Experts Recruitment 2026",
+        "cycle_label": "2026",
+        "related_exams": [
+          "IPPB Cyber Security Experts Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Recruitment of Cyber Security Experts, On Contract Basis Commencement of online registration of application 05/12/2026",
+        "notice_type": "recruitment",
+        "post_title": "IPPB Cyber Security Experts Recruitment 2026 Application Begins",
+        "organisation": "India Post Payments Bank",
+        "post_names": [
+          "Cyber Security Experts"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-05",
+        "application_end_date": "2026-12-25",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+        "important_dates": [
+          "Online registration start date: 05/12/2026",
+          "Online registration closure date: 25/12/2026",
+          "Closure for editing application details: 25/12/2026",
+          "Last date for printing application: 09/01/2027",
+          "Online fee payment: 05/12/2026 to 25/12/2026"
+        ],
+        "summary": "India Post Payments Bank has started online applications for the recruitment of Cyber Security Experts on a contract basis. Eligible candidates can submit their applications online until 25 December 2026.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-08T13:51:49.586575+00:00"
+    },
+    "c57cf11ff69f19ff12bb70ad9300be2a3ae39d3b77ba478e9a27b6ac02320790": {
+      "id": "74bac2bcef9e40d0",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "application_start",
+        "event_evidence": "Commencement of online registration of application 05/12/2026 Closure of registration of application 04/01/2027",
+        "exam_name": "DPA AEE and ATM Recruitment 2026",
+        "cycle_label": "2026",
+        "related_exams": [
+          "DPA AEE and ATM Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Recruitment of Assistant Executive Engineer (Mechanical), Assistant Executive Engineer (Civil) & Assistant Traffic Manager Gr-I Commencement of online registration of application 05/12/2026",
+        "notice_type": "recruitment",
+        "post_title": "DPA AEE and ATM Recruitment 2026 Application Begins",
+        "organisation": "DPA",
+        "post_names": [
+          "Assistant Executive Engineer (Mechanical)",
+          "Assistant Executive Engineer (Civil)",
+          "Assistant Traffic Manager Gr-I"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-05",
+        "application_end_date": "2027-01-04",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+        "important_dates": [
+          "Commencement of online registration of application: 05/12/2026",
+          "Closure of registration of application: 04/01/2027",
+          "Closure for editing application details: 04/01/2027",
+          "Last date for printing your application: 19/01/2027",
+          "Online Fee Payment: 05/12/2026 to 04/01/2027"
+        ],
+        "summary": "Online applications have opened for the recruitment of Assistant Executive Engineer (Mechanical), Assistant Executive Engineer (Civil), and Assistant Traffic Manager Gr-I at DPA. Candidates can apply online through the official portal until January 4, 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-08T13:52:34.347317+00:00"
+    },
+    "a0a51b7d5d5fdb1b08f2d06df76ac986192c0e450dc61430a91cfbf909984bc8": {
+      "id": "353f9079195419f1",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": null,
+        "exam_name": "RBI Grade A Officers CSG Cadre Recruitment 2026",
+        "cycle_label": "Panel Year 2026",
+        "related_exams": [
+          "RBI Grade A Officers CSG Cadre Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Commencement of online registration of application 04/12/2026 (12:00 AM) Closure of registration of application 24/12/2026 (06:00 PM)",
+        "notice_type": "recruitment_notice",
+        "post_title": "RBI Grade A Officer Recruitment 2026 Applications Open",
+        "organisation": "Reserve Bank of India",
+        "post_names": [
+          "Officers in Grade 'A' (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-04",
+        "application_end_date": "2026-12-24",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+        "important_dates": [
+          "Commencement of online registration of application: 04/12/2026 (12:00 AM)",
+          "Closure of registration of application: 24/12/2026 (06:00 PM)",
+          "Closure for editing application details: 24/12/2026 (06:00 PM)",
+          "Online Fee Payment: 04/12/2026 (12:00 AM) to 24/12/2026 (06:00 PM)",
+          "Last date for printing application: 10/01/2027"
+        ],
+        "summary": "The Reserve Bank of India has commenced the online registration process for Officers in Grade 'A' (Direct Recruit-DR) (On Probation-OP) (General) in the Combined Seniority Group (CSG) Cadre for Panel Year 2026. Interested candidates can apply online and complete fee payments through December 24, 2026.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-08T13:53:08.027999+00:00"
     }
   }
 }
