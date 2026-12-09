@@ -425,7 +425,8 @@
     "https://ibpsreg.ibps.in/dpaaaesep26",
     "https://ibpsreg.ibps.in/rbiocsgaug26",
     "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf",
-    "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session"
+    "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session",
+    "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1501,10 +1502,14 @@
     "909650bfcc69b773bbb5eb1a6f41f1e0ec7bba6002090eb83db7082414b7b3c8",
     "c72cf7f94827f07eb0f479b3925d599272a08b9f5c084a909750dc8250ef0fd7",
     "c7546e1b2c21daa1d8d0e6b9b73a104139a6dee932ecc608ecaaf10503b30ad4",
-    "c024f36a33a7d966aea72351148f3a3aaec29ddd837ffe787aa103027ecb80db"
+    "c024f36a33a7d966aea72351148f3a3aaec29ddd837ffe787aa103027ecb80db",
+    "caaf2e93dcb46ebf5fdcb3f63c31411746b6eb3fea8dad3ed1d28daa0c0bc413",
+    "3e9e3f69523413c4e9a120172d5f597995353270d0fc385973f333ed1273edb6",
+    "2d50e7e116abb414b400fb810c7a15e26bc7ad1d3cabe37233d89eef54ddb496",
+    "ddb541202f8b0bd7d31ad1ff00e22c8e7c1bf5d8e50e1ea9251e5ca212836dae"
   ],
   "snapshots": {
-    "https://nta.ac.in": "7609954508a9d62b768d9a670b7bd103221d3671298cd514b1e03050d48218e7",
+    "https://nta.ac.in": "caaf2e93dcb46ebf5fdcb3f63c31411746b6eb3fea8dad3ed1d28daa0c0bc413",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1646,8 +1651,8 @@
     "https://www.ugc.gov.in/pdfnews/4043441_India_france-year-of-innovation.pdf": "f6d33ad1fed2360f0396a0808d2dcd6733832b771afd0dcab2ce4a05f0ee39a2",
     "https://www.ugc.gov.in/pdfnews/7145009_INCP2-Letter.pdf": "a74f72ebc101db2ee0c730fe06791018a96edbd43f9773fccb3cfb84c77b07ad",
     "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf": "9eda25d8d8b02f2b7468c1f765fd848ee855d4762fbbf701381eb4d7fda84efc",
-    "https://ncs.gov.in": "30d2c44b541551c4f59e6b09f78ff8f7982102800875b72aa9bd4b88fd3cdf85",
-    "https://ncs.gov.in/career-counsellors": "2707e3a51f874e0f06c79b6b86a1a25683d5ac6e752cee8538f3b196d06ebe3a",
+    "https://ncs.gov.in": "2d50e7e116abb414b400fb810c7a15e26bc7ad1d3cabe37233d89eef54ddb496",
+    "https://ncs.gov.in/career-counsellors": "ddb541202f8b0bd7d31ad1ff00e22c8e7c1bf5d8e50e1ea9251e5ca212836dae",
     "https://ncs.gov.in/career-center": "085f48ee9e7a8ec45259d5cdbfa6591b5a58261ac77dd24bb629b8804850c8ce",
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "cdc87bc8307420c5d635f072f5c439f7d34b1b65bb73f53811571022dcb30e35",
@@ -1926,7 +1931,8 @@
     "https://ibpsreg.ibps.in/dpaaaesep26": "7fc54cca9695f2c4200ae06892c753769452b0bd6f49b2972509c42f4f6d8736",
     "https://ibpsreg.ibps.in/rbiocsgaug26": "4caabc4cb80e5547a08bad7cfedfb9f308c616f09f357237423d5351ba136149",
     "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf": "61a93f977aa9c79945ae563ef1795d622fb140cd8ef225072702107b5f45dca2",
-    "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session": "ab6810dd92a169df3069852111f9415f47c3acc870649fcb13002182614f6ecf"
+    "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session": "ab6810dd92a169df3069852111f9415f47c3acc870649fcb13002182614f6ecf",
+    "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": "3e9e3f69523413c4e9a120172d5f597995353270d0fc385973f333ed1273edb6"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
