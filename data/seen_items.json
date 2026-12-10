@@ -1521,10 +1521,15 @@
     "98f89ea8999504627e9fc46276fe49d417d6af5822caa614de27d9a2daf48734",
     "f610d8d539ea3bcd7d01a6b92027cd8b700fd28a4e47f4924633198d0b4f13d0",
     "cb5e6245f15b37257f6fe9487895b6f492d88b1905db726042c28ee2b0ad7eaa",
-    "1e17610ec9a93e56fac8237977d32e23b3f8f522cde306ec4ca08f7b8ef554ec"
+    "1e17610ec9a93e56fac8237977d32e23b3f8f522cde306ec4ca08f7b8ef554ec",
+    "40570a74ec1f66c21c52274fab644fbc3cf96996d700485960c66ee67f16e0d5",
+    "dd24958af07e5791bdb9283267f3cb41268cd12aaa44e901e9eccfc23054ee01",
+    "069e3727841e7db070c53a43da033c95e68ac790de430591cc293b72487c1258",
+    "c56743318f31ae4c58df02c92bf547aaf83562568a946fac29b9b803c91023ac",
+    "3ccb958229a86001107e41bb7a62fe275e601ed3e45d7a931f91f3973e983bf8"
   ],
   "snapshots": {
-    "https://nta.ac.in": "caaf2e93dcb46ebf5fdcb3f63c31411746b6eb3fea8dad3ed1d28daa0c0bc413",
+    "https://nta.ac.in": "40570a74ec1f66c21c52274fab644fbc3cf96996d700485960c66ee67f16e0d5",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1666,13 +1671,13 @@
     "https://www.ugc.gov.in/pdfnews/4043441_India_france-year-of-innovation.pdf": "f6d33ad1fed2360f0396a0808d2dcd6733832b771afd0dcab2ce4a05f0ee39a2",
     "https://www.ugc.gov.in/pdfnews/7145009_INCP2-Letter.pdf": "a74f72ebc101db2ee0c730fe06791018a96edbd43f9773fccb3cfb84c77b07ad",
     "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf": "9eda25d8d8b02f2b7468c1f765fd848ee855d4762fbbf701381eb4d7fda84efc",
-    "https://ncs.gov.in": "2d50e7e116abb414b400fb810c7a15e26bc7ad1d3cabe37233d89eef54ddb496",
-    "https://ncs.gov.in/career-counsellors": "ddb541202f8b0bd7d31ad1ff00e22c8e7c1bf5d8e50e1ea9251e5ca212836dae",
+    "https://ncs.gov.in": "dd24958af07e5791bdb9283267f3cb41268cd12aaa44e901e9eccfc23054ee01",
+    "https://ncs.gov.in/career-counsellors": "069e3727841e7db070c53a43da033c95e68ac790de430591cc293b72487c1258",
     "https://ncs.gov.in/career-center": "2988f5cef7e69277d4de760b6c672772707be5af152e9ec894c272218a7fe5c0",
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "bb08cd97bbe2c009fbc5de43aad63cb851174ad70a817031e9bd257a59a170d3",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "059e2d54b0f0911092246280e3e905ec5391a8b38006e7f32d450701c9de943c",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "c56743318f31ae4c58df02c92bf547aaf83562568a946fac29b9b803c91023ac",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
@@ -1707,7 +1712,7 @@
     "https://sbi.bank.in/web/careers/roles-sbi": "3e18853bcd2e875d9e41a493168bdb1a269ad59a2b5a1e14ecbe4b5fc85a62ba",
     "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf": "5124f76a27644e210e49d71be51a100e6536d8addc76768b7a451c84c92e7ebd",
     "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf": "8f143624019bc9a242842337c5f9e35b513fe9499da7e053f9721cf717651189",
-    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "2d50e7e116abb414b400fb810c7a15e26bc7ad1d3cabe37233d89eef54ddb496",
+    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "dd24958af07e5791bdb9283267f3cb41268cd12aaa44e901e9eccfc23054ee01",
     "https://www.csir.res.in/sites/default/files/2025-09/security-audit-2025_d10.pdf": "67f72071c007fd9042cf8eca438088a1a5ec8c7992fbbce85efcea9f2f953a45",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1791972387_carassistivetechcall_v2.pdf": "cf8c637bb2245c1c30254bb63865a674cb431e45df19b73d91af937109fe56c1",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf": "24abb00705351667dfb0689478316eb7b6387bae4c8dc68a8650ac35812c630d",
@@ -1922,7 +1927,7 @@
     "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf": "1dbd6dc5b448413a08e2d5c9750c9c32d1b24c5ed8759e77384052547b9063ac",
     "https://www.ugc.gov.in/pdfnews/8945505_Online-Thirukkural-Quiz-under-Kashi-Tamil-Sangamam.pdf": "efca0f445ca4c935dffbeb4f28b94608e73bd4cefad851d073cd561036a99ce8",
     "https://www.ugc.gov.in/pdfnews/8283982_Public-Notice-NET-Entrance-Test-Admission-to-PhD.pdf": "4b8ad0f9effd705a5d64fb6b7a21f4bafceb026cb7b03a75c9db11453750c3ab",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "4faf59c83e4e7dee87b86a4eff6565447aa0639f21c340dc0970d64a706f5dce",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "3ccb958229a86001107e41bb7a62fe275e601ed3e45d7a931f91f3973e983bf8",
     "https://npsc.nagaland.gov.in/notification/179636606193161": "cfbe4f848c43e80b64cfb6d0702911f1945e5dc7649aea4cb8bd090b37c9e099",
     "https://www.tnpsc.gov.in/English/Results.aspx": "6aab62ab6b38f8cf980f0537cccc566afb5edc01f24eb2eaece0e5b620ecdec3",
     "https://www.tnpsc.gov.in/English/question_paper_withoutkey.html": "cf40ff80822f5e80e29d119e0ec362abc89ffe4c42bbc73ad71d100ae33d9489",
@@ -17201,16 +17206,18 @@
       "updated_at": "2026-12-05T11:19:15.653332+00:00"
     },
     "f444a6ee0d6002e83b5bfd93b78a6158833a452139680866bdff3a98452d43e4": {
-      "id": "412711d7e952b84e",
+      "id": "479bea238bd9bab1",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "selection_update",
-        "event_type": "selection_update",
+        "event_type": "selection_cancellation_and_waitlist_operation",
         "event_evidence": "उम्मीदवार के चयन को रद्द करना और प्रतीक्षा सूची पैनल का संचालन [विज्ञापन संख्या E-I/RC/2026/2]",
-        "exam_name": "CSIR Recruitment Advt E-I/RC/2026/2",
-        "cycle_label": "Advt. E-I/RC/2026/2",
-        "related_exams": [],
+        "exam_name": "CSIR Advt No E-I/RC/2026/2 Recruitment",
+        "cycle_label": "Advt. No. E-I/RC/2026/2",
+        "related_exams": [
+          "CSIR Advt No E-I/RC/2026/2 Recruitment"
+        ],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
@@ -17230,17 +17237,15 @@
         "application_end_date": null,
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": null,
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa",
         "application_url": null,
         "important_dates": [],
-        "summary": "The Council of Scientific & Industrial Research has issued a notice regarding the cancellation of candidate selection and the operation of the waitlist panel under Advertisement Number E-I/RC/2026/2. Relevant candidates can view the official notification PDF on the CSIR recruitment portal.",
-        "uncertainties": [
-          "Specific post names and candidate details are contained in the linked PDF notice_04122026.pdf and not provided in the webpage text"
-        ],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an official update regarding Advertisement No. E-I/RC/2026/2. The notice covers the cancellation of candidate selection and the operation of the waitlist panel.",
+        "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.8-flash"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-10T03:36:19.296279+00:00"
+      "updated_at": "2026-12-10T17:34:22.504537+00:00"
     },
     "503d131ac31af0a86c647ae06ac62fbf25f42a7a1021b29a3b740f19d1ed7b83": {
       "id": "ae61605a8f04de6f",

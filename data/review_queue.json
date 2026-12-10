@@ -33541,5 +33541,67 @@
       "status": "ai_draft",
       "model": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "479bea238bd9bab1",
+    "detected_at_utc": "2026-12-10T17:34:22.504520+00:00",
+    "source_name": "CSIR",
+    "source_page": "https://www.csir.res.in/",
+    "candidate_title": "उम्मीदवार के चयन को रद्द करना और प्रतीक्षा सूची पैनल का संचालन [विज्ञापन संख्या E-I/RC/2026/2]",
+    "candidate_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa",
+    "document_sha256": "3ccb958229a86001107e41bb7a62fe275e601ed3e45d7a931f91f3973e983bf8",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "selection_cancellation_and_waitlist_operation",
+    "previous_post_id": "412711d7e952b84e",
+    "change_summary": [
+      "Event type: selection_update -> selection_cancellation_and_waitlist_operation",
+      "Examination: CSIR Recruitment Advt E-I/RC/2026/2 -> CSIR Advt No E-I/RC/2026/2 Recruitment",
+      "Exam cycle: Advt. E-I/RC/2026/2 -> Advt. No. E-I/RC/2026/2",
+      "Related exams: Not stated -> CSIR Advt No E-I/RC/2026/2 Recruitment"
+    ],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": false,
+      "post_category": "selection_update",
+      "event_type": "selection_cancellation_and_waitlist_operation",
+      "event_evidence": "उम्मीदवार के चयन को रद्द करना और प्रतीक्षा सूची पैनल का संचालन [विज्ञापन संख्या E-I/RC/2026/2]",
+      "exam_name": "CSIR Advt No E-I/RC/2026/2 Recruitment",
+      "cycle_label": "Advt. No. E-I/RC/2026/2",
+      "related_exams": [
+        "CSIR Advt No E-I/RC/2026/2 Recruitment"
+      ],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": null,
+      "notice_type": "Selection Update",
+      "post_title": "CSIR Advt E-I/RC/2026/2 Selection Cancellation and Waitlist Notice",
+      "organisation": "Council of Scientific & Industrial Research",
+      "post_names": [],
+      "advertisement_number": "E-I/RC/2026/2",
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": null,
+      "application_fee": null,
+      "selection_process": null,
+      "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa",
+      "application_url": null,
+      "important_dates": [],
+      "summary": "The Council of Scientific & Industrial Research (CSIR) has released an official update regarding Advertisement No. E-I/RC/2026/2. The notice covers the cancellation of candidate selection and the operation of the waitlist panel.",
+      "uncertainties": [],
+      "status": "ai_draft",
+      "model": "gemini-3.6-flash"
+    }
   }
 ]
