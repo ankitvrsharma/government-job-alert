@@ -440,7 +440,11 @@
     "https://www.tnpsc.gov.in/static_pdf/MVI_G3_03_2018/MVI_Judgment-13171_2024-15-06-2026.pdf",
     "https://www.tnpsc.gov.in/static_pdf/MVI_G3_03_2018/03_2018_MVI.pdf",
     "https://www.tnpsc.gov.in/english/Counselling.aspx",
-    "https://www.tnpsc.gov.in/english/notification.aspx"
+    "https://www.tnpsc.gov.in/english/notification.aspx",
+    "https://www.tnpsc.gov.in/english/press_releases.aspx",
+    "https://www.tnpsc.gov.in/english/latest_results.aspx",
+    "https://www.tnpsc.gov.in/english/DNotification.aspx",
+    "https://www.tnpsc.gov.in/english/DResultView.aspx"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1658,7 +1662,26 @@
     "2046dc3aa828b19967c9f77f8b974faf3e143c1fb3fb019d7b9c5bdafe24d6d8",
     "9c04dac38e37b76c5751e22b6bde02b644a2d09652f32a5d179f757ef4e6937c",
     "34f67891a33873ed022743d195decab901c7653ea52c025689cd231479bc263f",
-    "5b302ccc76cba7bb4f4488b28d36e59d5e80e2f1e3b8ba0ea9cf7f256f0ed6db"
+    "5b302ccc76cba7bb4f4488b28d36e59d5e80e2f1e3b8ba0ea9cf7f256f0ed6db",
+    "69c993300408eeaffb97e0ec9667a3234b2059908a636c04d82bb4ed35277158",
+    "f8c894dc06a26240ab43cc65fa96b54b27db7a15544042c9f69b8a8a3c4063d7",
+    "d827cd9ab97fe0a8b582fe1cdb3413b809f7483838d098fad6846b8bb8c48af3",
+    "6fb18c1fb68e2065e7d9618050b6aa66051eaf5dd24de5234ef24133b8899f5e",
+    "09dfb37aa9f14629edfa4a241a2d8806a5fd0e275997d9974b48d01a53b3f892",
+    "d2faed7056c4aeaabc0389a220a4a7982b702442ddd814a74ecc4ab489ebf3c2",
+    "05d4603fc488658afbf08bb1017fd01e61268c73a98798721ecb142cf320bfa5",
+    "e160ede9888d8806cbb3245f5740719169f191cee281f9b2f96f787e59ba67dd",
+    "39430636a1ff3dbe86765f1740d62cb5989c405a158de399e9d6aee342cc022f",
+    "9511a4a7a8d0229463f75b2ab6f1dd876fca6fa8c87831b0e451a03d3dfb5ad8",
+    "e502950ef214270ee44ca74177bfcfb9869868771695cd82139ee685e5865bb4",
+    "aafd1d14b76567f3aad8d426c82fb384b76e111b8f5b6ffe5c2e1d51bdb1ef75",
+    "43fe169e0a4edd69d073fcc49af07460ec39f1d35cc50383f11492c27ccf8a9b",
+    "daca56b9872fdec2941faca8eb598f9f331d4358d0921abb5b49be4ca7195ef6",
+    "75a930a2e40b5299225894ac0886048c03754ab819df52265d2df3b769dc087a",
+    "9a2496ce74ba98853625eea31d918deb1da029c235b7f8eb0cf0c1a91ad724c3",
+    "f794939beacba4655e2e677a046f8ed70014a8867654770937b8da306904e9e6",
+    "8fc2d7e22ae9e94b23ebdc9f77450c1de45cfbf8632d57fe9839dcae14355043",
+    "b54665241db83fc6583dcba354267f9bfbd5b0d8f0651512aa49c747f5280b21"
   ],
   "snapshots": {
     "https://nta.ac.in": "fd7cdfcad23d3cfc4ba53046b0c0aae8c598a9492ee54b6e211d367d6b308beb",
@@ -1809,14 +1832,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "7fb37052cf1e8277c53a1ed2dbafd9b2858e2af36524915532fe2878e32e64e5",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "15b3e8b7c19951e2e7c0a0389c75d2a1b45431170d03e9f5bf7c17d088aed3a7",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "69c993300408eeaffb97e0ec9667a3234b2059908a636c04d82bb4ed35277158",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "34f67891a33873ed022743d195decab901c7653ea52c025689cd231479bc263f",
-    "https://www.csir.res.in/hi/notification": "5b302ccc76cba7bb4f4488b28d36e59d5e80e2f1e3b8ba0ea9cf7f256f0ed6db",
+    "https://www.csir.res.in/hi/career-opportunities": "09dfb37aa9f14629edfa4a241a2d8806a5fd0e275997d9974b48d01a53b3f892",
+    "https://www.csir.res.in/hi/notification": "d2faed7056c4aeaabc0389a220a4a7982b702442ddd814a74ecc4ab489ebf3c2",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "ac715a244d0f6d6cb6605dcbf62eb246fdccaa091ab2632f0ddb846d8bb97fa5",
     "https://www.icmr.gov.in/career-results": "f25bde25b439b37180f0c485a5dc10bd0915ec1c1025a51f0742f7792bde1dbb",
@@ -1927,17 +1950,17 @@
     "https://mpscmanipur.gov.in/interview.html": "0bbe56f7e84ac0e221f9198f7467c9464892c5deadcad414f33a329522a4deec",
     "https://mpscmanipur.gov.in/final-results.html": "425cbeed97eb9efaabc7fcbb7f4dcc5668d450f1d8a95673d1b8053b7491cb25",
     "https://npsc.nagaland.gov.in/docs/rti.pdf": "67df3f940fc0ee9db7ba986c95a16fb1c4afb97fb9816d64d41c8d2ce3caca8b",
-    "https://npsc.nagaland.gov.in/notification": "a12a9fc7cc868cd9cbe0da4f6a2751027fe25870d4b8d42802512771c0ac9970",
-    "https://npsc.nagaland.gov.in": "686b1c2667ac5dc4ef8d6aaf29da9e9977710e2fab54b4b4575c70a7c2eda338",
-    "https://npsc.nagaland.gov.in/advertisement": "e8f153e1d9ada8c9c398492df6d66a1ccddac5e05ab37bbc1ecfc305519c104b",
-    "https://npsc.nagaland.gov.in/results": "2f8cdfd1e86729a58a15c5f50e6719a461926754975a8bf133f4e584ecaf076d",
-    "https://npsc.nagaland.gov.in/services/marksheet/ltd-exam": "c7796daeabe9c4f0769bf57a945f34335fd37bdae6d52d33fa1f33eef8de806b",
+    "https://npsc.nagaland.gov.in/notification": "e160ede9888d8806cbb3245f5740719169f191cee281f9b2f96f787e59ba67dd",
+    "https://npsc.nagaland.gov.in": "39430636a1ff3dbe86765f1740d62cb5989c405a158de399e9d6aee342cc022f",
+    "https://npsc.nagaland.gov.in/advertisement": "9511a4a7a8d0229463f75b2ab6f1dd876fca6fa8c87831b0e451a03d3dfb5ad8",
+    "https://npsc.nagaland.gov.in/results": "e502950ef214270ee44ca74177bfcfb9869868771695cd82139ee685e5865bb4",
+    "https://npsc.nagaland.gov.in/services/marksheet/ltd-exam": "aafd1d14b76567f3aad8d426c82fb384b76e111b8f5b6ffe5c2e1d51bdb1ef75",
     "https://npsc.nagaland.gov.in/notification/179326214285643": "a6a9f8818dcac61cac8dc21f898faaa5e8635890d1fd409f91cb46ee89843585",
     "https://npsc.nagaland.gov.in/notification/179319148522342": "a6a9b411d22fcff0806da5d754b29fe9db1f6cdfeecb2b4bb865d80f04e5b668",
     "https://npsc.nagaland.gov.in/routines/179317936779313": "2e4d5f83e4c071e3afec659b4d8a9d77bb9f00ddf01b632b6bf1ab5bb019e586",
     "https://npsc.nagaland.gov.in/results/179302304373058": "366c77509387d32196786eff221a8b6b852e933b926d4c891ec053f9a193db4f",
     "https://npsc.nagaland.gov.in/notification/179032099496984": "73911c7a86ce78c9aae6006195d849da9f2a9e69bdb39fab9c97284463670c88",
-    "https://npsc.nagaland.gov.in/applicant/exams": "0cd71b4d33c4809721c0169faa95b4ef6f5eee81d832a3d4f46ddf241fe61c17",
+    "https://npsc.nagaland.gov.in/applicant/exams": "f794939beacba4655e2e677a046f8ed70014a8867654770937b8da306904e9e6",
     "https://opsc.gov.in/Public/Pages/View_Content.aspx?id=MeNGKau42B9VX4Nn6oZfXA==": "6ffc0d3758d387af42d3c82626d0b912aa903b34fc505236145c57906ab197be",
     "https://opsc.gov.in/Public/Pages/View_Content.aspx?id=iQvy8ONZ1XeCyxFZaY2SfA==": "6ffc0d3758d387af42d3c82626d0b912aa903b34fc505236145c57906ab197be",
     "https://nta.ac.in/Download/Notice/Notice_20261107190901.pdf": "663b86ec99e3b5c2510c66841732bdc2f6c8ebdfaef1ac296069923047708084",
@@ -1992,7 +2015,7 @@
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "c2f423a03ce94a35517e2f27feafef2097e0fd1c0118b9a58dfcf8f2820bbddb",
     "https://www.icmr.gov.in/post/invitation-for-expression-of-interest-eoi-for-transfer-of-technology-of-fever-tracker-app-for-surveillance-of-health-worker-application-by-icmr-hqrs-new-delhi-last-date-of-submission-december-07-2026": "8458248739a0d725128854bc26ee3ddca81b89ea231c93aefdb969cad88a057d",
     "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-november-30-2026-till-5-30-pm": "cf8ee3719b130f84885ef8cb0dc90cd65621ccfd95a3e579c351efadf272e72c",
-    "https://cms.upsc.gov.in/active-examinations": "8fc75d0ac8838f7bcd484de9558de5cae525052f00083dfe532aaae61e89377d",
+    "https://cms.upsc.gov.in/active-examinations": "05d4603fc488658afbf08bb1017fd01e61268c73a98798721ecb142cf320bfa5",
     "https://cms.upsc.gov.in/examination-calendar": "bbe1594d09c12cda437319f68e86aa517d6692b23c2426af0442b6c028e034f0",
     "https://cms.upsc.gov.in/previous-exam-details": "c8c949a8fd3d0a23009ac0d93fd32b10754634facc6c1f0b3f8a576197d4901a",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list": "cfe639851d7de80ca4f60f3f9580b7368ed71d7c5bcb7c5f4142c7bdcf0eda00",
@@ -2045,22 +2068,22 @@
     "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-extended-december-8-2026-till-5-30-pm": "8477acba8d08d8284527a7769ea589d3929fa83d95bffe144f0d9383b6d3efa7",
     "https://www.csir.res.in/sites/default/files/2026-12/12th_csir_tkdl_iks_workshop_dec_2026.pdf": "9ea0a2d074ef50aea8bddba547af303f4eccde675bdd33eb8fc92f16586de4ee",
     "https://www.csir.res.in/sites/default/files/2026-12/ipu_lecture_dec.pdf": "3daa9a27ca86782d97c2c2af027c8281f2351d6a36fe3d97350d4fbdcbe84c47",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "9c04dac38e37b76c5751e22b6bde02b644a2d09652f32a5d179f757ef4e6937c",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "6fb18c1fb68e2065e7d9618050b6aa66051eaf5dd24de5234ef24133b8899f5e",
     "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027": "27a2afb7c6a57e6cf606a1889fb8956223f9887d143b9b83a843711eadb2014c",
     "https://ibpsreg.ibps.in/psbltoct26": "59a92ebf4884deb5b6b5042aafc90f0263808dbb16407d33a4ce16686742035f",
     "https://ibpsreg.ibps.in/sbirajmoct26": "3f102fc722dbd4abc108783f7459d1720de93b6dff7c76b6c7eb417839c3b2ec",
     "https://www.ugc.gov.in/pdfnews/8447989_Speed-Post-for-dispatch-official-documents.pdf": "395cd113fda78a0f479d4e3ae421fcf9b4bca64db62fec26ec5f6a1cab2cd410",
     "https://cms.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027": "273e2b04748c5e88a524b928ba1ffa414e51c20f9d2a83361e64c8fc771b29b2",
     "https://cms.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027": "03c55f4db480ab2629bf3853aa88eac4f9d2d6b23194a92b3456f2fc2deacf83",
-    "https://npsc.nagaland.gov.in/routines/179628636652917": "f2c1141f2c51a579b686700b074901d672fc3cd83cb9ba1b271d9c55d93e47c7",
-    "https://npsc.nagaland.gov.in/notification/179577365138572": "41a767a4800ee53a95dd3691dbae611b4a1a383080c9e8d989a751f254b5e081",
-    "https://npsc.nagaland.gov.in/results/179577187228084": "fd9c84fbbab5f18a882890d038e1a38e5641bc7918e12c3d2796227248cda571",
+    "https://npsc.nagaland.gov.in/routines/179628636652917": "daca56b9872fdec2941faca8eb598f9f331d4358d0921abb5b49be4ca7195ef6",
+    "https://npsc.nagaland.gov.in/notification/179577365138572": "75a930a2e40b5299225894ac0886048c03754ab819df52265d2df3b769dc087a",
+    "https://npsc.nagaland.gov.in/results/179577187228084": "9a2496ce74ba98853625eea31d918deb1da029c235b7f8eb0cf0c1a91ad724c3",
     "https://npsc.nagaland.gov.in/results/179562124433898": "a1f95e84988052722f0ce234f5907ebf79e9f6fb46f1f1703fa19ec2c1444ae4",
     "https://nta.ac.in/Download/Notice/Notice_20261205140749.pdf": "1dbd6dc5b448413a08e2d5c9750c9c32d1b24c5ed8759e77384052547b9063ac",
     "https://www.ugc.gov.in/pdfnews/8945505_Online-Thirukkural-Quiz-under-Kashi-Tamil-Sangamam.pdf": "efca0f445ca4c935dffbeb4f28b94608e73bd4cefad851d073cd561036a99ce8",
     "https://www.ugc.gov.in/pdfnews/8283982_Public-Notice-NET-Entrance-Test-Admission-to-PhD.pdf": "4b8ad0f9effd705a5d64fb6b7a21f4bafceb026cb7b03a75c9db11453750c3ab",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "2046dc3aa828b19967c9f77f8b974faf3e143c1fb3fb019d7b9c5bdafe24d6d8",
-    "https://npsc.nagaland.gov.in/notification/179636606193161": "07cc33f8742927573905edddcc0d0c043243bf9898647af169c0ab7b250ec6c6",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa": "d827cd9ab97fe0a8b582fe1cdb3413b809f7483838d098fad6846b8bb8c48af3",
+    "https://npsc.nagaland.gov.in/notification/179636606193161": "43fe169e0a4edd69d073fcc49af07460ec39f1d35cc50383f11492c27ccf8a9b",
     "https://www.tnpsc.gov.in/English/Results.aspx": "6aab62ab6b38f8cf980f0537cccc566afb5edc01f24eb2eaece0e5b620ecdec3",
     "https://www.tnpsc.gov.in/English/question_paper_withoutkey.html": "cf40ff80822f5e80e29d119e0ec362abc89ffe4c42bbc73ad71d100ae33d9489",
     "https://www.tnpsc.gov.in/English/answerkeys.aspx": "384803effd95279c059162a8aaee40a570853a96a4367ef82c951c3a2857de14",
@@ -2087,7 +2110,7 @@
     "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": "3e9e3f69523413c4e9a120172d5f597995353270d0fc385973f333ed1273edb6",
     "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf": "a6224a9de982d4aa5e97478c0ba5b933cbf0005741d9801b729d993a1c599aca",
     "https://ncs.gov.in/employeeGenerationSchemes": "f577002ed85d91e30971f9f306e1d9e71c406fb15232fbf2bc4c73d07ece41ee",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "f768819a5a40d960fb9ee400a8d46d3e6114f71b732bf528f61cea81e22cd09d",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "f8c894dc06a26240ab43cc65fa96b54b27db7a15544042c9f69b8a8a3c4063d7",
     "https://www.tnpsc.gov.in/static_pdf/document/dpc-faq.pdf": "20a4cbcbfb0af9f0299bc91d83b96b1c37dab9440271b9e0ba7687bf5dd3dbca",
     "https://www.tnpsc.gov.in/static_pdf/document/con-faq.pdf": "96c0fa1eda36cc4274b635153e97581332da126972f0012a7589d68da6e308a9",
     "https://www.tnpsc.gov.in/static_pdf/Governmentusers/concurrence-checklist.pdf": "ed4c24dd9672b514e1602705f794b0f8bef020ad7abe5be8a2543156d5178647",
@@ -2098,7 +2121,11 @@
     "https://www.tnpsc.gov.in/static_pdf/MVI_G3_03_2018/MVI_Judgment-13171_2024-15-06-2026.pdf": "0aa21b377140a28c1b81fb952a0915fad61a2ae125d76d0e131eb40b0732c404",
     "https://www.tnpsc.gov.in/static_pdf/MVI_G3_03_2018/03_2018_MVI.pdf": "578e39c8e212b756da497ff4dac3f00f084db336edb841e94e7122b592e89543",
     "https://www.tnpsc.gov.in/english/Counselling.aspx": "1ae897d15d65f5a80164ecd2a09cad43e67820ed6b879a476fef00da09f621eb",
-    "https://www.tnpsc.gov.in/english/notification.aspx": "3093052a5994d79cb62f19fa769b052241fb87e85b442a4eb7cb4235855033b1"
+    "https://www.tnpsc.gov.in/english/notification.aspx": "3093052a5994d79cb62f19fa769b052241fb87e85b442a4eb7cb4235855033b1",
+    "https://www.tnpsc.gov.in/english/press_releases.aspx": "8fc2d7e22ae9e94b23ebdc9f77450c1de45cfbf8632d57fe9839dcae14355043",
+    "https://www.tnpsc.gov.in/english/latest_results.aspx": "b54665241db83fc6583dcba354267f9bfbd5b0d8f0651512aa49c747f5280b21",
+    "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
+    "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -17024,27 +17051,27 @@
       "updated_at": "2026-12-04T03:45:38.575190+00:00"
     },
     "34ce77197ccec2a330e2148aa1b07d83e24f48dc80a76ca661480ae419364b73": {
-      "id": "ac19d1963dd465d9",
+      "id": "45d7df3eaf143652",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "selection_update",
-        "event_type": "clarification",
-        "event_evidence": "The Commission hereby clarifies as follows regarding document verification and short listing of 3 (Three) candidates.",
-        "exam_name": "Nagaland Public Service Commission CESE 2026",
-        "cycle_label": "CESE 2026",
+        "event_type": "clarification_shortlist",
+        "event_evidence": "During physical verification, some documents submitted by the candidates and documents uploaded in the One Time Registration (OTR) had discrepancies. Therefore, the Commission decided to re-verify all documents where it was detected that the PhD scores of 3 candidates was not added in the Academic Weight-age which otherwise qualifies them for Viva Voce. Accordingly, these 3 candidates were later called for the Interview.",
+        "exam_name": "NPSC CESE 2026",
+        "cycle_label": "2026",
         "related_exams": [
-          "Nagaland Public Service Commission CESE 2026"
+          "NPSC CESE 2026"
         ],
         "result_url": null,
         "result_declared": false,
         "related_notice": "No.NPSC/EXAM-5/2022 dated 25th November, 2026",
         "event_date": "2026-11-27",
         "previous_event_date": null,
-        "change_reason": null,
+        "change_reason": "PhD scores of 3 candidates were omitted during initial academic weightage calculation",
         "recruitment_evidence": null,
         "notice_type": "Clarification",
-        "post_title": "Nagaland Public Service Commission CESE 2026 Clarification Notice",
+        "post_title": "NPSC CESE 2026 Interview Shortlist Clarification Issued",
         "organisation": "Nagaland Public Service Commission",
         "post_names": [],
         "advertisement_number": "NPSC/EXAM-21/2023",
@@ -17057,38 +17084,36 @@
         "selection_process": null,
         "official_notification_url": "https://npsc.nagaland.gov.in/notification/179577365138572",
         "application_url": null,
-        "important_dates": [
-          "Published Date: 27-11-2026"
-        ],
-        "summary": "The Nagaland Public Service Commission has issued a clarification regarding the CESE 2026 recruitment process following document discrepancies. The update explains the inclusion of three additional candidates for interview after re-verifying academic weight-ages.",
+        "important_dates": [],
+        "summary": "The Nagaland Public Service Commission (NPSC) has issued a clarification regarding the Combined Educational Services Examination (CESE) 2026 results. Upon re-verifying candidate documents, PhD scores for three candidates were incorporated into their academic weightage, qualifying them for the viva voce interview.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.5-flash-lite"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-13T05:03:00.807509+00:00"
+      "updated_at": "2026-12-14T04:12:44.867290+00:00"
     },
     "04c688e63b7bd8e23c685bd7b408c1f253a80c124433400ba5b680f85b287bca": {
-      "id": "06c2d326318d82d2",
+      "id": "2c72ce9bb423d3bb",
       "draft": {
         "is_relevant_notice": true,
-        "is_recruitment_notice": true,
-        "post_category": "selection_update",
-        "event_type": "selection_update",
-        "event_evidence": "the candidate Bearing Roll.No 26E0098 IMSANENLA C JAMIR with M.A English is recommended as per Advertisement No.NPSC-1/CESE 2026",
-        "exam_name": "Nagaland CESE 2026",
+        "is_recruitment_notice": false,
+        "post_category": "corrigendum",
+        "event_type": "corrigendum",
+        "event_evidence": "In continuation to the Commission Notification even No.NPSC/CESE 2012 dated 25 th November, 2026, the rectification is shown as under: For Item No. 15 Assistant Professor (Ao) under Higher Education department in place Roll.No 26E0097 YIMKOTONG S AIER , with M.A Linguistics, the candidate Bearing Roll.No 26E0098 IMSANENLA C JAMIR with M.A English is recommended as per Advertisement No.NPSC-1/CESE 2026.",
+        "exam_name": "NPSC CESE 2026",
         "cycle_label": "2026",
         "related_exams": [
-          "Nagaland CESE 2026"
+          "NPSC CESE 2026"
         ],
         "result_url": "https://npsc.nagaland.gov.in/results/179577187228084",
         "result_declared": true,
         "related_notice": "No.NPSC/CESE 2012 dated 25th November, 2026",
         "event_date": "2026-11-27",
-        "previous_event_date": null,
-        "change_reason": "Rectification of candidate recommendation for Assistant Professor (Ao)",
-        "recruitment_evidence": "Assistant Professor (Ao) under Higher Education department",
-        "notice_type": "Corrigendum / Notification",
-        "post_title": "NPSC CESE 2026 Assistant Professor Recommendation Rectification",
+        "previous_event_date": "2026-11-25",
+        "change_reason": "Rectification of recommended candidate for Item No. 15 Assistant Professor (Ao) under Higher Education department",
+        "recruitment_evidence": null,
+        "notice_type": "Corrigendum",
+        "post_title": "NPSC CESE 2026 Assistant Professor Recommendation Corrigendum Issued",
         "organisation": "Nagaland Public Service Commission",
         "post_names": [
           "Assistant Professor (Ao)"
@@ -17103,41 +17128,39 @@
         "selection_process": null,
         "official_notification_url": "https://npsc.nagaland.gov.in/results/179577187228084",
         "application_url": null,
-        "important_dates": [
-          "2026-11-27"
-        ],
-        "summary": "The Nagaland Public Service Commission has issued a rectification notice regarding the recommendation of candidates for the Assistant Professor (Ao) post under the Higher Education Department through CESE 2026. A new candidate has been recommended following a correction to the earlier notification.",
+        "important_dates": [],
+        "summary": "The Nagaland Public Service Commission has released a corrigendum to its earlier recommendation notification for CESE 2026. For Item No. 15 Assistant Professor (Ao) in the Higher Education department, Roll No. 26E0098 (Imsanenla C Jamir) has been recommended in place of Roll No. 26E0097.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.5-flash-lite"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-13T05:03:03.432468+00:00"
+      "updated_at": "2026-12-14T04:12:56.009067+00:00"
     },
     "98f74982aa14fb427f5cfe707aa35fbad0e7e55e4bd7a6b77d4fd7c58fb77fc1": {
-      "id": "b64efeca2d539ec3",
+      "id": "87076d5a8d2311f2",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
-        "post_category": "corrigendum",
-        "event_type": "corrigendum",
-        "event_evidence": "CORRIGENDUM/NOTIFICATION No.NPSC/EXAM-21/2023 dt. 27.11.2026 (CESE 2026) Published on : 27-11-2026 03:01 pm",
-        "exam_name": "Common Educational Services Examination 2026",
+        "post_category": "result",
+        "event_type": "result_declaration",
+        "event_evidence": "No. NPSC/EXAM-5/2022 dt. 25.11.2026 (Final Results of Common Educational Services Examination 2026) Published on : 25-11-2026 09:10 pm",
+        "exam_name": "NPSC Common Educational Services Examination 2026",
         "cycle_label": "2026",
         "related_exams": [
-          "Common Educational Services Examination 2026",
-          "Limited Departmental Examination 2022",
-          "NCS, NPS & Allied Services Examination 2025",
-          "Combined Technical Services Examination 2025"
+          "NPSC Common Educational Services Examination 2026",
+          "NPSC NCS, NPS & Allied Services Examination 2025",
+          "NPSC Combined Technical Services Examination 2025",
+          "NPSC Limited Departmental Examination 2022"
         ],
-        "result_url": null,
-        "result_declared": false,
-        "related_notice": "Notification No. NPSC/EXAM-5/2022 dt. 25.11.2026 (Final Results of Common Educational Services Examination 2026)",
+        "result_url": "https://npsc.nagaland.gov.in/results",
+        "result_declared": true,
+        "related_notice": "No.NPSC/EXAM-21/2023",
         "event_date": "2026-11-27",
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "Corrigendum / Notification",
-        "post_title": "NPSC CESE 2026 Corrigendum Released",
+        "notice_type": "result",
+        "post_title": "NPSC CESE 2026 Final Results Declared",
         "organisation": "Nagaland Public Service Commission",
         "post_names": [],
         "advertisement_number": "No.NPSC/EXAM-21/2023",
@@ -17151,16 +17174,15 @@
         "official_notification_url": "https://npsc.nagaland.gov.in/results",
         "application_url": null,
         "important_dates": [
-          "2026-11-27: Published Corrigendum/Notification No.NPSC/EXAM-21/2023 (CESE 2026)",
-          "2026-11-25: Published Final Results of Common Educational Services Examination 2026",
-          "2026-10-26: Published Written Results of Common Educational Services Examination 2026"
+          "2026-11-25: Final Results of Common Educational Services Examination 2026 Published",
+          "2026-11-27: Corrigendum/Notification Published"
         ],
-        "summary": "The Nagaland Public Service Commission (NPSC) has issued a corrigendum/notification regarding the Common Educational Services Examination (CESE) 2026. This follows the declaration of the CESE 2026 final results in late November 2026.",
+        "summary": "The Nagaland Public Service Commission has released the final results for the Common Educational Services Examination 2026 along with a subsequent corrigendum. Candidates who appeared for the exam can access the result notifications directly on the official NPSC portal.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.8-flash"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-12T17:31:41.996443+00:00"
+      "updated_at": "2026-12-14T04:11:41.200034+00:00"
     },
     "1a91f488a49376b6d33cf5ddbed4ce9629d9eb5035233b1d22cddf9a8443ee3a": {
       "id": "e2e5085715597a69",
@@ -17553,28 +17575,27 @@
       "updated_at": "2026-12-12T06:19:38.044799+00:00"
     },
     "851fabebb2ee3aa7bb97c358dfb07d6e5771393b0b4e5162f247628f6afd915a": {
-      "id": "04655fb778eec39b",
+      "id": "8ac6be138c5f29c6",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
-        "post_category": "exam_schedule",
+        "post_category": null,
         "event_type": "exam_schedule",
-        "event_evidence": "Routine for Stenographer Examination 2026 New 03-12-2026 01:56 pm • routines",
+        "event_evidence": "Routine for Stenographer Examination 2026 Published on : 03-12-2026",
         "exam_name": "NPSC Stenographer Examination 2026",
         "cycle_label": "2026",
         "related_exams": [
-          "NPSC Stenographer Examination 2026",
-          "NPSC Combined Educational Services Examination 2026"
+          "NPSC Stenographer Examination 2026"
         ],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
-        "event_date": "2026-12-03",
+        "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
         "notice_type": "exam_schedule",
-        "post_title": "NPSC Stenographer Exam 2026 Routine Released",
+        "post_title": "NPSC Stenographer Examination 2026 Routine Released",
         "organisation": "Nagaland Public Service Commission",
         "post_names": [
           "Stenographer"
@@ -17587,18 +17608,19 @@
         "application_end_date": null,
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": "https://npsc.nagaland.gov.in/",
+        "official_notification_url": "https://npsc.nagaland.gov.in/routines/179628636652917",
         "application_url": null,
         "important_dates": [
-          "2026-12-03: Routine for Stenographer Examination 2026 released",
-          "2026-12-04: Guidelines for Conducting Speed Test for Stenographers published"
+          "2026-12-03 (Routine Published Date)"
         ],
-        "summary": "The Nagaland Public Service Commission has published the examination routine and speed test guidelines for the Stenographer Examination 2026. Candidates can view the full schedule and instructions on the official NPSC portal.",
-        "uncertainties": [],
+        "summary": "The Nagaland Public Service Commission (NPSC) has released the official routine for the Stenographer Examination 2026. Detailed exam schedules are available to view via the official portal attachment.",
+        "uncertainties": [
+          "Specific exam dates are provided in the downloadable attachment and not detailed directly in the notice text."
+        ],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-06T11:06:38.541231+00:00"
+      "updated_at": "2026-12-14T04:12:16.908976+00:00"
     },
     "ddb8f78c1822c79309e059604a8a52218f3280f1495c9f4bdf6780e77975f85b": {
       "id": "c8506f2c4e3fcd2a",
@@ -17973,28 +17995,29 @@
       "updated_at": "2026-12-05T21:02:04.450492+00:00"
     },
     "a861b0e045e3f6f89d9e053102d17f929c0d60366ef9c708e1664aca2e617d7f": {
-      "id": "36f7c75a907d71f2",
+      "id": "6bba45f41a87783f",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "result",
-        "event_type": "result",
-        "event_evidence": "Results of Departmental Examinations Click on the Month and Year of Examination",
+        "event_type": "result_declaration",
+        "event_evidence": "DEPARTMENTAL EXAMINATIONS - MAY 2026 - 06/11/2026",
         "exam_name": "TNPSC Departmental Examinations",
-        "cycle_label": null,
+        "cycle_label": "May 2026",
         "related_exams": [
           "TNPSC Departmental Examinations May 2026",
-          "TNPSC Departmental Examinations December 2025"
+          "Second Class Language Test May 2026",
+          "Third Class Language Test May 2026"
         ],
-        "result_url": "https://www.tnpsc.gov.in/English/DResultView.aspx",
+        "result_url": "https://www.tnpsc.gov.in/english/DResultView.aspx",
         "result_declared": true,
         "related_notice": null,
-        "event_date": null,
+        "event_date": "2026-11-06",
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
         "notice_type": "result",
-        "post_title": "TNPSC Departmental Examinations Results",
+        "post_title": "TNPSC Departmental Examinations May 2026 Result Released",
         "organisation": "Tamil Nadu Public Service Commission",
         "post_names": [],
         "advertisement_number": null,
@@ -18005,15 +18028,17 @@
         "application_end_date": null,
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": null,
+        "official_notification_url": "https://www.tnpsc.gov.in/english/DResultView.aspx",
         "application_url": null,
-        "important_dates": [],
-        "summary": "Tamil Nadu Public Service Commission has released the results for various departmental examinations including the May 2026 and December 2025 sessions. Candidates who appeared for the exams can check their results on the official TNPSC website.",
+        "important_dates": [
+          "Result Declaration Date: 06/11/2026"
+        ],
+        "summary": "Tamil Nadu Public Service Commission has released the results for the Departmental Examinations May 2026 session, including the Second Class and Third Class Language Tests. Candidates can access their results directly through the official TNPSC employee portal.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.5-flash-lite"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-05T21:02:06.648868+00:00"
+      "updated_at": "2026-12-14T04:17:13.021804+00:00"
     },
     "387f04235784a3bd28d44dd09a331932859a427ebada6a87866e494b552ae04b": {
       "id": "ef0e0990b65a2d07",
@@ -18195,13 +18220,13 @@
       "updated_at": "2026-12-05T21:02:19.660112+00:00"
     },
     "b4b77cfdd57e261ff07f84dbf9c91f0019d8caaee0b819e80375b26293682b7a": {
-      "id": "77d291fdc34de4ca",
+      "id": "958bad1e8b5c6d61",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
-        "event_type": null,
-        "event_evidence": null,
+        "event_type": "vacancy",
+        "event_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
         "exam_name": "CSIR-CMERI Security Assistant Recruitment",
         "cycle_label": null,
         "related_exams": [],
@@ -18212,8 +18237,8 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
-        "notice_type": "Recruitment Advertisement",
-        "post_title": "CSIR CMERI Security Assistant Recruitment 2026",
+        "notice_type": "advertisement",
+        "post_title": "CSIR-CMERI Security Assistant Recruitment 2026",
         "organisation": "CSIR - Central Mechanical Engineering Research Institute (CSIR-CMERI)",
         "post_names": [
           "Security Assistant"
@@ -18226,19 +18251,22 @@
         "application_end_date": "2027-01-12",
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": null,
+        "official_notification_url": "advt_security_assistant_csir_cmeri_hnd.pdf",
         "application_url": null,
         "important_dates": [
-          "Application deadline: 12/01/2027"
+          "Application deadline: 2027-01-12"
         ],
-        "summary": "CSIR-CMERI has released an advertisement for the recruitment of Security Assistant. Interested candidates must submit their applications by 12 January 2027.",
+        "summary": "CSIR-CMERI has published an advertisement for the recruitment of Security Assistant posts. The last date to apply is 12 January 2027.",
         "uncertainties": [
-          "Details regarding vacancies, qualifications, fee, and full schedule are contained in the attached PDF file and not displayed in the web page text."
+          "vacancy count",
+          "qualification",
+          "application start date",
+          "application process"
         ],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-13T16:40:19.740029+00:00"
+      "updated_at": "2026-12-14T04:02:11.979880+00:00"
     },
     "ab7c194bb462f9f7ae52dd701265bd138a71b700f49aa29632ea278a44fbe1e5": {
       "id": "fee3ea92e65b8bfa",
@@ -19407,17 +19435,17 @@
       "updated_at": "2026-12-11T06:15:40.078933+00:00"
     },
     "59229195fe47603c97b63276d197e592aa5ba7d0e4786f9a2b23964bc009ae49": {
-      "id": "10fd5fbc3df60d1f",
+      "id": "49d060fe7bd23659",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "result",
         "event_type": "result",
-        "event_evidence": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम result_hrdg_hnd.pdf",
-        "exam_name": "CSIR HRDG Jigyasa Recruitment 2026",
-        "cycle_label": "Advt. HRDG/JIGYASA/01/2026",
+        "event_evidence": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम",
+        "exam_name": "CSIR HRDG Jigyasa Walk-in Interview",
+        "cycle_label": "Advt. HRDG/Jigyasa/01/2026",
         "related_exams": [
-          "CSIR HRDG Jigyasa Recruitment 2026"
+          "CSIR HRDG Jigyasa Walk-in Interview"
         ],
         "result_url": null,
         "result_declared": true,
@@ -19426,11 +19454,11 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "Result",
+        "notice_type": "result",
         "post_title": "CSIR HRDG Jigyasa 2026 Walk-in Interview Result Declared",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [],
-        "advertisement_number": "HRDG/JIGYASA/01/2026",
+        "advertisement_number": "HRDG/Jigyasa/01/2026",
         "vacancy_count": null,
         "qualification": null,
         "age_limit": null,
@@ -19441,16 +19469,16 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae",
         "application_url": null,
         "important_dates": [
-          "2026-11-30: Walk-in interview date"
+          "2026-11-30: Date of walk-in interview"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has released the results for the walk-in interviews conducted on November 30, 2026, under advertisement number HRDG/JIGYASA/01/2026. Candidates who attended the interview can check the result document published on the official CSIR portal.",
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has declared the result of the walk-in interview conducted on 30 November 2026 under advertisement number HRDG/Jigyasa/01/2026. Candidates who attended the selection interview can check their selection status via the official result notification.",
         "uncertainties": [
           "Specific post names are not detailed in the notice text."
         ],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-13T16:37:15.808712+00:00"
+      "updated_at": "2026-12-14T03:59:31.802915+00:00"
     },
     "10620620bb32b68c8ca786c8a732006e7edba54a8723c339c5b2a20f4768e8b7": {
       "id": "306d5230c4276c38",
@@ -20429,6 +20457,154 @@
         "model": "gemini-3.5-flash-lite"
       },
       "updated_at": "2026-12-13T05:04:51.101377+00:00"
+    },
+    "cd33e3a4cbe2dcea6ecf0ca7141c027c8c6497e8a0b56fcd40d90a0befd51148": {
+      "id": "c4b50e4837f46180",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "exam_calendar",
+        "event_type": "exam_schedule",
+        "event_evidence": "List of active examinations Examination Name Examination Notice No. Date of Commencement of Examination Last date for submission of Application",
+        "exam_name": "UPSC Active Examinations 2026–2027",
+        "cycle_label": null,
+        "related_exams": [
+          "Combined Defence Services Examination (I), 2027",
+          "National Defence Academy and Naval Academy Examination (I), 2027",
+          "CISF AC(EXE) LDCE-2027",
+          "Engineering Services (Preliminary) Examination, 2027",
+          "Combined Geo-Scientist (Preliminary) Examination, 2027"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "exam_calendar",
+        "post_title": "UPSC Active Examinations Schedule 2026–2027",
+        "organisation": "Union Public Service Commission",
+        "post_names": [],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://cms.upsc.gov.in/active-examinations/",
+        "application_url": null,
+        "important_dates": [
+          "CISF AC(EXE) LDCE-2027 application deadline: 15 Dec 2026, 06:00 PM",
+          "CDS Examination (I), 2027 application deadline: 22 Dec 2026, 06:00 PM",
+          "NDA and NA Examination (I), 2027 application deadline: 22 Dec 2026, 06:00 PM",
+          "Combined Geo-Scientist (Preliminary) Examination, 2027 exam date: 10 Jan 2027",
+          "Engineering Services (Preliminary) Examination, 2027 exam date: 31 Jan 2027",
+          "CISF AC(EXE) LDCE-2027 exam date: 14 Mar 2027",
+          "CDS Examination (I), 2027 exam date: 11 Apr 2027",
+          "NDA and NA Examination (I), 2027 exam date: 11 Apr 2027"
+        ],
+        "summary": "The Union Public Service Commission has published the latest schedule and application deadlines across ongoing examinations. Active application windows include the CISF AC(EXE) LDCE-2027 ending 15 December 2026, and CDS (I) 2027 and NDA & NA (I) 2027 ending 22 December 2026.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.8-flash"
+      },
+      "updated_at": "2026-12-14T04:05:20.421110+00:00"
+    },
+    "3c2aae2f25e545bd962f94fb6a22cae5467ecffe7d4d09c3f5b10c0237502326": {
+      "id": "d849d8e06baebfca",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": null,
+        "event_type": "admit_card",
+        "event_evidence": "Download Hall Ticket – Press release regarding.",
+        "exam_name": "TNPSC Combined Technical Services Examination (Interview Posts) 2026",
+        "cycle_label": "Notification No. 08/2026",
+        "related_exams": [
+          "TNPSC Combined Technical Services Examination (Interview Posts) 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "Press Release",
+        "post_title": "TNPSC Combined Technical Services Exam 2026 Hall Ticket Released",
+        "organisation": "Tamil Nadu Public Service Commission",
+        "post_names": [
+          "Combined Technical Services (Interview Posts)"
+        ],
+        "advertisement_number": "08/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.tnpsc.gov.in/english/press_releases.aspx",
+        "application_url": null,
+        "important_dates": [
+          "Press Release Date: 2026-12-08"
+        ],
+        "summary": "Tamil Nadu Public Service Commission has issued a press release regarding hall tickets for the Combined Technical Services Examination (Interview Posts) under Notification No. 08/2026. Candidates appearing for the Computer Based Test can download their hall tickets from the official TNPSC website.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-14T04:15:40.784304+00:00"
+    },
+    "120b9ce38f19e285780edf76293d2418ddbec3157bb4487914df76d8d55c9873": {
+      "id": "46d7ba4d6732b109",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "result",
+        "event_type": "result_declared",
+        "event_evidence": "Written exam results were declared on 28/03/2025, with publication lists published on 10/10/2025 and 24/10/2025.",
+        "exam_name": "TNPSC Combined Technical Services Examination (Diploma/ITI Level)",
+        "cycle_label": "Advt. No. 11/2024",
+        "related_exams": [
+          "TNPSC Combined Technical Services Examination (Diploma/ITI Level)"
+        ],
+        "result_url": "https://www.tnpsc.gov.in/english/latest_results.aspx",
+        "result_declared": true,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "result",
+        "post_title": "TNPSC Combined Technical Services Diploma ITI Level Result",
+        "organisation": "Tamil Nadu Public Service Commission",
+        "post_names": [],
+        "advertisement_number": "11/2024",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.tnpsc.gov.in/english/latest_results.aspx",
+        "application_url": null,
+        "important_dates": [
+          "Written Examination: 2024-11-09 to 2025-02-17",
+          "Written Exam Result Released: 2025-03-28",
+          "Publication List 1 Released: 2025-10-10",
+          "Publication List 2 Released: 2025-10-24"
+        ],
+        "summary": "Tamil Nadu Public Service Commission has declared the results and publication lists for the Combined Technical Services Examination (Diploma/ITI Level) under Notification No. 11/2024. Candidates can check their selection and counseling details on the official TNPSC website.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-14T04:15:56.695950+00:00"
     }
   }
 }
