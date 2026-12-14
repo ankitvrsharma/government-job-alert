@@ -444,7 +444,8 @@
     "https://www.tnpsc.gov.in/english/press_releases.aspx",
     "https://www.tnpsc.gov.in/english/latest_results.aspx",
     "https://www.tnpsc.gov.in/english/DNotification.aspx",
-    "https://www.tnpsc.gov.in/english/DResultView.aspx"
+    "https://www.tnpsc.gov.in/english/DResultView.aspx",
+    "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1681,10 +1682,14 @@
     "9a2496ce74ba98853625eea31d918deb1da029c235b7f8eb0cf0c1a91ad724c3",
     "f794939beacba4655e2e677a046f8ed70014a8867654770937b8da306904e9e6",
     "8fc2d7e22ae9e94b23ebdc9f77450c1de45cfbf8632d57fe9839dcae14355043",
-    "b54665241db83fc6583dcba354267f9bfbd5b0d8f0651512aa49c747f5280b21"
+    "b54665241db83fc6583dcba354267f9bfbd5b0d8f0651512aa49c747f5280b21",
+    "c596bf1ffa1dfacf759c4cb6d88fe8b6058d4ad64dfc9acfd83cf90ad28a691a",
+    "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
+    "1f2288d19fabd73128cc2102ceed9b158b87dcd346d33db5d92761224cfda817",
+    "42a7256747b615e70f566c29d8c5e67be92634adf9486afd6bc6433cda3a1e42"
   ],
   "snapshots": {
-    "https://nta.ac.in": "fd7cdfcad23d3cfc4ba53046b0c0aae8c598a9492ee54b6e211d367d6b308beb",
+    "https://nta.ac.in": "c596bf1ffa1dfacf759c4cb6d88fe8b6058d4ad64dfc9acfd83cf90ad28a691a",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1826,8 +1831,8 @@
     "https://www.ugc.gov.in/pdfnews/4043441_India_france-year-of-innovation.pdf": "f6d33ad1fed2360f0396a0808d2dcd6733832b771afd0dcab2ce4a05f0ee39a2",
     "https://www.ugc.gov.in/pdfnews/7145009_INCP2-Letter.pdf": "a74f72ebc101db2ee0c730fe06791018a96edbd43f9773fccb3cfb84c77b07ad",
     "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf": "9eda25d8d8b02f2b7468c1f765fd848ee855d4762fbbf701381eb4d7fda84efc",
-    "https://ncs.gov.in": "eb1151374ac03297a6e75f4f95b1761aa8a6785ca381b61f9eaa52c22c1f0738",
-    "https://ncs.gov.in/career-counsellors": "39b5aaa8dab2af53b3821b1a541249ce98f69f7a98e9ec2ff53cd72b884ec7da",
+    "https://ncs.gov.in": "1f2288d19fabd73128cc2102ceed9b158b87dcd346d33db5d92761224cfda817",
+    "https://ncs.gov.in/career-counsellors": "42a7256747b615e70f566c29d8c5e67be92634adf9486afd6bc6433cda3a1e42",
     "https://ncs.gov.in/career-center": "4d0a126802fdc4ad6a1b4bbe3db7eaa0ad38a422a4c2fc5f7886cb0a3d7df1ef",
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "7fb37052cf1e8277c53a1ed2dbafd9b2858e2af36524915532fe2878e32e64e5",
@@ -1867,7 +1872,7 @@
     "https://sbi.bank.in/web/careers/roles-sbi": "3e18853bcd2e875d9e41a493168bdb1a269ad59a2b5a1e14ecbe4b5fc85a62ba",
     "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf": "5124f76a27644e210e49d71be51a100e6536d8addc76768b7a451c84c92e7ebd",
     "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf": "8f143624019bc9a242842337c5f9e35b513fe9499da7e053f9721cf717651189",
-    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "eb1151374ac03297a6e75f4f95b1761aa8a6785ca381b61f9eaa52c22c1f0738",
+    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "1f2288d19fabd73128cc2102ceed9b158b87dcd346d33db5d92761224cfda817",
     "https://www.csir.res.in/sites/default/files/2025-09/security-audit-2025_d10.pdf": "67f72071c007fd9042cf8eca438088a1a5ec8c7992fbbce85efcea9f2f953a45",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1791972387_carassistivetechcall_v2.pdf": "cf8c637bb2245c1c30254bb63865a674cb431e45df19b73d91af937109fe56c1",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf": "24abb00705351667dfb0689478316eb7b6387bae4c8dc68a8650ac35812c630d",
@@ -2125,7 +2130,8 @@
     "https://www.tnpsc.gov.in/english/press_releases.aspx": "8fc2d7e22ae9e94b23ebdc9f77450c1de45cfbf8632d57fe9839dcae14355043",
     "https://www.tnpsc.gov.in/english/latest_results.aspx": "b54665241db83fc6583dcba354267f9bfbd5b0d8f0651512aa49c747f5280b21",
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
-    "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95"
+    "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
+    "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
