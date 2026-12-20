@@ -454,7 +454,9 @@
     "https://cms.upsc.gov.in/active-examinations/cbi-dsp-ldce-3",
     "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf",
     "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf",
-    "https://www.ibps.in/index.php/clerical-cadre-xvi"
+    "https://www.ibps.in/index.php/clerical-cadre-xvi",
+    "https://ibpsreg.ibps.in/crnssbloct26",
+    "https://ibpsreg.ibps.in/nseclnove26"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1802,10 +1804,23 @@
     "3ddbecbb2ebf221592eef633505c9c02e079f2cf80c8a92e71fb5a346f08b9e2",
     "35f05a12bb59eaa3880b8bc460651f0430c7f3a727fae9011bc1a147d2b177ed",
     "648e36b615955380590eddd4c8c8c91e28d2e7340726decf8eb19ad4f6f93492",
-    "04879061b7c7b6ba7da53fa439ae9048dd60bf2978361f07461d1fce9ca5f29d"
+    "04879061b7c7b6ba7da53fa439ae9048dd60bf2978361f07461d1fce9ca5f29d",
+    "487923c936fea30802c5bec80e4f2a48d27b06a2d7a61e0e4b170963a005c035",
+    "026407fcb9859121b0531bf337e9f5f59aedf36074c4531ec5d37ca411d95983",
+    "c7f3063edef6743b695dce1c2502c5c6ab2b53905b2c88844a3be96ab2b045f4",
+    "6cb3088029e346bc3f5591756178b910ed9c58a8dca2166edb4d759648df68da",
+    "df34ec2153cf8d68292fe5970682b62a44774dc02c44ed3cc1f231673d1e734b",
+    "83de70fe1fd9798b5fa1cb4e3abe17049b2eee41810f7305a9f944b071963e7e",
+    "a70b24d1cb30a78cf95afafbf650884d35d41f46b944d8ff12d7b379a938ba9b",
+    "7efec67432927c15072c087de6336aa57f72b5da85cda2d57b5cd67d52990850",
+    "a7e30a55e083f1fbc3a36d69b2a1c00001dc129c6e719acbb641377569377f2b",
+    "ab407a7a00d4e37a2a91d9c052a7436b8436d0cc9515bba87211afc205ad8c5a",
+    "b3d4d1967458c8c00f6155a03cf5c3c4b8103ab3387ef0dfa634ec3cb4cf234e",
+    "22e9ed7d4b766735fb4f1ef129ff821e92ba2a840e0a16f859d95b824e55e293",
+    "189fab0ce941a66acec014e21670615df5a9d578f0282f5e263880bd3e0edf63"
   ],
   "snapshots": {
-    "https://nta.ac.in": "d58e5d543726f8a18627278be673a1a9bf118eeadfbc4667a1f6b8a75c15cc9d",
+    "https://nta.ac.in": "487923c936fea30802c5bec80e4f2a48d27b06a2d7a61e0e4b170963a005c035",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1953,14 +1968,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c7bdfdfd2757c6f46cd080aa648638bec88c2a83a151685a09d7cb806314caef",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "85356107a4086a8c7099f21029d5b48d104bb5aea35c993c66dacec119ff560f",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "026407fcb9859121b0531bf337e9f5f59aedf36074c4531ec5d37ca411d95983",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "35f05a12bb59eaa3880b8bc460651f0430c7f3a727fae9011bc1a147d2b177ed",
-    "https://www.csir.res.in/hi/notification": "648e36b615955380590eddd4c8c8c91e28d2e7340726decf8eb19ad4f6f93492",
+    "https://www.csir.res.in/hi/career-opportunities": "df34ec2153cf8d68292fe5970682b62a44774dc02c44ed3cc1f231673d1e734b",
+    "https://www.csir.res.in/hi/notification": "83de70fe1fd9798b5fa1cb4e3abe17049b2eee41810f7305a9f944b071963e7e",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "958fc772429b9ba16264a747195f3eccecd49afbe70a4b5a68761b6f9c679a0c",
     "https://www.icmr.gov.in/career-results": "7a645e8ca46a257ed098c5d1e1984eff8db872c9ccb2d0689e781ec36dd368a0",
@@ -2095,12 +2110,12 @@
     "https://www.ugc.gov.in/pdfnews/9707555_Kashi-Tamil-Sangamam-KTS.pdf": "8e62c6a730a1e2705a5918f12c74a46e551697b278e30fa5a97fca7205925004",
     "https://www.icmr.gov.in/icmrobject/uploads/Events/1794455805_srma_workshopflyer_f.pdf": "557a12ba280ca3c4ae0e19c81f5675b49e0daade523bf8e13863cd38cba5045c",
     "https://www.ibps.in/index.php/careers": "9cf2ff8f346fc3ca8bfc7d81f5417f1825e5bf580b34ed3835d57e0c9dd5d83a",
-    "https://www.ibps.in/index.php/rural-bank-xv": "509b9e3d9f1fb48a379ded359a10cdcf6dbf8f88011321290dcb80f707a1a73e",
+    "https://www.ibps.in/index.php/rural-bank-xv": "a70b24d1cb30a78cf95afafbf650884d35d41f46b944d8ff12d7b379a938ba9b",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf": "9379acfcad5750585ead182b5b0660fde89b324a8a2fa79dce9a9a9e69f73ebe",
     "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf": "2293242c12b406cdee2e6c47693048a77bfdb2980606cf8a3e66e7e3d72154bd",
     "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf": "6f5bb1a7f660c12ab030a8080813c79e7273cd452fe3f13074615935e3b8cd40",
-    "https://www.ibps.in/index.php/recruitment": "e119ce78ac818fa5a17c3ea3a26838932ba696459bf8f6aea8e4204a2a10a569",
+    "https://www.ibps.in/index.php/recruitment": "7efec67432927c15072c087de6336aa57f72b5da85cda2d57b5cd67d52990850",
     "https://www.ibps.in/index.php/services": "a3c36f3f402481d0ed6c8da271d7df8435045f7463dd69b8c70edd79d9695fb9",
     "https://mpscmanipur.gov.in/files/GAT_CE.pdf": "d71a868bfca828a98866d62fbe05804759b22b974c04cf80ce023f37815fdba2",
     "https://mpscmanipur.gov.in/files/GAT_EE.pdf": "56fdaa768bd9478916e9ef3c28df153e2c8e7e7e57864637131730d779f82398",
@@ -2136,9 +2151,9 @@
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "c2f423a03ce94a35517e2f27feafef2097e0fd1c0118b9a58dfcf8f2820bbddb",
     "https://www.icmr.gov.in/post/invitation-for-expression-of-interest-eoi-for-transfer-of-technology-of-fever-tracker-app-for-surveillance-of-health-worker-application-by-icmr-hqrs-new-delhi-last-date-of-submission-december-07-2026": "8458248739a0d725128854bc26ee3ddca81b89ea231c93aefdb969cad88a057d",
     "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-november-30-2026-till-5-30-pm": "cf8ee3719b130f84885ef8cb0dc90cd65621ccfd95a3e579c351efadf272e72c",
-    "https://cms.upsc.gov.in/active-examinations": "0bb639c45830301cc54c0983197580d7ad79a23c5614d5f1179e483ebeaf8cd3",
+    "https://cms.upsc.gov.in/active-examinations": "22e9ed7d4b766735fb4f1ef129ff821e92ba2a840e0a16f859d95b824e55e293",
     "https://cms.upsc.gov.in/examination-calendar": "d7516ddaecdfcd88a73a316406502e34edade9d90afb5789df354e56d1bf3da5",
-    "https://cms.upsc.gov.in/previous-exam-details": "4d4c063cf8f711c9bbf20c1c6c60cbefb85becb94fae130b1b0e265c18459752",
+    "https://cms.upsc.gov.in/previous-exam-details": "189fab0ce941a66acec014e21670615df5a9d578f0282f5e263880bd3e0edf63",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list": "d19ba0b1040c20973e520181537e151a341300ef49d3db71286d83a07a1f6160",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/notices": "cf985ec362f4580e92f6f083ffad7d51f3dab2770793c58607d20742674295ab",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny": "101b838af29854e608b8b8630142dac4e9ae82192084bf46a850bb9602807717",
@@ -2192,7 +2207,7 @@
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "6fb18c1fb68e2065e7d9618050b6aa66051eaf5dd24de5234ef24133b8899f5e",
     "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027": "38bad778cc25f6d208d563c128b554d9f1678cec07905cc855e95cb20f7d512e",
     "https://ibpsreg.ibps.in/psbltoct26": "59a92ebf4884deb5b6b5042aafc90f0263808dbb16407d33a4ce16686742035f",
-    "https://ibpsreg.ibps.in/sbirajmoct26": "3f102fc722dbd4abc108783f7459d1720de93b6dff7c76b6c7eb417839c3b2ec",
+    "https://ibpsreg.ibps.in/sbirajmoct26": "b3d4d1967458c8c00f6155a03cf5c3c4b8103ab3387ef0dfa634ec3cb4cf234e",
     "https://www.ugc.gov.in/pdfnews/8447989_Speed-Post-for-dispatch-official-documents.pdf": "395cd113fda78a0f479d4e3ae421fcf9b4bca64db62fec26ec5f6a1cab2cd410",
     "https://cms.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027": "273e2b04748c5e88a524b928ba1ffa414e51c20f9d2a83361e64c8fc771b29b2",
     "https://cms.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027": "03c55f4db480ab2629bf3853aa88eac4f9d2d6b23194a92b3456f2fc2deacf83",
@@ -2231,7 +2246,7 @@
     "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": "3e9e3f69523413c4e9a120172d5f597995353270d0fc385973f333ed1273edb6",
     "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf": "a6224a9de982d4aa5e97478c0ba5b933cbf0005741d9801b729d993a1c599aca",
     "https://ncs.gov.in/employeeGenerationSchemes": "d06c091ac5ab3f7c360d53900ef162c15ae8958673476003b8e121bf349e4577",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "44be8ab57829b138fb266b5985fccb80b7e4c209a92a5b21a1497b074d89cc0c",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "6cb3088029e346bc3f5591756178b910ed9c58a8dca2166edb4d759648df68da",
     "https://www.tnpsc.gov.in/static_pdf/document/dpc-faq.pdf": "20a4cbcbfb0af9f0299bc91d83b96b1c37dab9440271b9e0ba7687bf5dd3dbca",
     "https://www.tnpsc.gov.in/static_pdf/document/con-faq.pdf": "96c0fa1eda36cc4274b635153e97581332da126972f0012a7589d68da6e308a9",
     "https://www.tnpsc.gov.in/static_pdf/Governmentusers/concurrence-checklist.pdf": "ed4c24dd9672b514e1602705f794b0f8bef020ad7abe5be8a2543156d5178647",
@@ -2248,7 +2263,7 @@
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
     "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "35f4b77832404ef4bea564a37ab463623e23b8e84a88587e6136326d49f435ad",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "c7f3063edef6743b695dce1c2502c5c6ab2b53905b2c88844a3be96ab2b045f4",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0": "3c903b8080a311c2e8cb7402c3de006bbeb672a8e8241cc4a6cb7f26c17b4ea8",
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "bf9e57869dae74b6dce233b25745c5c8e8e814b35dcb8324916176b1da3f70fa",
     "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "cd4932a2a7aa1f9a8854a20292b2fe66510d7a0a60f92e441a4ca9fc2bfab87e",
@@ -2256,7 +2271,9 @@
     "https://cms.upsc.gov.in/active-examinations/cbi-dsp-ldce-3": "13a0dac6224883235bb04141f9ba0a46a60e586412c56bea8dbb8837f85ede6d",
     "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf": "2880d9b7270c0e3f43c4c83e7e12a920d2af46e0fac690d433b99007ba35241d",
     "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf": "d8a80eea0dc0d5161cfdf12fd4e599da2af32bf29d3df6f20bd22e79454b5b81",
-    "https://www.ibps.in/index.php/clerical-cadre-xvi": "04879061b7c7b6ba7da53fa439ae9048dd60bf2978361f07461d1fce9ca5f29d"
+    "https://www.ibps.in/index.php/clerical-cadre-xvi": "04879061b7c7b6ba7da53fa439ae9048dd60bf2978361f07461d1fce9ca5f29d",
+    "https://ibpsreg.ibps.in/crnssbloct26": "a7e30a55e083f1fbc3a36d69b2a1c00001dc129c6e719acbb641377569377f2b",
+    "https://ibpsreg.ibps.in/nseclnove26": "ab407a7a00d4e37a2a91d9c052a7436b8436d0cc9515bba87211afc205ad8c5a"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -15151,25 +15168,25 @@
       "updated_at": "2026-11-27T21:39:42.698937+00:00"
     },
     "3c70a66208eaabe7f797fac7295a3b8afca7ecacfa6e8b2b532002fea20ac47c": {
-      "id": "97552172c87da7f7",
+      "id": "5d50d4cdd39f462d",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "exam_calendar",
-        "event_type": "exam_calendar",
-        "event_evidence": "List of active examinations Examination Name Examination Notice No. Date of Commencement of Examination Last date for submission of Application",
+        "event_type": "active_examinations_schedule",
+        "event_evidence": "Official UPSC portal lists active examinations including CBI (DSP) LDCE 2027, CDS Exam (I) 2027, NDA & NA Exam (I) 2027, CISF AC(EXE) LDCE 2027, and Engineering Services (Prelims) 2027 along with application deadlines and exam dates.",
         "exam_name": "UPSC Active Examinations 2026-2027",
         "cycle_label": "2026-2027",
         "related_exams": [
-          "Combined Defence Services Examination (I), 2027",
-          "National Defence Academy and Naval Academy Examination (I), 2027",
-          "CISF AC(EXE) LDCE-2027",
-          "Indian Forest Service (Main) Examination, 2026",
-          "Combined Section Officers (Grade-‘B’) LDCE – 2026 and Combined Stenographers (Grade – ‘B’ – Grade – ‘I’) LDCE – 2022, 2023 and 2024",
-          "Engineering Services (Preliminary) Examination, 2027",
-          "Combined Geo-Scientist (Preliminary) Examination, 2027",
-          "Civil Services (Main) Examination, 2026",
-          "Combined Defence Services Examination (II), 2026"
+          "CBI (DSP) LDCE 2027",
+          "Combined Defence Services Examination (I) 2027",
+          "National Defence Academy and Naval Academy Examination (I) 2027",
+          "CISF AC(EXE) LDCE 2027",
+          "Indian Forest Service (Main) Examination 2026",
+          "Combined Section Officers (Grade-'B') LDCE 2026 and Combined Stenographers (Grade-'B'-Grade-'I') LDCE",
+          "Engineering Services (Preliminary) Examination 2027",
+          "Combined Geo-Scientist (Preliminary) Examination 2027",
+          "Civil Services (Main) Examination 2026"
         ],
         "result_url": null,
         "result_declared": false,
@@ -15179,7 +15196,7 @@
         "change_reason": null,
         "recruitment_evidence": null,
         "notice_type": "exam_calendar",
-        "post_title": "UPSC Active Examinations Schedule 2026–2027",
+        "post_title": "UPSC Active Examinations Schedule 2026-2027",
         "organisation": "Union Public Service Commission",
         "post_names": [],
         "advertisement_number": null,
@@ -15193,21 +15210,22 @@
         "official_notification_url": "https://cms.upsc.gov.in/active-examinations/",
         "application_url": null,
         "important_dates": [
-          "2026-12-15 18:00: CISF AC(EXE) LDCE-2027 application deadline",
-          "2026-12-22 18:00: CDS Examination (I), 2027 application deadline",
-          "2026-12-22 18:00: NDA and NA Examination (I), 2027 application deadline",
-          "2027-01-10: Combined Geo-Scientist (Preliminary) Examination, 2027 date",
-          "2027-01-31: Engineering Services (Preliminary) Examination, 2027 date",
-          "2027-03-14: CISF AC(EXE) LDCE-2027 date of commencement",
-          "2027-04-11: CDS Examination (I), 2027 date of commencement",
-          "2027-04-11: NDA and NA Examination (I), 2027 date of commencement"
+          "CDS Exam (I) 2027 application deadline: 22 Dec 2026, 06:00 PM",
+          "NDA & NA Exam (I) 2027 application deadline: 22 Dec 2026, 06:00 PM",
+          "CBI (DSP) LDCE 2027 application deadline: 5 Jan 2027, 06:00 PM",
+          "Combined Geo-Scientist (Prelims) Exam 2027: 10 Jan 2027",
+          "Engineering Services (Prelims) Exam 2027: 31 Jan 2027",
+          "CBI (DSP) LDCE 2027 Exam: 27 Feb 2027",
+          "CISF AC(EXE) LDCE 2027 Exam: 14 Mar 2027",
+          "CDS Exam (I) 2027 Exam: 11 Apr 2027",
+          "NDA & NA Exam (I) 2027 Exam: 11 Apr 2027"
         ],
-        "summary": "The Union Public Service Commission has published the schedule and application status for its active examinations for 2026 and 2027. Application windows remain open for the CISF AC(EXE) LDCE-2027 closing on 15 December 2026, as well as the CDS (I) 2027 and NDA & NA (I) 2027 exams closing on 22 December 2026.",
+        "summary": "The Union Public Service Commission has published the schedule and deadlines for active upcoming examinations. Application windows for CDS Exam (I) 2027 and NDA & NA Exam (I) 2027 close on December 22, 2026, while applications for CBI (DSP) LDCE 2027 remain open until January 5, 2027.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.8-flash"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-13T04:55:53.723521+00:00"
+      "updated_at": "2026-12-20T08:54:19.852237+00:00"
     },
     "54886013adf44c531ee15511182df2f2f428c41ebaa404c0fb6106978f401772": {
       "id": "8f64048cd123d213",
@@ -15920,17 +15938,17 @@
       "updated_at": "2026-12-03T01:04:42.970868+00:00"
     },
     "19d438bcad8f2dad2a4867fb4b40d04b01c49d06255016e446834a0d4f33b4db": {
-      "id": "ad5004d6dd8928c8",
+      "id": "60f3926c0e239f04",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
-        "event_type": "application_update",
-        "event_evidence": "RECRUITMENT OF SPECIALIST CADRE OFFICER ON REGULAR BASIS (Apply Online from 30.11.2026 TO 20.12.2026) ADVERTISEMENT NO: CRPD/SCO/2026-27/32",
-        "exam_name": "SBI Specialist Cadre Officer 2026-27",
-        "cycle_label": "2026-27",
+        "event_type": null,
+        "event_evidence": "Commencement of online registration of application 30/11/2026 Closure of registration of application 30/12/2026",
+        "exam_name": "SBI SCO Rajbhasha Adhikari Recruitment 2026-27",
+        "cycle_label": "Advt. No. CRPD/SCO/2026-27/32",
         "related_exams": [
-          "SBI Specialist Cadre Officer 2026-27"
+          "SBI SCO Rajbhasha Adhikari Recruitment 2026-27"
         ],
         "result_url": null,
         "result_declared": false,
@@ -15938,33 +15956,36 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "State Bank of India invites applications for Specialist Cadre Officers on a regular basis under advertisement number CRPD/SCO/2026-27/32.",
-        "notice_type": "vacancy",
-        "post_title": "SBI Specialist Cadre Officer Recruitment 2026",
+        "recruitment_evidence": "Recruitment of Specialist Cadre Officers (Rajbhasha Adhikari (JMGS-I)) on Regular Basis Advertisement No. CRPD/SCO/2026-27/32 Commencement of online registration of application 30/11/2026 Closure of registration of application 30/12/2026",
+        "notice_type": "recruitment_notice",
+        "post_title": "SBI SCO Rajbhasha Adhikari Recruitment 2026 Registration Open",
         "organisation": "State Bank of India",
         "post_names": [
-          "Specialist Cadre Officer"
+          "Specialist Cadre Officers (Rajbhasha Adhikari (JMGS-I))"
         ],
         "advertisement_number": "CRPD/SCO/2026-27/32",
         "vacancy_count": null,
-        "qualification": "Graduate / Professional degrees as per post requirements",
+        "qualification": null,
         "age_limit": null,
-        "application_start_date": "30.11.2026",
-        "application_end_date": "20.12.2026",
+        "application_start_date": "2026-11-30",
+        "application_end_date": "2026-12-30",
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": "https://sbi.bank.in/web/careers/current-openings",
-        "application_url": "https://sbi.bank.in/web/careers/current-openings",
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/sbirajmoct26/",
         "important_dates": [
-          "Application Start Date: 30.11.2026",
-          "Application End Date: 20.12.2026"
+          "2026-11-30: Commencement of online registration of application",
+          "2026-12-30: Closure of registration of application",
+          "2026-12-30: Closure for editing application details",
+          "2027-01-14: Last date for printing application",
+          "2026-11-30 to 2026-12-30: Online Fee Payment"
         ],
-        "summary": "State Bank of India has opened online applications for Specialist Cadre Officer recruitment under advertisement number CRPD/SCO/2026-27/32. Eligible candidates can submit their applications through the official careers portal until December 20, 2026.",
+        "summary": "State Bank of India is inviting online applications for Specialist Cadre Officers (Rajbhasha Adhikari (JMGS-I)) under Advertisement No. CRPD/SCO/2026-27/32. Eligible candidates can complete registration and fee payment online through the official portal.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.5-flash-lite"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-03T15:22:12.254790+00:00"
+      "updated_at": "2026-12-20T08:53:18.604339+00:00"
     },
     "41ae6fa98e0ec11c904ea99634776aa0412ea84bd7f503ec9195aecd545f7d48": {
       "id": "30bf9f08169569fc",
@@ -19575,27 +19596,25 @@
       "updated_at": "2026-12-11T06:15:40.078933+00:00"
     },
     "59229195fe47603c97b63276d197e592aa5ba7d0e4786f9a2b23964bc009ae49": {
-      "id": "71eaad712dbf45e5",
+      "id": "f2be33f960fe0255",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "result",
-        "event_type": "Interview Result Declared",
+        "event_type": "result",
         "event_evidence": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम",
-        "exam_name": "CSIR HRDG Jigyasa Walk-in Interview 2026",
+        "exam_name": "CSIR HRDG Jigyasa Recruitment 2026",
         "cycle_label": "Advt. HRDG/Jigyasa/01/2026",
-        "related_exams": [
-          "CSIR HRDG Advt. HRDG/Jigyasa/01/2026"
-        ],
-        "result_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae",
+        "related_exams": [],
+        "result_url": null,
         "result_declared": true,
         "related_notice": null,
-        "event_date": null,
+        "event_date": "2026-12-20",
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
         "notice_type": "result",
-        "post_title": "CSIR HRDG Jigyasa Walk-In Interview Result 2026 Released",
+        "post_title": "CSIR HRDG Jigyasa Walk-in Interview Result Declared",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [],
         "advertisement_number": "HRDG/Jigyasa/01/2026",
@@ -19609,14 +19628,16 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae",
         "application_url": null,
         "important_dates": [
-          "2026-11-30: Walk-in interview held"
+          "2026-11-30: Walk-in interview conducted"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has released the results for the walk-in interview conducted on November 30, 2026. The selection was held against Advertisement No. HRDG/Jigyasa/01/2026.",
-        "uncertainties": [],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has declared the result of the walk-in interview conducted on November 30, 2026, under advertisement number HRDG/Jigyasa/01/2026. Candidates can access the official result document directly on the CSIR portal.",
+        "uncertainties": [
+          "Specific post names and selection lists are detailed inside the attached PDF."
+        ],
         "status": "ai_draft",
-        "model": "gemini-3.6-flash"
+        "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-19T17:21:45.151978+00:00"
+      "updated_at": "2026-12-20T08:48:55.498515+00:00"
     },
     "10620620bb32b68c8ca786c8a732006e7edba54a8723c339c5b2a20f4768e8b7": {
       "id": "306d5230c4276c38",
@@ -21330,15 +21351,15 @@
       "updated_at": "2026-12-16T06:21:49.064163+00:00"
     },
     "82690500f25a20000cd066a06a6e5e0fb742b2dece3e448c9075545148376dbc": {
-      "id": "052c6b3a2413f6cf",
+      "id": "5e3dedfd2f34f6f8",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
         "event_type": null,
         "event_evidence": null,
-        "exam_name": "CSIR Director Recruitment 2026",
-        "cycle_label": "Advt. No. 06-2026",
+        "exam_name": "CSIR Director Recruitment (SERC, CCMB, NPL) 2026",
+        "cycle_label": "Advt. No. 06/2026",
         "related_exams": [],
         "result_url": null,
         "result_declared": false,
@@ -21347,11 +21368,13 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] advt_no_06-2026_hnd_0.pdf",
-        "notice_type": "Recruitment Advertisement",
-        "post_title": "CSIR Director Recruitment 2026 (Advt No. 06/2026)",
+        "notice_type": "advertisement",
+        "post_title": "CSIR Director Recruitment 2026 for SERC, CCMB and NPL",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
-          "निदेशक (Director)"
+          "Director (CSIR-SERC)",
+          "Director (CSIR-CCMB)",
+          "Director (CSIR-NPL)"
         ],
         "advertisement_number": "06-2026",
         "vacancy_count": null,
@@ -21361,17 +21384,19 @@
         "application_end_date": "2027-01-31",
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": null,
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai",
         "application_url": null,
         "important_dates": [
           "Application deadline: 2027-01-31"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has issued an advertisement for the post of Director across CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi. Eligible candidates can submit their applications until January 31, 2027.",
-        "uncertainties": [],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an advertisement for the posts of Director at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi under Advt. No. 06/2026. The last date to submit applications is January 31, 2027.",
+        "uncertainties": [
+          "Detailed qualifications, vacancy numbers, and application procedure are available in the downloadable PDF advertisement not fully provided in the page text."
+        ],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-19T08:30:38.270663+00:00"
+      "updated_at": "2026-12-20T08:48:16.776803+00:00"
     },
     "407c7d71f77addedc6fe79c6846315d23dc98ea8fdc84e084867a8082fad7995": {
       "id": "c33abca9a4b57f1d",
@@ -21716,6 +21741,154 @@
         "model": "gemini-3.6-flash"
       },
       "updated_at": "2026-12-19T17:37:10.467169+00:00"
+    },
+    "9d42b5c71e6e8ccd289f2df3b3dc749a80fc47e6a4c442459bb8c2b85705c059": {
+      "id": "e7568733cc3b662b",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "result",
+        "event_type": "result",
+        "event_evidence": "Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+        "exam_name": "CRP-RRBs-XV Officers Scale I",
+        "cycle_label": "CRP-RRBs-XV",
+        "related_exams": [
+          "CRP-RRBs-XV Officers Scale I"
+        ],
+        "result_url": "https://www.ibps.in/index.php/rural-bank-xv/",
+        "result_declared": true,
+        "related_notice": null,
+        "event_date": "2026-12-18",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "CRP-RRBs-XV Officers Scale I",
+        "notice_type": "result",
+        "post_title": "IBPS CRP RRBs XV Officers Scale I Prelims Scores",
+        "organisation": "IBPS",
+        "post_names": [
+          "Officers Scale I"
+        ],
+        "advertisement_number": "CRP-RRBs-XV",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.ibps.in/index.php/rural-bank-xv/",
+        "application_url": null,
+        "important_dates": [
+          "2026-12-18"
+        ],
+        "summary": "IBPS has released the scores for the online preliminary examination of CRP-RRBs-XV Officers Scale I. Candidates who appeared for the exam can now check their individual scorecard through the official portal.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "updated_at": "2026-12-20T08:50:05.409319+00:00"
+    },
+    "8a1af9dde812f48cccddd11405c0f018d9b5863eab07d77b15f4b44b75eff085": {
+      "id": "0e5c117dfe02782d",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "application_start",
+        "event_evidence": "Commencement of online registration of application 12/12/2026 Closure of registration of application 31/12/2026 05:00 PM",
+        "exam_name": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) 2026",
+        "cycle_label": "2026",
+        "related_exams": [
+          "CRNSSBL Recruitment of Junior Officers (Clerical Grade) 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": "2026-12-12",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Recruitment of Junior Officers (Clerical Grade) Important Events Dates Commencement of online registration of application 12/12/2026 Closure of registration of application 31/12/2026 05:00 PM",
+        "notice_type": "Recruitment Registration",
+        "post_title": "CRNSSBL Junior Officers Clerical Grade Recruitment 2026",
+        "organisation": "CRNSSBL",
+        "post_names": [
+          "Junior Officers (Clerical Grade)"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-12",
+        "application_end_date": "2026-12-31 17:00",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/crnssbloct26/",
+        "important_dates": [
+          "2026-12-12: Commencement of online registration of application and fee payment",
+          "2026-12-31 17:00: Closure of registration, editing application details, and fee payment",
+          "2027-01-15: Last date for printing submitted application"
+        ],
+        "summary": "Online applications have opened for the recruitment of Junior Officers (Clerical Grade) at CRNSSBL. Eligible candidates can submit registrations and pay fees through the official portal until 31 December 2026.",
+        "uncertainties": [
+          "Total vacancy count, eligibility criteria, and fee amount are not stated in the registration portal text."
+        ],
+        "status": "ai_draft",
+        "model": "gemini-3.8-flash"
+      },
+      "updated_at": "2026-12-20T08:51:16.201831+00:00"
+    },
+    "d925defe025cbc53361f6097c45d1864326d623eefc5ca3c7bfc75cc2aee684b": {
+      "id": "15e5a7f0c1175642",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "application_start",
+        "event_evidence": "Commencement of online registration of application 09/12/2026 Closure of registration of application 08/01/2027",
+        "exam_name": "NSC Direct Recruitment of Various Posts 2026",
+        "cycle_label": "Advertisement No. RECTT/2/NSC/2026",
+        "related_exams": [
+          "NSC Direct Recruitment of Various Posts 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": "2026-12-09",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Direct Recruitment of Various Posts (Advertisement No. RECTT/2/NSC/2026) Commencement of online registration of application 09/12/2026 Closure of registration of application 08/01/2027",
+        "notice_type": "Recruitment Application Portal",
+        "post_title": "National Seeds Corporation Direct Recruitment 2026 Application Portal Open",
+        "organisation": "National Seeds Corporation Limited",
+        "post_names": [
+          "Various Posts"
+        ],
+        "advertisement_number": "RECTT/2/NSC/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-09",
+        "application_end_date": "2027-01-08",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/nseclnove26/",
+        "important_dates": [
+          "Commencement of online registration of application: 09/12/2026",
+          "Closure of registration of application: 08/01/2027",
+          "Closure for editing application details: 08/01/2027",
+          "Last date for printing application: 23/01/2027",
+          "Online Fee Payment: 09/12/2026 to 08/01/2027"
+        ],
+        "summary": "National Seeds Corporation Limited has opened online applications for the Direct Recruitment of Various Posts under Advertisement No. RECTT/2/NSC/2026. Eligible candidates can submit their registration and fee payment online through the official portal until 08 January 2027.",
+        "uncertainties": [
+          "Specific post titles, vacancy counts, fees, and eligibility criteria are not specified on the registration portal page"
+        ],
+        "status": "ai_draft",
+        "model": "gemini-3.8-flash"
+      },
+      "updated_at": "2026-12-20T08:52:13.727828+00:00"
     }
   }
 }
