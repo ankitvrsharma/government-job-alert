@@ -42446,5 +42446,135 @@
       "status": "ai_draft",
       "model": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "cbe86b525301803e",
+    "detected_at_utc": "2026-12-21T09:48:51.516091+00:00",
+    "source_name": "CSIR",
+    "source_page": "https://www.csir.res.in/",
+    "candidate_title": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
+    "candidate_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai",
+    "document_sha256": "3cdd5b11c58a2c4e3d68dcda311a22e999d80366b78f66c74bd93c11dc13e4f5",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "update",
+    "previous_post_id": "081cc6cbe3bd9cb8",
+    "change_summary": [
+      "Posts: Director (CSIR-SERC, Chennai); Director (CSIR-CCMB, Hyderabad); Director (CSIR-NPL, New Delhi) -> Director (CSIR-SERC Chennai); Director (CSIR-CCMB Hyderabad); Director (CSIR-NPL New Delhi)",
+      "Examination: CSIR Director Recruitment 2026 -> CSIR Director Recruitment 2026 (Advt. No. 06/2026)",
+      "Exam cycle: Advt. 06/2026 -> Advt. No. 06/2026"
+    ],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "vacancy",
+      "event_type": null,
+      "event_evidence": null,
+      "exam_name": "CSIR Director Recruitment 2026 (Advt. No. 06/2026)",
+      "cycle_label": "Advt. No. 06/2026",
+      "related_exams": [],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] advt_no_06-2026_hnd_0.pdf",
+      "notice_type": "Recruitment Advertisement",
+      "post_title": "CSIR Director Recruitment 2026 Notification",
+      "organisation": "Council of Scientific & Industrial Research",
+      "post_names": [
+        "Director (CSIR-SERC Chennai)",
+        "Director (CSIR-CCMB Hyderabad)",
+        "Director (CSIR-NPL New Delhi)"
+      ],
+      "advertisement_number": "06/2026",
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": "2027-01-31",
+      "application_fee": null,
+      "selection_process": null,
+      "official_notification_url": null,
+      "application_url": null,
+      "important_dates": [
+        "Application deadline: 2027-01-31"
+      ],
+      "summary": "The Council of Scientific & Industrial Research (CSIR) has released an advertisement for the recruitment of Directors at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi under Advertisement No. 06/2026. Eligible candidates can submit their applications until 31 January 2027.",
+      "uncertainties": [
+        "Detailed qualifications, vacancy numbers, and application procedures are in the downloadable PDF and not specified in the webpage text."
+      ],
+      "status": "ai_draft",
+      "model": "gemini-3.8-flash"
+    }
+  },
+  {
+    "id": "0066f0f41ea1c9f4",
+    "detected_at_utc": "2026-12-21T09:52:10.570014+00:00",
+    "source_name": "CSIR",
+    "source_page": "https://www.csir.res.in/",
+    "candidate_title": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम",
+    "candidate_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae",
+    "document_sha256": "5b483a67fb85be377598c343e392a940da4a3afd82fb93f53d994441ecb8fc88",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "result",
+    "previous_post_id": "f2be33f960fe0255",
+    "change_summary": [
+      "Selection process: Not stated -> Walk-in Interview",
+      "Examination: CSIR HRDG Jigyasa Recruitment 2026 -> CSIR HRDG Jigyasa Recruitment (Advt. HRDG/Jigyasa/01/2026)",
+      "Important dates: 2026-11-30: Walk-in interview conducted -> 2026-11-30: Walk-in Interview Date"
+    ],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": false,
+      "post_category": "result",
+      "event_type": "result",
+      "event_evidence": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम result_hrdg_hnd_0.pdf",
+      "exam_name": "CSIR HRDG Jigyasa Recruitment (Advt. HRDG/Jigyasa/01/2026)",
+      "cycle_label": "Advt. HRDG/Jigyasa/01/2026",
+      "related_exams": [],
+      "result_url": null,
+      "result_declared": true,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": null,
+      "notice_type": "Result",
+      "post_title": "CSIR HRDG Jigyasa Walk-in Interview Result 2026 Announced",
+      "organisation": "Council of Scientific & Industrial Research",
+      "post_names": [],
+      "advertisement_number": "HRDG/Jigyasa/01/2026",
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": null,
+      "application_fee": null,
+      "selection_process": "Walk-in Interview",
+      "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae",
+      "application_url": null,
+      "important_dates": [
+        "2026-11-30: Walk-in Interview Date"
+      ],
+      "summary": "The Council of Scientific & Industrial Research (CSIR) has announced the results for the walk-in interview held on 30 November 2026 under Advertisement No. HRDG/Jigyasa/01/2026. Candidates who attended the interview can access the official notification to view the result.",
+      "uncertainties": [
+        "Specific post name and total vacancies are not specified in the notice text."
+      ],
+      "status": "ai_draft",
+      "model": "gemini-3.8-flash"
+    }
   }
 ]
