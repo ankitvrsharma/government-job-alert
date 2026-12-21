@@ -456,7 +456,8 @@
     "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf",
     "https://www.ibps.in/index.php/clerical-cadre-xvi",
     "https://ibpsreg.ibps.in/crnssbloct26",
-    "https://ibpsreg.ibps.in/nseclnove26"
+    "https://ibpsreg.ibps.in/nseclnove26",
+    "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1821,10 +1822,29 @@
     "c903f4597c1ad9414d96af8eb75a132a70f60178a6d918227c26b27fbfc188fa",
     "830d83638a01ba417f24e99f1898957f4f2899d57356b145729deac91f0a6275",
     "3cdd5b11c58a2c4e3d68dcda311a22e999d80366b78f66c74bd93c11dc13e4f5",
-    "5b483a67fb85be377598c343e392a940da4a3afd82fb93f53d994441ecb8fc88"
+    "5b483a67fb85be377598c343e392a940da4a3afd82fb93f53d994441ecb8fc88",
+    "b1ff68c48f80c39f9395de65ef7e2daa412a4d142ea4db22cc547f24210dc5d4",
+    "d49c151bda49142e16e86e05ae640fab764339b3609515bbf9b6c6367d59838b",
+    "2976e7a25e3011722a810644c96eeec264645e4db1dfbb72d2456183d9e3ee2e",
+    "70a775907b3879f0268506f047d5271e4d06658b30db407bc0434ede7bb038cc",
+    "166fa6e9d877eef875e1e0211356e90cd37d829641f2cb9b453834cf13b68add",
+    "a65eb45b01d26d82d91593bf8a7a3f45ebe56044fb10610b518a77a9d193bf0d",
+    "e59912afda2142b5da4f4b582611ba547c7419290298a2f61799384b5321a36c",
+    "2d6f91a39f074c900521e40e56e78a27880952fdb529fc6c95e3e134bfbd94b8",
+    "42e2209fda9b2e723c21592c7bccfb939df49a8f63ba841e39fc604bdcbb0146",
+    "277b18c2028928bce3230c4a8c80c41723565949432c4747789f8b393f3e04b1",
+    "51b42650eae5ead2eece8f4e418f6e7ec769dc1855b9f975b0c6e8ad51220a24",
+    "f30a9295b37ec145203dc9e6ea04c7285ed25e93868edf80add763443909a4f7",
+    "79e25854d34439032184f8a27102ab46ac3bce6a8533331047d4dc381f1daa14",
+    "386fa9979ae1a08fd28763521db52463a0308ea72c9a6654e147dfc17c0784c2",
+    "0425b94e15403574e3e2b0020fcdb295d224034017473ea97bf25c0e2971bdc0",
+    "0d5e92bab4a4c1535922fe2eb8b338804a7f8d2d0c3b4f7ca5abe466164b7fa1",
+    "f48c721b8bd0f54f1d4a30e271f84540e385ea9c680a062488890635289b8e77",
+    "e987377ab7f78ea0066ebf19ddde857d86ac5f4134c09b51c553a1ce98bcc409",
+    "264d3c4649a20aad66e34aa2e096c2b8d054b1ffd1d227b3a79ab3783de18520"
   ],
   "snapshots": {
-    "https://nta.ac.in": "c903f4597c1ad9414d96af8eb75a132a70f60178a6d918227c26b27fbfc188fa",
+    "https://nta.ac.in": "b1ff68c48f80c39f9395de65ef7e2daa412a4d142ea4db22cc547f24210dc5d4",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -1972,17 +1992,17 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c7bdfdfd2757c6f46cd080aa648638bec88c2a83a151685a09d7cb806314caef",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "830d83638a01ba417f24e99f1898957f4f2899d57356b145729deac91f0a6275",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "2976e7a25e3011722a810644c96eeec264645e4db1dfbb72d2456183d9e3ee2e",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "df34ec2153cf8d68292fe5970682b62a44774dc02c44ed3cc1f231673d1e734b",
-    "https://www.csir.res.in/hi/notification": "83de70fe1fd9798b5fa1cb4e3abe17049b2eee41810f7305a9f944b071963e7e",
+    "https://www.csir.res.in/hi/career-opportunities": "a65eb45b01d26d82d91593bf8a7a3f45ebe56044fb10610b518a77a9d193bf0d",
+    "https://www.csir.res.in/hi/notification": "e59912afda2142b5da4f4b582611ba547c7419290298a2f61799384b5321a36c",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
-    "https://www.icmr.gov.in/employment-opportunities": "958fc772429b9ba16264a747195f3eccecd49afbe70a4b5a68761b6f9c679a0c",
-    "https://www.icmr.gov.in/career-results": "7a645e8ca46a257ed098c5d1e1984eff8db872c9ccb2d0689e781ec36dd368a0",
+    "https://www.icmr.gov.in/employment-opportunities": "2d6f91a39f074c900521e40e56e78a27880952fdb529fc6c95e3e134bfbd94b8",
+    "https://www.icmr.gov.in/career-results": "42e2209fda9b2e723c21592c7bccfb939df49a8f63ba841e39fc604bdcbb0146",
     "https://www.icmr.gov.in/post/recruitment-no-icmr-r-pcell-deputation-adg-a-of-assistant-director-general-admin-pay-level-12-on-deputation-basis-including-short-term-contract-at-icmr-headquarters": "edf4d330355397b1a01e7539aa59a17a9c497b094865a9e4cfedf31b369accd0",
     "https://www.icmr.gov.in/post/result-for-the-post-of-director-national-institute-of-one-health-nioh-nagpur-on-direct-recruitment-basis-advt-no-icmr-dir-sc-h-nioh-ngp-01-2026-pers": "3eb4462e500ff229f4672c4ac00fe693da62166bfa13258013d588cbd1a401e1",
     "https://www.icmr.gov.in/post/applications-are-invited-for-dissertation-training-6-months-for-students-who-are-pursuing-post-graduate-studies-all-branches-of-life-sciences-including-public-health-bioinformatics-in-universities-institutes-last-date-november-06-2026": "a3503ffabf8307e6eef75330819488ad4cd8045cc7d8ad95abbfbcc8147e1656",
@@ -2113,13 +2133,13 @@
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-ecaaradaijai-nai-dailalai-maen-vaoka-ina-intaravayauu": "bd0ae031e702b8aeb6ceddbcfbc3d29a8f7946214c959fe0bb9f90b4a1666320",
     "https://www.ugc.gov.in/pdfnews/9707555_Kashi-Tamil-Sangamam-KTS.pdf": "8e62c6a730a1e2705a5918f12c74a46e551697b278e30fa5a97fca7205925004",
     "https://www.icmr.gov.in/icmrobject/uploads/Events/1794455805_srma_workshopflyer_f.pdf": "557a12ba280ca3c4ae0e19c81f5675b49e0daade523bf8e13863cd38cba5045c",
-    "https://www.ibps.in/index.php/careers": "9cf2ff8f346fc3ca8bfc7d81f5417f1825e5bf580b34ed3835d57e0c9dd5d83a",
-    "https://www.ibps.in/index.php/rural-bank-xv": "a70b24d1cb30a78cf95afafbf650884d35d41f46b944d8ff12d7b379a938ba9b",
+    "https://www.ibps.in/index.php/careers": "0d5e92bab4a4c1535922fe2eb8b338804a7f8d2d0c3b4f7ca5abe466164b7fa1",
+    "https://www.ibps.in/index.php/rural-bank-xv": "f48c721b8bd0f54f1d4a30e271f84540e385ea9c680a062488890635289b8e77",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf": "9379acfcad5750585ead182b5b0660fde89b324a8a2fa79dce9a9a9e69f73ebe",
     "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf": "2293242c12b406cdee2e6c47693048a77bfdb2980606cf8a3e66e7e3d72154bd",
     "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf": "6f5bb1a7f660c12ab030a8080813c79e7273cd452fe3f13074615935e3b8cd40",
-    "https://www.ibps.in/index.php/recruitment": "7efec67432927c15072c087de6336aa57f72b5da85cda2d57b5cd67d52990850",
+    "https://www.ibps.in/index.php/recruitment": "e987377ab7f78ea0066ebf19ddde857d86ac5f4134c09b51c553a1ce98bcc409",
     "https://www.ibps.in/index.php/services": "a3c36f3f402481d0ed6c8da271d7df8435045f7463dd69b8c70edd79d9695fb9",
     "https://mpscmanipur.gov.in/files/GAT_CE.pdf": "d71a868bfca828a98866d62fbe05804759b22b974c04cf80ce023f37815fdba2",
     "https://mpscmanipur.gov.in/files/GAT_EE.pdf": "56fdaa768bd9478916e9ef3c28df153e2c8e7e7e57864637131730d779f82398",
@@ -2150,12 +2170,12 @@
     "https://www.icmr.gov.in": "4953fc38ca619914fa2edde5c8445321a33f4d28a9327ab709f7bf57f0e0f920",
     "https://www.icmr.gov.in/icmrobject/uploads/Events/1795065073_flyer_webinar4_medicalmasterclassseries.pdf": "4e1482a23ddd92a82c0fb7ecb8104b26c983d2670fcb92f4bd98276c8a01e130",
     "https://www.icmr.gov.in/post/the-applications-hosted-at-the-icmr-headquarters-may-remain-temporarily-unavailable-on-21-22-november-2026-saturday-and-sunday-to-facilitate-the-scheduled-maintenance": "7f7950889a981cb88b74109e699bce3c7ead8eb38c0c6e49a17fcb95299ec750",
-    "https://www.icmr.gov.in/post/advertisement-no-icmr-rectt-sc-d-02-2026-rpcell-scientist-d-non-medical-at-icmr-nirbi-kolkata-the-online-application-portal-https-recruitment-icmr-org-in-for-this-advertisement-shall-be-live-shortly-last-date-december-31-2026": "7cd2bf3a66371c9df03394fbf261ddede3d328ea1897a69c204ca7ebe4b5a242",
+    "https://www.icmr.gov.in/post/advertisement-no-icmr-rectt-sc-d-02-2026-rpcell-scientist-d-non-medical-at-icmr-nirbi-kolkata-the-online-application-portal-https-recruitment-icmr-org-in-for-this-advertisement-shall-be-live-shortly-last-date-december-31-2026": "0425b94e15403574e3e2b0020fcdb295d224034017473ea97bf25c0e2971bdc0",
     "https://www.icmr.gov.in/post/results-of-the-icmr-shine-national-level-competition-2026-were-officially-announced-on-17-november-2026-during-the-3rd-dhr-icmr-health-research-excellence-summit-2026-16-17-november-2026": "dc1ce12e0584cd4720ccdde45cc2da49267a801d5d936dbda8e015fc3c598dde",
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "c2f423a03ce94a35517e2f27feafef2097e0fd1c0118b9a58dfcf8f2820bbddb",
     "https://www.icmr.gov.in/post/invitation-for-expression-of-interest-eoi-for-transfer-of-technology-of-fever-tracker-app-for-surveillance-of-health-worker-application-by-icmr-hqrs-new-delhi-last-date-of-submission-december-07-2026": "8458248739a0d725128854bc26ee3ddca81b89ea231c93aefdb969cad88a057d",
     "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-november-30-2026-till-5-30-pm": "cf8ee3719b130f84885ef8cb0dc90cd65621ccfd95a3e579c351efadf272e72c",
-    "https://cms.upsc.gov.in/active-examinations": "22e9ed7d4b766735fb4f1ef129ff821e92ba2a840e0a16f859d95b824e55e293",
+    "https://cms.upsc.gov.in/active-examinations": "264d3c4649a20aad66e34aa2e096c2b8d054b1ffd1d227b3a79ab3783de18520",
     "https://cms.upsc.gov.in/examination-calendar": "d7516ddaecdfcd88a73a316406502e34edade9d90afb5789df354e56d1bf3da5",
     "https://cms.upsc.gov.in/previous-exam-details": "189fab0ce941a66acec014e21670615df5a9d578f0282f5e263880bd3e0edf63",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list": "d19ba0b1040c20973e520181537e151a341300ef49d3db71286d83a07a1f6160",
@@ -2209,7 +2229,7 @@
     "https://www.csir.res.in/sites/default/files/2026-12/12th_csir_tkdl_iks_workshop_dec_2026.pdf": "9ea0a2d074ef50aea8bddba547af303f4eccde675bdd33eb8fc92f16586de4ee",
     "https://www.csir.res.in/sites/default/files/2026-12/ipu_lecture_dec.pdf": "3daa9a27ca86782d97c2c2af027c8281f2351d6a36fe3d97350d4fbdcbe84c47",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada": "6fb18c1fb68e2065e7d9618050b6aa66051eaf5dd24de5234ef24133b8899f5e",
-    "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027": "38bad778cc25f6d208d563c128b554d9f1678cec07905cc855e95cb20f7d512e",
+    "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027": "386fa9979ae1a08fd28763521db52463a0308ea72c9a6654e147dfc17c0784c2",
     "https://ibpsreg.ibps.in/psbltoct26": "59a92ebf4884deb5b6b5042aafc90f0263808dbb16407d33a4ce16686742035f",
     "https://ibpsreg.ibps.in/sbirajmoct26": "b3d4d1967458c8c00f6155a03cf5c3c4b8103ab3387ef0dfa634ec3cb4cf234e",
     "https://www.ugc.gov.in/pdfnews/8447989_Speed-Post-for-dispatch-official-documents.pdf": "395cd113fda78a0f479d4e3ae421fcf9b4bca64db62fec26ec5f6a1cab2cd410",
@@ -2246,11 +2266,11 @@
     "https://ibpsreg.ibps.in/dpaaaesep26": "7fc54cca9695f2c4200ae06892c753769452b0bd6f49b2972509c42f4f6d8736",
     "https://ibpsreg.ibps.in/rbiocsgaug26": "4caabc4cb80e5547a08bad7cfedfb9f308c616f09f357237423d5351ba136149",
     "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf": "61a93f977aa9c79945ae563ef1795d622fb140cd8ef225072702107b5f45dca2",
-    "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session": "474e5c37d413a6c351d710124c74aa8750192420d042ec68cf927c6e61f0b413",
+    "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session": "79e25854d34439032184f8a27102ab46ac3bce6a8533331047d4dc381f1daa14",
     "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": "3e9e3f69523413c4e9a120172d5f597995353270d0fc385973f333ed1273edb6",
     "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf": "a6224a9de982d4aa5e97478c0ba5b933cbf0005741d9801b729d993a1c599aca",
     "https://ncs.gov.in/employeeGenerationSchemes": "d06c091ac5ab3f7c360d53900ef162c15ae8958673476003b8e121bf349e4577",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "5b483a67fb85be377598c343e392a940da4a3afd82fb93f53d994441ecb8fc88",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "166fa6e9d877eef875e1e0211356e90cd37d829641f2cb9b453834cf13b68add",
     "https://www.tnpsc.gov.in/static_pdf/document/dpc-faq.pdf": "20a4cbcbfb0af9f0299bc91d83b96b1c37dab9440271b9e0ba7687bf5dd3dbca",
     "https://www.tnpsc.gov.in/static_pdf/document/con-faq.pdf": "96c0fa1eda36cc4274b635153e97581332da126972f0012a7589d68da6e308a9",
     "https://www.tnpsc.gov.in/static_pdf/Governmentusers/concurrence-checklist.pdf": "ed4c24dd9672b514e1602705f794b0f8bef020ad7abe5be8a2543156d5178647",
@@ -2267,17 +2287,18 @@
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
     "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "3cdd5b11c58a2c4e3d68dcda311a22e999d80366b78f66c74bd93c11dc13e4f5",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "70a775907b3879f0268506f047d5271e4d06658b30db407bc0434ede7bb038cc",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0": "3c903b8080a311c2e8cb7402c3de006bbeb672a8e8241cc4a6cb7f26c17b4ea8",
-    "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "bf9e57869dae74b6dce233b25745c5c8e8e814b35dcb8324916176b1da3f70fa",
-    "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "cd4932a2a7aa1f9a8854a20292b2fe66510d7a0a60f92e441a4ca9fc2bfab87e",
-    "https://www.icmr.gov.in/post/result-of-the-call-for-expressions-of-interest-eoi-for-participation-in-unnati-initiative-upgrading-norms-for-growth-and-development-assessment-of-indian-children-phase-ii-cross-sectional-component": "8054f01752dc87cd5ef357fc100daac015fbca304373a9e9dfe1fdbfcbc7bb03",
+    "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "277b18c2028928bce3230c4a8c80c41723565949432c4747789f8b393f3e04b1",
+    "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "51b42650eae5ead2eece8f4e418f6e7ec769dc1855b9f975b0c6e8ad51220a24",
+    "https://www.icmr.gov.in/post/result-of-the-call-for-expressions-of-interest-eoi-for-participation-in-unnati-initiative-upgrading-norms-for-growth-and-development-assessment-of-indian-children-phase-ii-cross-sectional-component": "f30a9295b37ec145203dc9e6ea04c7285ed25e93868edf80add763443909a4f7",
     "https://cms.upsc.gov.in/active-examinations/cbi-dsp-ldce-3": "13a0dac6224883235bb04141f9ba0a46a60e586412c56bea8dbb8837f85ede6d",
     "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf": "2880d9b7270c0e3f43c4c83e7e12a920d2af46e0fac690d433b99007ba35241d",
     "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf": "d8a80eea0dc0d5161cfdf12fd4e599da2af32bf29d3df6f20bd22e79454b5b81",
     "https://www.ibps.in/index.php/clerical-cadre-xvi": "04879061b7c7b6ba7da53fa439ae9048dd60bf2978361f07461d1fce9ca5f29d",
     "https://ibpsreg.ibps.in/crnssbloct26": "a7e30a55e083f1fbc3a36d69b2a1c00001dc129c6e719acbb641377569377f2b",
-    "https://ibpsreg.ibps.in/nseclnove26": "ab407a7a00d4e37a2a91d9c052a7436b8436d0cc9515bba87211afc205ad8c5a"
+    "https://ibpsreg.ibps.in/nseclnove26": "ab407a7a00d4e37a2a91d9c052a7436b8436d0cc9515bba87211afc205ad8c5a",
+    "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf": "d49c151bda49142e16e86e05ae640fab764339b3609515bbf9b6c6367d59838b"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -3222,17 +3243,17 @@
       "updated_at": "2026-11-01T18:20:13.136305+00:00"
     },
     "1d082e682f6db9ef62a8b40779ed829bb5469b4ea0420fdb9d2a7695d78f91d6": {
-      "id": "78eaeac23df08679",
+      "id": "0dc353f6e84d0b2a",
       "draft": {
         "is_relevant_notice": true,
-        "is_recruitment_notice": true,
+        "is_recruitment_notice": false,
         "post_category": "result",
         "event_type": "result_declared",
         "event_evidence": "Result for the post of Scientist-B (Non-Medical) at CRMCH, New Chandrapur under ICMR-NIIH, Mumbai (Adv. No. ICMR/Rectt/CRMCH/01/2026-RPCell dated 03.06.2026)",
-        "exam_name": "ICMR-NIIH Scientist-B (Non-Medical) Recruitment",
+        "exam_name": "ICMR-NIIH Scientist-B (Non-Medical) Recruitment 2026",
         "cycle_label": "Advt. No. ICMR/Rectt/CRMCH/01/2026-RPCell",
         "related_exams": [
-          "ICMR-NIIH Scientist-B (Non-Medical) Recruitment (Advt. No. ICMR/Rectt/CRMCH/01/2026-RPCell)"
+          "ICMR-NIIH Scientist-B (Non-Medical) Recruitment 2026"
         ],
         "result_url": null,
         "result_declared": true,
@@ -3240,9 +3261,9 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Adv. No. ICMR/Rectt/CRMCH/01/2026-RPCell dated 03.06.2026",
-        "notice_type": "Result",
-        "post_title": "ICMR Scientist-B Non-Medical Result Declared",
+        "recruitment_evidence": null,
+        "notice_type": "result",
+        "post_title": "ICMR NIIH Scientist B Non-Medical Result Declared",
         "organisation": "Indian Council of Medical Research",
         "post_names": [
           "Scientist-B (Non-Medical)"
@@ -3258,12 +3279,12 @@
         "official_notification_url": "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026",
         "application_url": null,
         "important_dates": [],
-        "summary": "The Indian Council of Medical Research has declared the result for the post of Scientist-B (Non-Medical) at CRMCH, New Chandrapur under ICMR-NIIH, Mumbai. The selection corresponds to advertisement number ICMR/Rectt/CRMCH/01/2026-RPCell dated June 3, 2026.",
+        "summary": "The Indian Council of Medical Research has declared the result for the post of Scientist-B (Non-Medical) at CRMCH, New Chandrapur under ICMR-NIIH, Mumbai. Candidates who participated in the selection under advertisement number ICMR/Rectt/CRMCH/01/2026-RPCell can access the official result document on the ICMR portal.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-19T08:37:29.901202+00:00"
+      "updated_at": "2026-12-21T21:29:52.788861+00:00"
     },
     "87b4d2c61c1697e3310c4297a5b40f39d6779eaa9ebf919382ebb5273fda30b8": {
       "id": "7b92cfc00e62cd11",
@@ -9060,30 +9081,30 @@
       "updated_at": "2026-11-13T20:16:42.390418+00:00"
     },
     "e5ec5bd26448cebb64ba27bcdfa918214da5ff1bfc0f12e8f3b4f9255b1a1a62": {
-      "id": "14b818842ef18060",
+      "id": "0b58bd595d5a35d5",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
-        "post_category": "admit_card",
-        "event_type": "admit_card_release",
-        "event_evidence": "28 Nov 2026 Online Preliminary Exam Call Letter for CRP-RRBs-XV- Office Assistant (Multipurpose)",
-        "exam_name": "IBPS CRP RRBs XV Office Assistant (Multipurpose)",
-        "cycle_label": "CRP-RRBs-XV",
+        "post_category": "scorecard",
+        "event_type": "Scores Released",
+        "event_evidence": "18 Dec 2026 Scores of Online Preliminary Examination for CRP-RRBs-XV - Officers Scale I",
+        "exam_name": "IBPS CRP RRBs XV Officers Scale I Online Preliminary Examination",
+        "cycle_label": "CRP RRBs XV",
         "related_exams": [
-          "IBPS CRP RRBs XV Office Assistant (Multipurpose)"
+          "IBPS CRP RRBs XV Officers Scale I"
         ],
-        "result_url": null,
-        "result_declared": false,
+        "result_url": "https://www.ibps.in/index.php/rural-bank-xv/",
+        "result_declared": true,
         "related_notice": null,
-        "event_date": "2026-11-28",
+        "event_date": "2026-12-18",
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "Call Letter / Admit Card",
-        "post_title": "IBPS CRP RRBs XV Office Assistant Prelims Call Letter Released",
+        "notice_type": "Scorecard Notice",
+        "post_title": "IBPS CRP RRBs XV Officers Scale I Prelims Exam Scores Released",
         "organisation": "Institute of Banking Personnel Selection",
         "post_names": [
-          "Office Assistant (Multipurpose)"
+          "Officers Scale I"
         ],
         "advertisement_number": "CRP-RRBs-XV",
         "vacancy_count": null,
@@ -9096,17 +9117,14 @@
         "official_notification_url": "https://www.ibps.in/index.php/rural-bank-xv/",
         "application_url": null,
         "important_dates": [
-          "28 Nov 2026: Online Preliminary Exam Call Letter issued",
-          "28 Nov 2026: Information Handout and Mock Test released",
-          "26 Nov 2026: Online Pre-Examination Training link active",
-          "01 Sep 2026: Notification for Common Recruitment Process published"
+          "2026-12-18: Scores of Online Preliminary Examination released"
         ],
-        "summary": "The Institute of Banking Personnel Selection (IBPS) has issued the online preliminary examination call letter for Office Assistant (Multipurpose) under CRP-RRBs-XV. Along with the call letters, information handouts in English and Hindi, scribe guidelines, and a mock test link have also been made available for candidates.",
+        "summary": "The Institute of Banking Personnel Selection (IBPS) has released the scores for the CRP RRBs XV Officers Scale I Online Preliminary Examination on December 18, 2026. Candidates who appeared for the exam can now view their preliminary scores and detailed scoring process on the official portal.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.8-flash"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-11-28T20:49:23.228568+00:00"
+      "updated_at": "2026-12-21T21:33:47.929820+00:00"
     },
     "cc532cdc8d0fa8a06ef4b750f7097a807722bc7d2173f715b820432467453f9a": {
       "id": "3dae77e82569a3d7",
@@ -11277,17 +11295,17 @@
       "updated_at": "2026-11-20T20:49:11.301222+00:00"
     },
     "88e70164287c6f2bee748dcdfb51b8c2a6adf9914fc5c87e5569eea93900e5d4": {
-      "id": "333fc7930279cbaa",
+      "id": "491ac683f1bc0b78",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
         "event_type": null,
-        "event_evidence": null,
-        "exam_name": "ICMR Scientist-D (Non-Medical) Recruitment 2026",
+        "event_evidence": "Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata. Last Date: December 31, 2026",
+        "exam_name": "ICMR Scientist-D Recruitment 2026",
         "cycle_label": "Advt. No. ICMR/Rectt/Sc-D/02/2026-RPCell",
         "related_exams": [
-          "ICMR Scientist-D (Non-Medical) Recruitment 2026"
+          "ICMR Scientist-D Recruitment 2026"
         ],
         "result_url": null,
         "result_declared": false,
@@ -11295,9 +11313,9 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026",
-        "notice_type": "Recruitment Advertisement",
-        "post_title": "ICMR NIRBI Scientist-D Non-Medical Recruitment 2026",
+        "recruitment_evidence": "Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata. Last Date: December 31, 2026",
+        "notice_type": "recruitment_notification",
+        "post_title": "ICMR Scientist-D Non-Medical Recruitment 2026",
         "organisation": "Indian Council of Medical Research",
         "post_names": [
           "Scientist-D (Non-Medical)"
@@ -11313,14 +11331,14 @@
         "official_notification_url": "https://www.icmr.gov.in/post/advertisement-no-icmr-rectt-sc-d-02-2026-rpcell-scientist-d-non-medical-at-icmr-nirbi-kolkata-the-online-application-portal-https-recruitment-icmr-org-in-for-this-advertisement-shall-be-live-shortly-last-date-december-31-2026",
         "application_url": "https://recruitment.icmr.org.in",
         "important_dates": [
-          "Application deadline: December 31, 2026"
+          "Application Deadline: 2026-12-31"
         ],
-        "summary": "The Indian Council of Medical Research has announced recruitment for the post of Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata under Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell. Online applications are to be submitted via the recruitment portal, with the deadline set for December 31, 2026.",
+        "summary": "Indian Council of Medical Research has invited online applications for the post of Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata under Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell. Candidates can apply online through the official portal until December 31, 2026.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.8-flash"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-19T08:46:56.763185+00:00"
+      "updated_at": "2026-12-21T21:32:54.721552+00:00"
     },
     "9f27893e802d3d35f4f1ecb811981ac9189c07e7ff6d49e922e7fd539c3f27ae": {
       "id": "a9d581ed73e75edb",
@@ -11420,25 +11438,25 @@
       "updated_at": "2026-11-20T20:52:35.973447+00:00"
     },
     "e8acf15eb09c255c68b29af63e5168f99324ea565eb9bb26efc3a938fa7cf71f": {
-      "id": "32734ecc373c9e6e",
+      "id": "cecf32ee735d19de",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
-        "post_category": "exam_schedule",
-        "event_type": "exam_schedule",
-        "event_evidence": "List of active examinations schedule published by UPSC showing examination names, notice numbers, and commencement dates.",
+        "post_category": "exam_calendar",
+        "event_type": "Exam Calendar",
+        "event_evidence": "Official list of Active Examinations on the UPSC portal providing dates of commencement of examination and last date for submission of applications.",
         "exam_name": "UPSC Active Examinations Schedule 2026-2027",
         "cycle_label": "2026-2027",
         "related_exams": [
+          "CBI (DSP) LDCE, 2027",
+          "Combined Defence Services Examination (I), 2027",
+          "National Defence Academy and Naval Academy Examination (I), 2027",
+          "CISF AC(EXE) LDCE-2027",
           "Indian Forest Service (Main) Examination, 2026",
-          "Combined Section Officers (Grade-‘B’) LDCE – 2026 and Combined Stenographers (Grade – ‘B’ – Grade – ‘I’) LDCE – 2022, 2023 and 2024",
+          "Combined Section Officers (Grade-‘B’) LDCE – 2026",
           "Engineering Services (Preliminary) Examination, 2027",
           "Combined Geo-Scientist (Preliminary) Examination, 2027",
-          "Civil Services (Main) Examination, 2026",
-          "Combined Defence Services Examination (II), 2026",
-          "National Defence Academy and Naval Academy Examination (II), 2026",
-          "Combined Geo-Scientist (Main) Examination, 2026",
-          "Engineering Services (Main) Examination, 2026"
+          "Civil Services (Main) Examination, 2026"
         ],
         "result_url": null,
         "result_declared": false,
@@ -11447,8 +11465,8 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "Exam Schedule",
-        "post_title": "UPSC Active Examinations Schedule and Exam Dates",
+        "notice_type": "Exam Calendar",
+        "post_title": "UPSC Active Examinations Schedule 2026-2027 Released",
         "organisation": "Union Public Service Commission",
         "post_names": [],
         "advertisement_number": null,
@@ -11462,27 +11480,23 @@
         "official_notification_url": "https://cms.upsc.gov.in/active-examinations/",
         "application_url": null,
         "important_dates": [
-          "Indian Forest Service (Main) Examination, 2026 Commencement: 22 Nov 2026",
-          "Combined Section Officers and Stenographers LDCE Commencement: 12 Dec 2026",
-          "Combined Section Officers and Stenographers LDCE Application End: 6 Oct 2026",
-          "Engineering Services (Preliminary) Examination, 2027 Commencement: 31 Jan 2027",
-          "Engineering Services (Preliminary) Examination, 2027 Application End: 6 Oct 2026",
-          "Combined Geo-Scientist (Preliminary) Examination, 2027 Commencement: 10 Jan 2027",
-          "Combined Geo-Scientist (Preliminary) Examination, 2027 Application End: 22 Sep 2026",
-          "Civil Services (Main) Examination, 2026 Commencement: 24 Jul 2026",
-          "Combined Defence Services Examination (II), 2026 Commencement: 13 Sep 2026",
-          "Combined Defence Services Examination (II), 2026 Application End: 11 Jun 2026",
-          "National Defence Academy and Naval Academy Examination (II), 2026 Commencement: 13 Sep 2026",
-          "National Defence Academy and Naval Academy Examination (II), 2026 Application End: 11 Jun 2026",
-          "Combined Geo-Scientist (Main) Examination, 2026 Commencement: 20 Jul 2026",
-          "Engineering Services (Main) Examination, 2026 Commencement: 21 Jun 2026"
+          "CBI (DSP) LDCE 2027 Application Deadline: 5 Jan 2027, 06:00 PM",
+          "CBI (DSP) LDCE 2027 Exam Date: 27 Feb 2027",
+          "CDS Examination (I) 2027 Application Deadline: 22 Dec 2026, 06:00 PM",
+          "CDS Examination (I) 2027 Exam Date: 11 Apr 2027",
+          "NDA & NA Examination (I) 2027 Application Deadline: 22 Dec 2026, 06:00 PM",
+          "NDA & NA Examination (I) 2027 Exam Date: 11 Apr 2027",
+          "CISF AC(EXE) LDCE-2027 Application Deadline: 15 Dec 2026, 06:00 PM",
+          "CISF AC(EXE) LDCE-2027 Exam Date: 14 Mar 2027",
+          "Engineering Services (Preliminary) Examination 2027 Exam Date: 31 Jan 2027",
+          "Combined Geo-Scientist (Preliminary) Examination 2027 Exam Date: 10 Jan 2027"
         ],
-        "summary": "The Union Public Service Commission has published the official examination schedule and commencement dates for multiple active civil services, engineering, defense, and geo-scientist examinations for the 2026-2027 cycle. The updates outline exam dates for upcoming tests including the Indian Forest Service Main, Combined Section Officers LDCE, and Engineering Services Preliminary examinations.",
+        "summary": "The Union Public Service Commission (UPSC) has published its active examinations schedule detailing application deadlines and exam dates for major upcoming exams, including CDS (I) 2027, NDA & NA (I) 2027, and CBI (DSP) LDCE 2027.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.5-flash-lite"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-11-20T20:53:03.459282+00:00"
+      "updated_at": "2026-12-21T21:35:01.436188+00:00"
     },
     "51c03ba8b99e062f2024602739edb9a7ab234b4af957bb12d6e5ee9f9fe8983a": {
       "id": "0f4bfbddcb7d3300",
@@ -13860,32 +13874,30 @@
       "updated_at": "2026-11-24T13:01:53.072812+00:00"
     },
     "d45e931bf6176fb3d22b021d08871e365965f1d841e3de21111cd00f6c6bd980": {
-      "id": "8ee480aac522154a",
+      "id": "f026b782e2b85778",
       "draft": {
         "is_relevant_notice": true,
-        "is_recruitment_notice": false,
+        "is_recruitment_notice": true,
         "post_category": "result",
-        "event_type": "result_declared",
-        "event_evidence": "Result for the post of Scientist-B (Non-Medical) at CRMCH, New Chandrapur under ICMR-NIIH, Mumbai (Adv. No. ICMR/Rectt/CRMCH/01/2026-RPCell dated 03.06.2026) published on Dec. 15, 2026.",
-        "exam_name": "ICMR Scientist-B (Non-Medical) Recruitment 2026",
-        "cycle_label": "Advt. No. ICMR/Rectt/CRMCH/01/2026-RPCell",
+        "event_type": "result",
+        "event_evidence": "Result for the post of Scientist-B (Non-Medical) at CRMCH, New Chandrapur under ICMR-NIIH, Mumbai (Adv. No. ICMR/Rectt/CRMCH/01/2026-RPCell dated 03.06.2026)",
+        "exam_name": "ICMR Scientist-B (Non-Medical) CRMCH New Chandrapur Exam 2026",
+        "cycle_label": "Adv. No. ICMR/Rectt/CRMCH/01/2026-RPCell",
         "related_exams": [
-          "ICMR Scientist-B (Non-Medical) Recruitment 2026",
-          "ICMR Young Professional III Recruitment 2026"
+          "ICMR Scientist-B (Non-Medical) CRMCH New Chandrapur Exam 2026"
         ],
         "result_url": "https://www.icmr.gov.in/career-results",
         "result_declared": true,
         "related_notice": null,
-        "event_date": "2026-12-15",
+        "event_date": "Dec. 15, 2026",
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": null,
-        "notice_type": "result",
-        "post_title": "ICMR Scientist B Non Medical Result 2026 Declared",
+        "recruitment_evidence": "Result for the post of Scientist-B (Non-Medical) at CRMCH, New Chandrapur under ICMR-NIIH, Mumbai",
+        "notice_type": "Result Notice",
+        "post_title": "ICMR Scientist-B Non-Medical CRMCH New Chandrapur Result 2026",
         "organisation": "Indian Council of Medical Research (ICMR)",
         "post_names": [
-          "Scientist-B (Non-Medical)",
-          "Young Professional III"
+          "Scientist-B (Non-Medical)"
         ],
         "advertisement_number": "ICMR/Rectt/CRMCH/01/2026-RPCell",
         "vacancy_count": null,
@@ -13895,17 +13907,17 @@
         "application_end_date": null,
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": null,
+        "official_notification_url": "https://www.icmr.gov.in/career-results",
         "application_url": null,
         "important_dates": [
-          "2026-12-15: Result declared for Scientist-B (Non-Medical)"
+          "Result Declaration Date: Dec. 15, 2026"
         ],
-        "summary": "The Indian Council of Medical Research has released the selection result for the post of Scientist-B (Non-Medical) at CRMCH, New Chandrapur under ICMR-NIIH. Candidates can access the official result document on the ICMR portal.",
+        "summary": "The Indian Council of Medical Research has released the selection result for the Scientist-B (Non-Medical) post at CRMCH, New Chandrapur under ICMR-NIIH, Mumbai. Candidates who participated in the recruitment process can check their result through the official careers portal.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.6-flash"
+        "model": "gemini-3.5-flash-lite"
       },
-      "updated_at": "2026-12-19T08:35:57.883627+00:00"
+      "updated_at": "2026-12-21T21:29:33.030985+00:00"
     },
     "6cc6b0bf45a9ed8a4d38245b3ce271179b089c285507cda7038675b796d0b3fb": {
       "id": "20d644cfa65fe9ab",
@@ -16340,7 +16352,7 @@
       "updated_at": "2026-12-02T11:24:59.312022+00:00"
     },
     "466a21457500d987dd1722b7513e288aee58a929533bd24aa4852f90794626a7": {
-      "id": "db553247e0dd0490",
+      "id": "0610785d4fd4f966",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
@@ -16349,17 +16361,15 @@
         "event_evidence": null,
         "exam_name": "ICMR Scientist-C Recruitment 2026",
         "cycle_label": "Advt. No. ICMR/Rectt/CHAMP/01/2026-RPCell",
-        "related_exams": [
-          "ICMR Scientist-C Recruitment 2026"
-        ],
+        "related_exams": [],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP)",
-        "notice_type": "Recruitment Notification",
+        "recruitment_evidence": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027",
+        "notice_type": "Vacancy Notice",
         "post_title": "ICMR Scientist-C Recruitment 2026",
         "organisation": "Indian Council of Medical Research",
         "post_names": [
@@ -16377,14 +16387,14 @@
         "official_notification_url": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027",
         "application_url": null,
         "important_dates": [
-          "Application Deadline: 2027-01-04"
+          "Application End Date: 2027-01-04"
         ],
-        "summary": "The Indian Council of Medical Research has released a recruitment notification for 3 posts of Scientist-C (01 Medical and 02 Non-Medical) at ICMR-CHAMP. Interested candidates must submit their applications by January 4, 2027.",
+        "summary": "The Indian Council of Medical Research (ICMR) has issued a recruitment advertisement for 3 Scientist-C posts (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP). Eligible candidates can apply on or before the last date of January 4, 2027.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-19T08:45:05.218962+00:00"
+      "updated_at": "2026-12-21T21:32:37.568098+00:00"
     },
     "18758f95cf4e5edd479e1f089e88b9b0158e371989729fdc00838de296766a2c": {
       "id": "ad94a59736ad0911",
@@ -19914,24 +19924,21 @@
       "updated_at": "2026-12-12T06:06:11.444847+00:00"
     },
     "27b185e5d76c611a0a742fac61c3281eccf84cdcb0491abcb1c4a5bc0cb0a641": {
-      "id": "a0ab3b20a01ec0a8",
+      "id": "f6a3c2154c708d22",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
-        "post_category": "application_update",
-        "event_type": "ongoing_recruitments",
-        "event_evidence": "Other Ongoing recruitments listing active registration dates for RCF, IPPB, DPA, RBI, PSB, SBI, and BMC.",
+        "post_category": "other_recruitment_update",
+        "event_type": "ongoing_recruitment_schedule",
+        "event_evidence": "IBPS has listed active registration schedules for ongoing recruitments including CRNSSBL Junior Officers, NSEL Various Posts, IPPB Cyber Security Experts, DPA AEE and ATM, and RBI Officers with registration deadlines ranging from 24 December 2026 to 8 January 2027.",
         "exam_name": "IBPS Ongoing Recruitments December 2026",
         "cycle_label": "December 2026",
         "related_exams": [
-          "RCF Recruitment of Various Posts",
-          "IPPB Recruitment of Cyber Security Experts",
-          "DPA Recruitment of AEE and ATM",
-          "RBI Recruitment for Officers",
-          "PSB Lateral Recruitment of Specialist Officers",
-          "SBI Recruitment of SCO (Rajbhasha Adhikari)",
-          "BMC Promotion for Senior Inspector (Licence)",
-          "SBI Recruitment of Specialist Cadre Officers (Security)"
+          "CRNSSBL Recruitment of Junior Officers (Clerical Grade) 2026",
+          "NSEL Direct Recruitment of Various Posts 2026",
+          "IPPB Recruitment of Cyber Security Experts 2026",
+          "DPA Recruitment of AEE and ATM 2026",
+          "RBI Recruitment for the Post of Officers 2026"
         ],
         "result_url": null,
         "result_declared": false,
@@ -19939,47 +19946,45 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Active online registration windows published on the official IBPS recruitment portal.",
-        "notice_type": "Recruitment Update Listing",
-        "post_title": "IBPS Ongoing Recruitments December 2026",
+        "recruitment_evidence": "Registration dates listed for CRNSSBL Junior Officers (12-Dec-2026 to 31-Dec-2026), NSEL Various Posts (09-Dec-2026 to 08-Jan-2027), IPPB Cyber Security Experts (05-Dec-2026 to 25-Dec-2026), DPA AEE and ATM (05-Dec-2026 to 04-Jan-2026), and RBI Officers (04-Dec-2026 to 24-Dec-2026).",
+        "notice_type": "Recruitment Update",
+        "post_title": "IBPS Ongoing Recruitments December 2026 Application Dates",
         "organisation": "Institute of Banking Personnel Selection",
         "post_names": [
+          "Junior Officers (Clerical Grade)",
           "Cyber Security Experts",
           "AEE",
           "ATM",
-          "Officers",
-          "Specialist Officers",
-          "Rajbhasha Adhikari (JMGS-I)",
-          "Senior Inspector (Licence)",
-          "Manager (Security)",
-          "Deputy Manager (Security)"
+          "Officers"
         ],
         "advertisement_number": null,
         "vacancy_count": null,
         "qualification": null,
         "age_limit": null,
-        "application_start_date": null,
-        "application_end_date": null,
+        "application_start_date": "04-Dec-2026",
+        "application_end_date": "08-Jan-2027",
         "application_fee": null,
         "selection_process": null,
         "official_notification_url": "https://www.ibps.in/index.php/recruitment",
         "application_url": "https://www.ibps.in/index.php/recruitment",
         "important_dates": [
-          "RCF Various Posts Application Window: 05-Dec-2026 to 21-Dec-2026",
-          "IPPB Cyber Security Experts Application Window: 05-Dec-2026 to 25-Dec-2026",
-          "DPA AEE and ATM Application Window: 05-Dec-2026 to 04-Jan-2026",
-          "RBI Officers Application Window: 04-Dec-2026 to 24-Dec-2026",
-          "PSB Specialist Officers Application Window: 01-Dec-2026 to 15-Dec-2026",
-          "SBI SCO Rajbhasha Adhikari Application Window: 30-Nov-2026 to 20-Dec-2026",
-          "BMC Senior Inspector Application Window: 26-Nov-2026 to 16-Dec-2026",
-          "SBI SCO Security Officers Application Window: 04-Nov-2026 to 12-Dec-2026"
+          "2026-12-04: RBI Officers registration starts",
+          "2026-12-05: IPPB Cyber Security Experts & DPA AEE/ATM registration starts",
+          "2026-12-09: NSEL Direct Recruitment registration starts",
+          "2026-12-12: CRNSSBL Junior Officers registration starts",
+          "2026-12-24: RBI Officers registration ends",
+          "2026-12-25: IPPB Cyber Security Experts registration ends",
+          "2026-12-31: CRNSSBL Junior Officers registration ends",
+          "2027-01-08: NSEL Direct Recruitment registration ends"
         ],
-        "summary": "The Institute of Banking Personnel Selection (IBPS) has updated its portal with application schedules for ongoing recruitment drives across organizations including RBI, SBI, IPPB, RCF, PSB, DPA, and BMC. Interested candidates can apply online directly through the official IBPS portal before their respective closing dates.",
-        "uncertainties": [],
+        "summary": "The Institute of Banking Personnel Selection has published registration schedules for ongoing recruitment drives across organisations including RBI, IPPB, CRNSSBL, NSEL, and DPA. Online application windows for these positions remain open through December 2026 and January 2027.",
+        "uncertainties": [
+          "DPA Recruitment end date is listed as 04-Jan-2026 in source text, which appears to be a typographical error for 04-Jan-2027."
+        ],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-12T06:08:43.045147+00:00"
+      "updated_at": "2026-12-21T21:34:05.019999+00:00"
     },
     "c5e205bf8bea79f432dfbd45d3ade5af285ce0566509beaade303a182f477d30": {
       "id": "6deac34475696c7c",
@@ -20290,17 +20295,17 @@
       "updated_at": "2026-12-12T17:35:45.202338+00:00"
     },
     "39a12b60df775487e28fa2830851b0a7b0059c5d45b79006cb1cef2cdc481b6e": {
-      "id": "de207f5797422611",
+      "id": "7f3f09808dfbeacf",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
-        "post_category": null,
-        "event_type": "result",
+        "post_category": "result",
+        "event_type": "result_declared",
         "event_evidence": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम",
-        "exam_name": "CSIR HRDG Jigyasa Walk-in-Interview 2026",
+        "exam_name": "CSIR HRDG Jigyasa Walk-in Interview",
         "cycle_label": "Advt. HRDG/Jigyasa/01/2026",
         "related_exams": [
-          "CSIR HRDG Jigyasa Walk-in-Interview 2026"
+          "CSIR HRDG Jigyasa Walk-in Interview"
         ],
         "result_url": null,
         "result_declared": true,
@@ -20309,8 +20314,8 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "result",
-        "post_title": "CSIR HRDG Jigyasa 2026 Walk-in-Interview Result Released",
+        "notice_type": "Result",
+        "post_title": "CSIR HRDG Jigyasa 2026 Walk-In Interview Result Released",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [],
         "advertisement_number": "एचआरडीजी/जिज्ञासा/01/2026",
@@ -20324,16 +20329,16 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae",
         "application_url": null,
         "important_dates": [
-          "2026-11-30: Walk-in-interview conducted"
+          "2026-11-30: Walk-in interview conducted"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has declared the result for the walk-in-interview held on 30 November 2026 under Advertisement No. HRDG/Jigyasa/01/2026. Candidates who appeared for the selection can view the result list on the official portal.",
+        "summary": "CSIR has released the results for the walk-in interview held on 30 November 2026 under advertisement number HRDG/Jigyasa/01/2026. Candidates who appeared for the interview can check their selection status via the official notification portal.",
         "uncertainties": [
-          "Specific post names, vacancies, and candidate details are not mentioned in the notice text."
+          "Direct PDF download URL was not provided as a full absolute link in the page text."
         ],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-19T08:31:35.548573+00:00"
+      "updated_at": "2026-12-21T21:25:32.465787+00:00"
     },
     "ec67580f6c3679fae4f940157c01b70c0dd47f64b5752cd2c6f1f1848ebf9b9a": {
       "id": "8c5df320f3600ff5",
@@ -20763,14 +20768,14 @@
       "updated_at": "2026-12-14T04:15:56.695950+00:00"
     },
     "db06d38cdc5fe88ee143df3abe7f2a5c82b078e8309c847e37a96a6c3c364ffe": {
-      "id": "cbe86b525301803e",
+      "id": "acf9769a92fa33cf",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
         "event_type": null,
         "event_evidence": null,
-        "exam_name": "CSIR Director Recruitment 2026 (Advt. No. 06/2026)",
+        "exam_name": "CSIR Director Recruitment 2026",
         "cycle_label": "Advt. No. 06/2026",
         "related_exams": [],
         "result_url": null,
@@ -20779,14 +20784,12 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] advt_no_06-2026_hnd_0.pdf",
-        "notice_type": "Recruitment Advertisement",
-        "post_title": "CSIR Director Recruitment 2026 Notification",
+        "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
+        "notice_type": "advertisement",
+        "post_title": "CSIR Director Recruitment 2026",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
-          "Director (CSIR-SERC Chennai)",
-          "Director (CSIR-CCMB Hyderabad)",
-          "Director (CSIR-NPL New Delhi)"
+          "Director"
         ],
         "advertisement_number": "06/2026",
         "vacancy_count": null,
@@ -20801,14 +20804,12 @@
         "important_dates": [
           "Application deadline: 2027-01-31"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an advertisement for the recruitment of Directors at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi under Advertisement No. 06/2026. Eligible candidates can submit their applications until 31 January 2027.",
-        "uncertainties": [
-          "Detailed qualifications, vacancy numbers, and application procedures are in the downloadable PDF and not specified in the webpage text."
-        ],
+        "summary": "The Council of Scientific & Industrial Research has advertised recruitment for the posts of Director at CSIR-SERC (Chennai), CSIR-CCMB (Hyderabad), and CSIR-NPL (New Delhi). The deadline to submit applications is 31 January 2027.",
+        "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-21T09:48:51.516116+00:00"
+      "updated_at": "2026-12-21T21:24:24.812126+00:00"
     },
     "25dee940c783724c578998d85159f05ee3d5b92dee50e29e993f873f1c1bb1d1": {
       "id": "4717ebcdc71261fc",
@@ -21895,6 +21896,104 @@
         "model": "gemini-3.8-flash"
       },
       "updated_at": "2026-12-20T08:52:13.727828+00:00"
+    },
+    "35931b6a08182303299cb7b0a85248c879e29998d1f49c994b989a40032fefe1": {
+      "id": "a2efce12d2496ec7",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "vacancy",
+        "event_evidence": "List of Recruitment Advertisements for Various ICMR Institutes showing open temporary and permanent posts with application last dates ranging from December 31, 2026 to January 7, 2027.",
+        "exam_name": null,
+        "cycle_label": null,
+        "related_exams": [],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "The page lists open recruitment advertisements for various posts across multiple ICMR institutes including Consultants, Young Professionals, Scientist-C, Scientist-D, and Assistant Director General.",
+        "notice_type": "vacancy",
+        "post_title": "ICMR Multiple Institute Open Recruitment Advertisements",
+        "organisation": "Indian Council of Medical Research",
+        "post_names": [
+          "Junior Consultant / Consultant / Senior Consultant (Scientific/Technical - Non-Medical) - Information Technology (IT)",
+          "Young Professionals",
+          "Scientist-C (Medical and Non-Medical)",
+          "Scientist-D (Non-Medical)",
+          "Assistant Director General (Admin)"
+        ],
+        "advertisement_number": "ICMR/Rectt/CHAMP/01/2026-RPCell, ICMR/Rectt/Sc-D/02/2026-RPCell",
+        "vacancy_count": "03 (for Scientist-C)",
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-07",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.icmr.gov.in/employment-opportunities",
+        "application_url": "https://recruitment.icmr.org.in",
+        "important_dates": [
+          "December 31, 2026",
+          "January 4, 2027",
+          "January 7, 2027"
+        ],
+        "summary": "The Indian Council of Medical Research has invited applications for various temporary and permanent positions across multiple institutes, including Consultant, Young Professional, and Scientist roles. Interested candidates can apply online through the official ICMR recruitment portal before the respective deadlines in late December 2026 and early January 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "updated_at": "2026-12-21T21:29:18.179261+00:00"
+    },
+    "60b5040cb0e30a25ea05b3c7e9cc09c6d5d261f8a0b476a5141fbb9fbeda62fa": {
+      "id": "e061bb109fc2ed3e",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": null,
+        "event_type": "admit_card",
+        "event_evidence": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis 21 Dec 2026",
+        "exam_name": "IBPS Server Administrator, Assistant & Programming Assistant Recruitment 2026",
+        "cycle_label": "2026",
+        "related_exams": [
+          "IBPS Server Administrator, Assistant & Programming Assistant Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "Call Letter / Admit Card",
+        "post_title": "IBPS Server Administrator and Assistant Call Letter 2026 Released",
+        "organisation": "Institute of Banking Personnel Selection",
+        "post_names": [
+          "Server Administrator",
+          "Assistant",
+          "Programming Assistant"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.ibps.in/index.php/careers/",
+        "application_url": null,
+        "important_dates": [
+          "2026-12-21 (Call letter and information handout released)"
+        ],
+        "summary": "The Institute of Banking Personnel Selection has released the online exam call letters and information handouts for the direct recruitment of Server Administrator, Assistant, and Programming Assistant posts. Candidates scheduled for the online examination can view and download their call letters on the IBPS careers portal.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-21T21:33:07.808846+00:00"
     }
   }
 }
