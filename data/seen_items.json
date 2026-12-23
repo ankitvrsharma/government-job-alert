@@ -1859,10 +1859,15 @@
     "4cf5fcfa9b1b8a88ded3e38a35cdca04fd94d0c7b1e1b92496db8c41531f5089",
     "cdffcbd41e8ec124582e58a54f0627d3d7eaa4ce7fc9701da4856b00bfa28824",
     "d78f820e8019e3e5d5ada5d2872e0235110372e280ef3ed301f6a680093589b6",
-    "32ac64104d7b6c73cb7dcd356361507475691a5b23147884873a67d633568a73"
+    "32ac64104d7b6c73cb7dcd356361507475691a5b23147884873a67d633568a73",
+    "5412f86d85a3ad132563e715ae29b35978d9f57fa340644c6d3d155936963e21",
+    "f941804666f8faf21bdfd18b82cc3d2b2370ed2e3fc3f081e6d8715d5cb5e8c0",
+    "dade25b06477204273510c37510e49068f08be0abcf2abd849b5e97e82f676af",
+    "4b9e49f10a4a340568cfe5b59d97b899fda2acd87dab86a0e1c54ddb81d1612a",
+    "cd7d7f8186aa21124a7fc6298c80312928e81bf6a463a1e266434ad1f2c6a9bc"
   ],
   "snapshots": {
-    "https://nta.ac.in": "d78f820e8019e3e5d5ada5d2872e0235110372e280ef3ed301f6a680093589b6",
+    "https://nta.ac.in": "5412f86d85a3ad132563e715ae29b35978d9f57fa340644c6d3d155936963e21",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -2010,13 +2015,13 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c7bdfdfd2757c6f46cd080aa648638bec88c2a83a151685a09d7cb806314caef",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "32ac64104d7b6c73cb7dcd356361507475691a5b23147884873a67d633568a73",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "f941804666f8faf21bdfd18b82cc3d2b2370ed2e3fc3f081e6d8715d5cb5e8c0",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "c32ea471cd2bbd76af5c883847d2183614f95ceb6880a57d0aa3b21a71355cb9",
+    "https://www.csir.res.in/hi/career-opportunities": "cd7d7f8186aa21124a7fc6298c80312928e81bf6a463a1e266434ad1f2c6a9bc",
     "https://www.csir.res.in/hi/notification": "964b7bc92447869634d43534d4defeaf88a1b212ff5c981a97847a73c4658065",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "672d8d9cf0f9f0e19b3e2aed32456073a5442f140d9555564b8371a390e67929",
@@ -2288,7 +2293,7 @@
     "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": "3e9e3f69523413c4e9a120172d5f597995353270d0fc385973f333ed1273edb6",
     "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf": "a6224a9de982d4aa5e97478c0ba5b933cbf0005741d9801b729d993a1c599aca",
     "https://ncs.gov.in/employeeGenerationSchemes": "d06c091ac5ab3f7c360d53900ef162c15ae8958673476003b8e121bf349e4577",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "911177728b702f45e04ef559d0cd2965947ce0ffc22affde4daced76a60a6f0f",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "4b9e49f10a4a340568cfe5b59d97b899fda2acd87dab86a0e1c54ddb81d1612a",
     "https://www.tnpsc.gov.in/static_pdf/document/dpc-faq.pdf": "20a4cbcbfb0af9f0299bc91d83b96b1c37dab9440271b9e0ba7687bf5dd3dbca",
     "https://www.tnpsc.gov.in/static_pdf/document/con-faq.pdf": "96c0fa1eda36cc4274b635153e97581332da126972f0012a7589d68da6e308a9",
     "https://www.tnpsc.gov.in/static_pdf/Governmentusers/concurrence-checklist.pdf": "ed4c24dd9672b514e1602705f794b0f8bef020ad7abe5be8a2543156d5178647",
@@ -2305,7 +2310,7 @@
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
     "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "872b8967123d281454c3342720fd4a73fffb7599ad89980272691aaaf4c35a36",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "dade25b06477204273510c37510e49068f08be0abcf2abd849b5e97e82f676af",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0": "3c903b8080a311c2e8cb7402c3de006bbeb672a8e8241cc4a6cb7f26c17b4ea8",
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "4ca4bdddf51049062fc393c696c31dee71660c0910f3d412f16a404ed9ab050b",
     "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "cf0882495d5b1628e92480d3a0f38b96f20992949fe8b5315a4dff39af0d48ae",
@@ -19637,28 +19642,28 @@
       "updated_at": "2026-12-11T06:15:40.078933+00:00"
     },
     "59229195fe47603c97b63276d197e592aa5ba7d0e4786f9a2b23964bc009ae49": {
-      "id": "0066f0f41ea1c9f4",
+      "id": "b52464fdf345e053",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "result",
-        "event_type": "result",
-        "event_evidence": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम result_hrdg_hnd_0.pdf",
-        "exam_name": "CSIR HRDG Jigyasa Recruitment (Advt. HRDG/Jigyasa/01/2026)",
-        "cycle_label": "Advt. HRDG/Jigyasa/01/2026",
+        "event_type": "result_declared",
+        "event_evidence": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम",
+        "exam_name": "CSIR HRDG Jigyasa Recruitment 2026",
+        "cycle_label": "Advt. No. HRDG/JIGYASA/01/2026",
         "related_exams": [],
         "result_url": null,
         "result_declared": true,
         "related_notice": null,
-        "event_date": null,
+        "event_date": "2026-12-23",
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
         "notice_type": "Result",
-        "post_title": "CSIR HRDG Jigyasa Walk-in Interview Result 2026 Announced",
+        "post_title": "CSIR HRDG Jigyasa Walk-in Interview Result Declared",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [],
-        "advertisement_number": "HRDG/Jigyasa/01/2026",
+        "advertisement_number": "HRDG/JIGYASA/01/2026",
         "vacancy_count": null,
         "qualification": null,
         "age_limit": null,
@@ -19669,16 +19674,17 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae",
         "application_url": null,
         "important_dates": [
-          "2026-11-30: Walk-in Interview Date"
+          "2026-11-30: Walk-in Interview held",
+          "2026-12-23: Interview result published"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has announced the results for the walk-in interview held on 30 November 2026 under Advertisement No. HRDG/Jigyasa/01/2026. Candidates who attended the interview can access the official notification to view the result.",
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has declared the results for the walk-in interview conducted on November 30, 2026. The selection was held under advertisement number HRDG/JIGYASA/01/2026.",
         "uncertainties": [
-          "Specific post name and total vacancies are not specified in the notice text."
+          "Specific post designation is not specified in the notice text."
         ],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-21T09:52:10.570031+00:00"
+      "updated_at": "2026-12-23T19:30:13.726262+00:00"
     },
     "10620620bb32b68c8ca786c8a732006e7edba54a8723c339c5b2a20f4768e8b7": {
       "id": "306d5230c4276c38",
@@ -20795,14 +20801,14 @@
       "updated_at": "2026-12-14T04:15:56.695950+00:00"
     },
     "db06d38cdc5fe88ee143df3abe7f2a5c82b078e8309c847e37a96a6c3c364ffe": {
-      "id": "8706c96234225d7f",
+      "id": "727b9d12a6d11e33",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
         "event_type": null,
-        "event_evidence": null,
-        "exam_name": "CSIR Director Recruitment 2026",
+        "event_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
+        "exam_name": "CSIR Director Recruitment (Advt. No. 06/2026)",
         "cycle_label": "Advt. No. 06/2026",
         "related_exams": [],
         "result_url": null,
@@ -20811,12 +20817,14 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] advt_no_06-2026_hnd_0.pdf",
+        "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
         "notice_type": "Recruitment Advertisement",
-        "post_title": "CSIR Director Recruitment 2026",
+        "post_title": "CSIR Director Recruitment 2026 for SERC, CCMB and NPL",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
-          "Director"
+          "Director (CSIR-SERC, Chennai)",
+          "Director (CSIR-CCMB, Hyderabad)",
+          "Director (CSIR-NPL, New Delhi)"
         ],
         "advertisement_number": "06/2026",
         "vacancy_count": null,
@@ -20829,16 +20837,14 @@
         "official_notification_url": null,
         "application_url": null,
         "important_dates": [
-          "Last date to apply: 2027-01-31"
+          "Application deadline: 2027-01-31"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an advertisement for the recruitment of Directors at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi. The deadline to submit applications is January 31, 2027.",
-        "uncertainties": [
-          "Exact vacancy count per institute and eligibility criteria are specified in the linked PDF but not detailed in the page text."
-        ],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has announced recruitment for the post of Director at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi under Advertisement No. 06/2026. The last date to submit applications is January 31, 2027.",
+        "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-22T09:33:27.089661+00:00"
+      "updated_at": "2026-12-23T19:25:45.098954+00:00"
     },
     "25dee940c783724c578998d85159f05ee3d5b92dee50e29e993f873f1c1bb1d1": {
       "id": "4717ebcdc71261fc",
