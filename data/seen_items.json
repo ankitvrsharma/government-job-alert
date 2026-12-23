@@ -1857,10 +1857,12 @@
     "3278677fd06fb11c622342423c5976c9a7d7751f97f0b358f186e3e14dfa0294",
     "0fd71cd50e62db3cf25dc29b7a6337b7df46530b1e42a481c1d067c93257b637",
     "4cf5fcfa9b1b8a88ded3e38a35cdca04fd94d0c7b1e1b92496db8c41531f5089",
-    "cdffcbd41e8ec124582e58a54f0627d3d7eaa4ce7fc9701da4856b00bfa28824"
+    "cdffcbd41e8ec124582e58a54f0627d3d7eaa4ce7fc9701da4856b00bfa28824",
+    "d78f820e8019e3e5d5ada5d2872e0235110372e280ef3ed301f6a680093589b6",
+    "32ac64104d7b6c73cb7dcd356361507475691a5b23147884873a67d633568a73"
   ],
   "snapshots": {
-    "https://nta.ac.in": "b1ff68c48f80c39f9395de65ef7e2daa412a4d142ea4db22cc547f24210dc5d4",
+    "https://nta.ac.in": "d78f820e8019e3e5d5ada5d2872e0235110372e280ef3ed301f6a680093589b6",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -2008,7 +2010,7 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c7bdfdfd2757c6f46cd080aa648638bec88c2a83a151685a09d7cb806314caef",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "c08b79b96f574416232660e46ea60e6b71b9ec9681f3aa0b2868581599fa8384",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "32ac64104d7b6c73cb7dcd356361507475691a5b23147884873a67d633568a73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
@@ -22262,6 +22264,53 @@
         "model": "gemini-3.5-flash-lite"
       },
       "updated_at": "2026-12-22T09:45:19.440897+00:00"
+    },
+    "3b98abb48528efaca4ee3f656e9a9eff8791281a0730c1d656b8cd57ecba6978": {
+      "id": "20094e07694c310e",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "vacancy_notice",
+        "event_evidence": "वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् (CSIR) के करियर/भर्ती पृष्ठ पर विभिन्न पदों और परिणामों की सूची दी गई है जिसमें निदेशक और सिक्योरिटी असिस्टेंट पदों के लिए विज्ञापन और साक्षात्कार परिणाम शामिल हैं।",
+        "exam_name": null,
+        "cycle_label": "2026",
+        "related_exams": [],
+        "result_url": "https://www.csir.res.in/",
+        "result_declared": true,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "CSIR career page lists active recruitment advertisements and results including Director posts (Advt. No. 06/2026) and Security Assistant posts (Advt. No. 02/2026).",
+        "notice_type": "recruitment_portal",
+        "post_title": "CSIR Recruitment And Result Portal Updates 2026",
+        "organisation": "Council of Scientific & Industrial Research (CSIR)",
+        "post_names": [
+          "निदेशक (Director)",
+          "सिक्योरिटी असिस्टेंट (Security Assistant)"
+        ],
+        "advertisement_number": "06/2026, 02/2026, HRDG/JIGYASA/01/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-31",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+        "application_url": null,
+        "important_dates": [
+          "2027-01-31",
+          "2027-01-12",
+          "2026-12-25"
+        ],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has published recruitment notifications for Director posts across multiple institutes and Security Assistant positions, alongside interview results for Advt. No. HRDG/JIGYASA/01/2026. Eligible candidates can check the latest advertisements and application deadlines directly through the official CSIR career portal.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "updated_at": "2026-12-23T09:24:11.761453+00:00"
     }
   }
 }

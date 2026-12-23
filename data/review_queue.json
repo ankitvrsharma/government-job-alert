@@ -43981,5 +43981,67 @@
       "status": "ai_draft",
       "model": "gemini-3.5-flash-lite"
     }
+  },
+  {
+    "id": "20094e07694c310e",
+    "detected_at_utc": "2026-12-23T09:24:11.761437+00:00",
+    "source_name": "CSIR",
+    "source_page": "https://www.csir.res.in/",
+    "candidate_title": "भर्ती",
+    "candidate_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+    "document_sha256": "32ac64104d7b6c73cb7dcd356361507475691a5b23147884873a67d633568a73",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "new",
+    "previous_post_id": null,
+    "change_summary": [],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "vacancy",
+      "event_type": "vacancy_notice",
+      "event_evidence": "वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् (CSIR) के करियर/भर्ती पृष्ठ पर विभिन्न पदों और परिणामों की सूची दी गई है जिसमें निदेशक और सिक्योरिटी असिस्टेंट पदों के लिए विज्ञापन और साक्षात्कार परिणाम शामिल हैं।",
+      "exam_name": null,
+      "cycle_label": "2026",
+      "related_exams": [],
+      "result_url": "https://www.csir.res.in/",
+      "result_declared": true,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "CSIR career page lists active recruitment advertisements and results including Director posts (Advt. No. 06/2026) and Security Assistant posts (Advt. No. 02/2026).",
+      "notice_type": "recruitment_portal",
+      "post_title": "CSIR Recruitment And Result Portal Updates 2026",
+      "organisation": "Council of Scientific & Industrial Research (CSIR)",
+      "post_names": [
+        "निदेशक (Director)",
+        "सिक्योरिटी असिस्टेंट (Security Assistant)"
+      ],
+      "advertisement_number": "06/2026, 02/2026, HRDG/JIGYASA/01/2026",
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": "2027-01-31",
+      "application_fee": null,
+      "selection_process": null,
+      "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+      "application_url": null,
+      "important_dates": [
+        "2027-01-31",
+        "2027-01-12",
+        "2026-12-25"
+      ],
+      "summary": "The Council of Scientific & Industrial Research (CSIR) has published recruitment notifications for Director posts across multiple institutes and Security Assistant positions, alongside interview results for Advt. No. HRDG/JIGYASA/01/2026. Eligible candidates can check the latest advertisements and application deadlines directly through the official CSIR career portal.",
+      "uncertainties": [],
+      "status": "ai_draft",
+      "model": "gemini-3.5-flash-lite"
+    }
   }
 ]
