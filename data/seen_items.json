@@ -457,7 +457,9 @@
     "https://www.ibps.in/index.php/clerical-cadre-xvi",
     "https://ibpsreg.ibps.in/crnssbloct26",
     "https://ibpsreg.ibps.in/nseclnove26",
-    "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf"
+    "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+    "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+    "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1864,7 +1866,16 @@
     "f941804666f8faf21bdfd18b82cc3d2b2370ed2e3fc3f081e6d8715d5cb5e8c0",
     "dade25b06477204273510c37510e49068f08be0abcf2abd849b5e97e82f676af",
     "4b9e49f10a4a340568cfe5b59d97b899fda2acd87dab86a0e1c54ddb81d1612a",
-    "cd7d7f8186aa21124a7fc6298c80312928e81bf6a463a1e266434ad1f2c6a9bc"
+    "cd7d7f8186aa21124a7fc6298c80312928e81bf6a463a1e266434ad1f2c6a9bc",
+    "3bf945a63474f40318ceb105f5f407d36cb8b3ab89932bfd34939b528df7b3a0",
+    "8cfd8057d57c3cd0bce28baa36dd073515c8e5ca7a3c70c8881eef7c56922d31",
+    "126dc594b137793d1ae8215681818045da1d47a3256c0e9d54690226d3c16aea",
+    "760e12bddcc55e911813777e5757c00247c4df81281e942bee6414d5a94b7d83",
+    "f2bdedc05f12c344eb912cc40de9baef6c4238c3d6017e98afa23b0aff70d203",
+    "90928026c08ba6c01b77fe48df3fb2003b5b6b3e2146ede4088e4dffa3700f43",
+    "a69692a3b8b6f13f7b62dd613c4bd57531c9c7303aa1900206ab53f3a92d742d",
+    "b07e05cb20c191bba160ebdfe29fb6d6135748aee969340594b64a6ae47c95b7",
+    "c0d1510a5ad13db2f5306c10e1b67bc55fa3d82995d0680e4a9b064f4e22af47"
   ],
   "snapshots": {
     "https://nta.ac.in": "5412f86d85a3ad132563e715ae29b35978d9f57fa340644c6d3d155936963e21",
@@ -2015,16 +2026,16 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c7bdfdfd2757c6f46cd080aa648638bec88c2a83a151685a09d7cb806314caef",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "f941804666f8faf21bdfd18b82cc3d2b2370ed2e3fc3f081e6d8715d5cb5e8c0",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "3bf945a63474f40318ceb105f5f407d36cb8b3ab89932bfd34939b528df7b3a0",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "cd7d7f8186aa21124a7fc6298c80312928e81bf6a463a1e266434ad1f2c6a9bc",
-    "https://www.csir.res.in/hi/notification": "964b7bc92447869634d43534d4defeaf88a1b212ff5c981a97847a73c4658065",
+    "https://www.csir.res.in/hi/career-opportunities": "760e12bddcc55e911813777e5757c00247c4df81281e942bee6414d5a94b7d83",
+    "https://www.csir.res.in/hi/notification": "f2bdedc05f12c344eb912cc40de9baef6c4238c3d6017e98afa23b0aff70d203",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
-    "https://www.icmr.gov.in/employment-opportunities": "672d8d9cf0f9f0e19b3e2aed32456073a5442f140d9555564b8371a390e67929",
+    "https://www.icmr.gov.in/employment-opportunities": "90928026c08ba6c01b77fe48df3fb2003b5b6b3e2146ede4088e4dffa3700f43",
     "https://www.icmr.gov.in/career-results": "567ad46ce4a0385004b9ddd557bb67003146ab08ee415518b3f303229c4c7aaa",
     "https://www.icmr.gov.in/post/recruitment-no-icmr-r-pcell-deputation-adg-a-of-assistant-director-general-admin-pay-level-12-on-deputation-basis-including-short-term-contract-at-icmr-headquarters": "edf4d330355397b1a01e7539aa59a17a9c497b094865a9e4cfedf31b369accd0",
     "https://www.icmr.gov.in/post/result-for-the-post-of-director-national-institute-of-one-health-nioh-nagpur-on-direct-recruitment-basis-advt-no-icmr-dir-sc-h-nioh-ngp-01-2026-pers": "3eb4462e500ff229f4672c4ac00fe693da62166bfa13258013d588cbd1a401e1",
@@ -2293,7 +2304,7 @@
     "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": "3e9e3f69523413c4e9a120172d5f597995353270d0fc385973f333ed1273edb6",
     "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf": "a6224a9de982d4aa5e97478c0ba5b933cbf0005741d9801b729d993a1c599aca",
     "https://ncs.gov.in/employeeGenerationSchemes": "d06c091ac5ab3f7c360d53900ef162c15ae8958673476003b8e121bf349e4577",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "4b9e49f10a4a340568cfe5b59d97b899fda2acd87dab86a0e1c54ddb81d1612a",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "126dc594b137793d1ae8215681818045da1d47a3256c0e9d54690226d3c16aea",
     "https://www.tnpsc.gov.in/static_pdf/document/dpc-faq.pdf": "20a4cbcbfb0af9f0299bc91d83b96b1c37dab9440271b9e0ba7687bf5dd3dbca",
     "https://www.tnpsc.gov.in/static_pdf/document/con-faq.pdf": "96c0fa1eda36cc4274b635153e97581332da126972f0012a7589d68da6e308a9",
     "https://www.tnpsc.gov.in/static_pdf/Governmentusers/concurrence-checklist.pdf": "ed4c24dd9672b514e1602705f794b0f8bef020ad7abe5be8a2543156d5178647",
@@ -2310,7 +2321,7 @@
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
     "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "dade25b06477204273510c37510e49068f08be0abcf2abd849b5e97e82f676af",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "8cfd8057d57c3cd0bce28baa36dd073515c8e5ca7a3c70c8881eef7c56922d31",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0": "3c903b8080a311c2e8cb7402c3de006bbeb672a8e8241cc4a6cb7f26c17b4ea8",
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "4ca4bdddf51049062fc393c696c31dee71660c0910f3d412f16a404ed9ab050b",
     "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "cf0882495d5b1628e92480d3a0f38b96f20992949fe8b5315a4dff39af0d48ae",
@@ -2318,10 +2329,12 @@
     "https://cms.upsc.gov.in/active-examinations/cbi-dsp-ldce-3": "13a0dac6224883235bb04141f9ba0a46a60e586412c56bea8dbb8837f85ede6d",
     "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf": "2880d9b7270c0e3f43c4c83e7e12a920d2af46e0fac690d433b99007ba35241d",
     "https://nta.ac.in/Download/Notice/Notice_20261219151550.pdf": "d8a80eea0dc0d5161cfdf12fd4e599da2af32bf29d3df6f20bd22e79454b5b81",
-    "https://www.ibps.in/index.php/clerical-cadre-xvi": "04879061b7c7b6ba7da53fa439ae9048dd60bf2978361f07461d1fce9ca5f29d",
+    "https://www.ibps.in/index.php/clerical-cadre-xvi": "c0d1510a5ad13db2f5306c10e1b67bc55fa3d82995d0680e4a9b064f4e22af47",
     "https://ibpsreg.ibps.in/crnssbloct26": "a7e30a55e083f1fbc3a36d69b2a1c00001dc129c6e719acbb641377569377f2b",
     "https://ibpsreg.ibps.in/nseclnove26": "ab407a7a00d4e37a2a91d9c052a7436b8436d0cc9515bba87211afc205ad8c5a",
-    "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf": "d49c151bda49142e16e86e05ae640fab764339b3609515bbf9b6c6367d59838b"
+    "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf": "d49c151bda49142e16e86e05ae640fab764339b3609515bbf9b6c6367d59838b",
+    "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf": "a69692a3b8b6f13f7b62dd613c4bd57531c9c7303aa1900206ab53f3a92d742d",
+    "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf": "b07e05cb20c191bba160ebdfe29fb6d6135748aee969340594b64a6ae47c95b7"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -19642,24 +19655,26 @@
       "updated_at": "2026-12-11T06:15:40.078933+00:00"
     },
     "59229195fe47603c97b63276d197e592aa5ba7d0e4786f9a2b23964bc009ae49": {
-      "id": "b52464fdf345e053",
+      "id": "933474f44c5ce147",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "result",
         "event_type": "result_declared",
         "event_evidence": "विज्ञापन संख्याः एचआरडीजी/जिज्ञासा/01/2026 के संदर्भ में दिनांक 30.11.2026 को आयोजित साक्षात्कार (वॉक-इन-इंटरव्यू) का परिणाम",
-        "exam_name": "CSIR HRDG Jigyasa Recruitment 2026",
+        "exam_name": "CSIR HRDG JIGYASA Walk-in Interview 2026",
         "cycle_label": "Advt. No. HRDG/JIGYASA/01/2026",
-        "related_exams": [],
+        "related_exams": [
+          "CSIR HRDG JIGYASA Walk-in Interview 2026"
+        ],
         "result_url": null,
         "result_declared": true,
         "related_notice": null,
-        "event_date": "2026-12-23",
+        "event_date": "2026-11-30",
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "Result",
+        "notice_type": "result",
         "post_title": "CSIR HRDG Jigyasa Walk-in Interview Result Declared",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [],
@@ -19670,21 +19685,18 @@
         "application_start_date": null,
         "application_end_date": null,
         "application_fee": null,
-        "selection_process": "Walk-in Interview",
+        "selection_process": null,
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae",
         "application_url": null,
         "important_dates": [
-          "2026-11-30: Walk-in Interview held",
-          "2026-12-23: Interview result published"
+          "2026-11-30 (Walk-in Interview Date)"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has declared the results for the walk-in interview conducted on November 30, 2026. The selection was held under advertisement number HRDG/JIGYASA/01/2026.",
-        "uncertainties": [
-          "Specific post designation is not specified in the notice text."
-        ],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has released the result for the walk-in interview held on November 30, 2026, under Advertisement No. HRDG/JIGYASA/01/2026. Candidates can access the result document through the official CSIR website.",
+        "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.8-flash"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-23T19:30:13.726262+00:00"
+      "updated_at": "2026-12-24T09:21:56.494687+00:00"
     },
     "10620620bb32b68c8ca786c8a732006e7edba54a8723c339c5b2a20f4768e8b7": {
       "id": "306d5230c4276c38",
@@ -21393,15 +21405,15 @@
       "updated_at": "2026-12-16T06:21:49.064163+00:00"
     },
     "82690500f25a20000cd066a06a6e5e0fb742b2dece3e448c9075545148376dbc": {
-      "id": "5e3dedfd2f34f6f8",
+      "id": "5180386e5762f234",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
         "event_type": null,
         "event_evidence": null,
-        "exam_name": "CSIR Director Recruitment (SERC, CCMB, NPL) 2026",
-        "cycle_label": "Advt. No. 06/2026",
+        "exam_name": "CSIR Director Recruitment 2026",
+        "cycle_label": "Advt. No. 06-2026",
         "related_exams": [],
         "result_url": null,
         "result_declared": false,
@@ -21410,13 +21422,13 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] advt_no_06-2026_hnd_0.pdf",
-        "notice_type": "advertisement",
-        "post_title": "CSIR Director Recruitment 2026 for SERC, CCMB and NPL",
+        "notice_type": "Recruitment Advertisement",
+        "post_title": "CSIR Director Recruitment 2026",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
-          "Director (CSIR-SERC)",
-          "Director (CSIR-CCMB)",
-          "Director (CSIR-NPL)"
+          "Director (CSIR-SERC, Chennai)",
+          "Director (CSIR-CCMB, Hyderabad)",
+          "Director (CSIR-NPL, New Delhi)"
         ],
         "advertisement_number": "06-2026",
         "vacancy_count": null,
@@ -21426,19 +21438,17 @@
         "application_end_date": "2027-01-31",
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai",
+        "official_notification_url": null,
         "application_url": null,
         "important_dates": [
-          "Application deadline: 2027-01-31"
+          "Application deadline: 31/01/2027"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an advertisement for the posts of Director at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi under Advt. No. 06/2026. The last date to submit applications is January 31, 2027.",
-        "uncertainties": [
-          "Detailed qualifications, vacancy numbers, and application procedure are available in the downloadable PDF advertisement not fully provided in the page text."
-        ],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has invited applications for the post of Director across three institutes: CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi under Advertisement No. 06-2026. The last date to submit applications is 31 January 2027.",
+        "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-20T08:48:16.776803+00:00"
+      "updated_at": "2026-12-24T09:17:29.436327+00:00"
     },
     "407c7d71f77addedc6fe79c6846315d23dc98ea8fdc84e084867a8082fad7995": {
       "id": "c33abca9a4b57f1d",
@@ -22317,6 +22327,100 @@
         "model": "gemini-3.5-flash-lite"
       },
       "updated_at": "2026-12-23T09:24:11.761453+00:00"
+    },
+    "0dc563f722f1e6c043875fbf8d35599c7ee155b3bec5cb51e91bc8e4945c0be5": {
+      "id": "2b990d9ac5fc4842",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "corrigendum",
+        "event_type": "vacancy_update",
+        "event_evidence": "The indicative Vacancies as provided by the Participating Public Sector Banks have been updated on 23.12.2026 in Annexure I.",
+        "exam_name": "IBPS CRP CSA XVI",
+        "cycle_label": "2027-28",
+        "related_exams": [
+          "IBPS CRP CSA XVI"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": "Detailed Notification dated 01.08.2026",
+        "event_date": "2026-12-23",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "Corrigendum",
+        "post_title": "IBPS CRP CSA XVI Updated Vacancies Released",
+        "organisation": "Institute of Banking Personnel Selection",
+        "post_names": [
+          "Customer Service Associate"
+        ],
+        "advertisement_number": "CRP CSA XVI",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+        "application_url": null,
+        "important_dates": [
+          "2026-12-23: Updated indicative vacancies published in Annexure I"
+        ],
+        "summary": "The Institute of Banking Personnel Selection (IBPS) has updated the indicative vacancies for the Common Recruitment Process of Customer Service Associates (CRP CSA XVI 2027-28). Candidates can check the updated state/bank-wise vacancy list in Annexure I, while all other terms from the August 1, 2026 notification remain unchanged.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-24T09:33:26.264198+00:00"
+    },
+    "e5fbce3aee08a05180df8797a59074e4369e5f3a99f719a1422441deb0915ccd": {
+      "id": "8053da4b936a029a",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "scorecard",
+        "event_type": "scorecard_released",
+        "event_evidence": "23 Dec 2026 Scores of Online Preliminary Examination for CRP-CSA-XVI",
+        "exam_name": "IBPS CRP CSA XVI",
+        "cycle_label": "CRP-CSA-XVI",
+        "related_exams": [
+          "IBPS CRP CSA XVI"
+        ],
+        "result_url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+        "result_declared": true,
+        "related_notice": null,
+        "event_date": "2026-12-23",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "scorecard",
+        "post_title": "IBPS CRP CSA XVI Prelims Exam Scores Released",
+        "organisation": "Institute of Banking Personnel Selection",
+        "post_names": [
+          "Customer Service Associate"
+        ],
+        "advertisement_number": "CRP-CSA-XVI",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+        "application_url": null,
+        "important_dates": [
+          "2026-12-23: Scores of Online Preliminary Examination released",
+          "2026-12-19: Online Main Exam Call Letter released",
+          "2026-12-17: Result Status of Online Preliminary Examination declared"
+        ],
+        "summary": "The Institute of Banking Personnel Selection has released the scores for the CRP CSA XVI (Customer Service Associate) Online Preliminary Examination. Candidates who appeared for the exam can access their scores on the official IBPS portal.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-24T09:35:08.377269+00:00"
     }
   }
 }
