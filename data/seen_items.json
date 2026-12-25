@@ -1915,7 +1915,16 @@
     "4d1cdfabd3071184f2ba1599913aa972bdb94ed15f8f39f775b7dda11ae9b64d",
     "9b7467611e566b04b2e32826312ab11c704ff52954cca25ff853afade16a42b3",
     "ad44f29640d1f725d04ee2e04adb9a91c2c1e4a37e47c430eedf61173aa1c9f7",
-    "1da6adb88cb213818c017441f04ca8930dbae257eb58018f886f72116e96bfac"
+    "1da6adb88cb213818c017441f04ca8930dbae257eb58018f886f72116e96bfac",
+    "90c8ac0985c88612d482493464368fe601d9f9fc7de8ccf854056e8e75881c6c",
+    "36c60aec8437b2af80ac5f81bb406b079974402935a7bee83f311def77287b85",
+    "af08c4f0d4a9e527c5ada1476b5a941f68688dc39f3dd89fea12166c6241a5c7",
+    "c925af2d36dfb4142d498907dbdc177ec8e9c202bcb383722cd31a6b10bae91c",
+    "7ce24d3f84100a172bc635e66e2fbcde628c563f576cae7a45a2f6320c02f787",
+    "ac0f3748b64c9c858a6184b2666a225111669bdc4e8c0da3b2dba40ecb68faf0",
+    "e0daa0495bd84f2ee28201c1b2ae7f973c234f2971e0df79274bccba51610da1",
+    "3cd3bb2ff5b11642af4909c78aad4ae743928849f1c743ab28dc9fc162971c90",
+    "f71d050b9a43f4643b58e6c0db34becaba07a1df7f82c62ed63d284832aa4480"
   ],
   "snapshots": {
     "https://nta.ac.in": "ad87c3eaecb34b84ea47bfc645970a30d75257d7bc2e9e629652c84c4814eed0",
@@ -2066,14 +2075,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c7bdfdfd2757c6f46cd080aa648638bec88c2a83a151685a09d7cb806314caef",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "9d079ce9eb0a015ffdfe97bc066f8313ebaba37f1c0d891510bad5b46e1e6570",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "90c8ac0985c88612d482493464368fe601d9f9fc7de8ccf854056e8e75881c6c",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "50ae9d4747ea0323196c2fc0749acbd7694a728bb09c3373dd9603de26eb6a04",
-    "https://www.csir.res.in/hi/notification": "612037747641bdec0fcb01938f6493a337ec77f6cd61c171fda31f1737fddb66",
+    "https://www.csir.res.in/hi/career-opportunities": "af08c4f0d4a9e527c5ada1476b5a941f68688dc39f3dd89fea12166c6241a5c7",
+    "https://www.csir.res.in/hi/notification": "c925af2d36dfb4142d498907dbdc177ec8e9c202bcb383722cd31a6b10bae91c",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "f95df4ba88e6610342aabcd7f05c3de25c62deaf729aabb957efa2b3f06eca51",
     "https://www.icmr.gov.in/career-results": "bf0d505ed7eb0541e08bacb3a76ab7ea3b20f49dd1df096c9cac65129730c6dc",
@@ -2261,10 +2270,10 @@
     "https://ibpsreg.ibps.in/sbirscooct26": "e408c52b7eaef4f3e041f774f9bcf4e635800ea2c585526807a0037a27454187",
     "https://ibpsreg.ibps.in/sbiameoct26": "bb1677c3c06d3036d70789727acc3f1577fae1067f888fa3afd92843984e6043",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/interview-schedules": "1da6adb88cb213818c017441f04ca8930dbae257eb58018f886f72116e96bfac",
-    "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results": "13fda21c4401bf08e319c7118fb4010523e81623ec1b2ad6ac2332acbc2c7ac5",
-    "https://cms.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews": "46ed1292688c8ef900e09024a9c4f5bf5689817c6def1c7aad9227fb9ca0907f",
-    "https://cms.upsc.gov.in/recruitment-tests/notice": "074fcb77cd76ee861f1ddb6ecd22b0721b53103736d4814ac08499e2fe5d4623",
-    "https://cms.upsc.gov.in/recruitment-tests/results": "babd362ad8c103c47902800d1fe9cfc2841a6f231d2a9a0ec7d8d90ac3dc8234",
+    "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results": "ac0f3748b64c9c858a6184b2666a225111669bdc4e8c0da3b2dba40ecb68faf0",
+    "https://cms.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews": "e0daa0495bd84f2ee28201c1b2ae7f973c234f2971e0df79274bccba51610da1",
+    "https://cms.upsc.gov.in/recruitment-tests/notice": "3cd3bb2ff5b11642af4909c78aad4ae743928849f1c743ab28dc9fc162971c90",
+    "https://cms.upsc.gov.in/recruitment-tests/results": "f71d050b9a43f4643b58e6c0db34becaba07a1df7f82c62ed63d284832aa4480",
     "https://cms.upsc.gov.in/recruitment-tests/cut-off-marks": "28704a02b712bffc37374ce2032977f85d0016b8303f333416d59fabbbcebcbc",
     "https://cms.upsc.gov.in/recruitment-tests/result-details": "9ea1511606e88f7fed13899670caeaa0fb867579adfc1ae6310662ebd4e2697c",
     "https://cms.upsc.gov.in/recruitment-tests/answer-keys": "27ba49744040370ca9fcb704088811a1c379454931f2be85bb82ede326caba32",
@@ -2361,7 +2370,7 @@
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
     "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "d57eb3e02b864806f74ec9ba0a4455856c8e91e1fe083ac2c3fdfc6c29004520",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "36c60aec8437b2af80ac5f81bb406b079974402935a7bee83f311def77287b85",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0": "3c903b8080a311c2e8cb7402c3de006bbeb672a8e8241cc4a6cb7f26c17b4ea8",
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "61f7bd29204a40e9c857f67a581d724d6e8a4bd2e3e017ee30057d132e91cdad",
     "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "dc49d4b871ebdbe9410003f97775ec2e70e403ab114c120a7dbbef0df0a3c319",
@@ -2378,7 +2387,7 @@
     "https://nta.ac.in/Download/Notice/Notice_20261224185152.pdf": "975379f4c0ce56b2ca73e3b1de61ded5bc411b5e3c3301d0b13d193c391a229d",
     "https://www.icmr.gov.in/post/declaration-of-result-in-respect-to-call-for-online-applications-received-against-advertisement-dated-22-04-2026-under-long-term-fellowships-abroad-and-short-term-fellowships-abroad-during-the-year-2026-27": "371043eff7d118e864316d28da1eace022581b325f7fa4887a6e4a7572e5d755",
     "https://www.icmr.gov.in/post/result-notification-of-m-sc-dissertation-training-programme-2027-with-reference-to-the-notification-nichr-academic-cell-775-dt-october-11-2026": "1035240956076a2aa0fc4313e26db4d1f6f3b021f6261bcfdc74de5e5676f8fb",
-    "https://www.ibps.in/index.php/specialist-officers-xvi": "71f75581524325452633908836aee51e865e2619efeeeb4c447f3d4adad73d25",
+    "https://www.ibps.in/index.php/specialist-officers-xvi": "7ce24d3f84100a172bc635e66e2fbcde628c563f576cae7a45a2f6320c02f787",
     "https://ibpsreg.ibps.in/rcffodec26": "00e4d139a6071e4ac9b15f77264d697ccb89a5106a3574c1723648cdaaca6d50",
     "https://ibpsreg.ibps.in/rcflocedec26": "106c929b7b67e4e21d139c2e9a5f0981b3d17267f469c478a2f7139af50c92cb",
     "https://ibpsreg.ibps.in/nabrdamdec26": "0ce9b56cc769bfde1020180415aab34f80689ae893db9d960007e54e21ded02f",
@@ -14478,40 +14487,48 @@
       "updated_at": "2026-11-25T11:54:56.325418+00:00"
     },
     "1d278aa1635255f5d3ed6e74b3864de27fd9cf9bb73bf8c0e8133aedc477c8f0": {
-      "id": "991d12e4986ee19b",
+      "id": "34f226c52df42be6",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": false,
         "post_category": "result",
-        "event_type": "result_declaration",
-        "event_evidence": "Final Results search listing uploads including 121 Posts of Operations Officer in DGCA on 25/11/2026",
+        "event_type": "result_declared",
+        "event_evidence": "Results – Status of Recruitment Cases | UPSC Loading… Final Results",
         "exam_name": "UPSC Direct Recruitment Cases",
         "cycle_label": null,
         "related_exams": [
-          "UPSC Operations Officer Recruitment 2025 (Advt 06-2025)",
-          "UPSC Junior Mining Geologist Recruitment 2025 (Advt 07-2025)",
-          "UPSC Junior Scientific Officer Recruitment 2025 (Advt 09-2025)"
+          "UPSC Assistant Professor (Mathematics) Recruitment (Advt. 08/2024)",
+          "UPSC Scientist ‘B’ Zoological Survey of India Recruitment (Advt. 08/2025)",
+          "UPSC Training Officer (Mechanic Motor Vehicle) Recruitment (Advt. 54/2025)",
+          "UPSC Junior Scientific Officer M/o Defence Recruitment (Advt. 08/2025)",
+          "UPSC Assistant Engineer (Naval Quality Assurance) Electrical Recruitment (Advt. 03/2025)",
+          "UPSC Specialist Grade III Assistant Professor (Ophthalmology) Recruitment (Advt. 07/2025)",
+          "UPSC Specialist Grade III Assistant Professor (Psychiatry) Recruitment (Advt. 08/2025)",
+          "UPSC Divisional Medical Officer (General Medicine) Recruitment (Advt. 07/2025)",
+          "UPSC Assistant Professor (Commerce) Andaman and Nicobar Administration Recruitment (Advt. 01/2025)",
+          "UPSC Training Officer (Mechanic Diesel) Recruitment (Advt. 53/2025)"
         ],
         "result_url": "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results/",
         "result_declared": true,
         "related_notice": null,
-        "event_date": "2026-11-25",
+        "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": null,
-        "notice_type": "result",
-        "post_title": "UPSC Direct Recruitment Final Results 2026 Declared",
+        "notice_type": null,
+        "post_title": "UPSC Various Direct Recruitment Posts Final Results Declared",
         "organisation": "Union Public Service Commission",
         "post_names": [
-          "Operations Officer",
-          "Junior Mining Geologist",
+          "Assistant Professor (Mathematics)",
+          "Scientist ‘B’",
+          "Training Officer (Except women training) (Mechanic Motor Vehicle)",
           "Junior Scientific Officer",
-          "Assistant Mineral Economist (Intelligence)",
-          "Assistant Central Intelligence Officer Grade-I (Documents)",
-          "Assistant Professor",
-          "Lecturer/Assistant Professor in Special Education (MR/ID)",
-          "Deputy Director (Planning/Statistics)",
-          "Deputy Director (Medical)"
+          "Assistant Engineer (Naval Quality Assurance) Electrical",
+          "Specialist Grade III Assistant Professor (Ophthalmology)",
+          "Specialist Grade III Assistant Professor (Psychiatry)",
+          "Divisional Medical Officer (General Medicine)",
+          "Assistant Professor (Commerce)",
+          "Training Officer (Except women training) (Mechanic Diesel)"
         ],
         "advertisement_number": null,
         "vacancy_count": null,
@@ -14524,16 +14541,20 @@
         "official_notification_url": "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/results/",
         "application_url": null,
         "important_dates": [
-          "Result Upload Date (Advt 06-2025 Operations Officer): 2026-11-25",
-          "Result Upload Date (Advt 07-2025 Junior Mining Geologist): 2026-11-20",
-          "Result Upload Date (Advt 09-2025 Junior Scientific Officer): 2026-11-19"
+          "2026-11-26: Final result uploaded for Training Officer (Mechanic Diesel)",
+          "2026-11-27: Final result uploaded for Assistant Professor (Commerce)",
+          "2026-12-02: Final results uploaded for Divisional Medical Officer, Specialist Grade III Assistant Professor (Ophthalmology & Psychiatry)",
+          "2026-12-04: Final result uploaded for Assistant Engineer (Naval Quality Assurance) Electrical",
+          "2026-12-10: Final result uploaded for Junior Scientific Officer",
+          "2026-12-11: Final results uploaded for Scientist ‘B’ and Training Officer (Mechanic Motor Vehicle)",
+          "2026-12-18: Final result uploaded for Assistant Professor (Mathematics)"
         ],
-        "summary": "The Union Public Service Commission has published the final result documents for multiple direct recruitment posts, including 121 posts of Operations Officer in DGCA under Advertisement 06/2025 on November 25, 2026. Candidates who appeared for these selections can access the advertisement-wise status and result PDF files on the official UPSC portal.",
+        "summary": "The Union Public Service Commission (UPSC) has published final results for several advertisement-wise direct recruitment posts across various ministries and departments. Candidates who appeared in these selection processes can check and download their result documents directly from the UPSC recruitment portal.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.6-flash"
+        "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-11-25T11:55:16.265290+00:00"
+      "updated_at": "2026-12-25T09:37:22.688126+00:00"
     },
     "34be0c2f39ce0fb9f05066003aa57f18f2559436b512f5fb0c4a5228fabfb12c": {
       "id": "fe80ed95ed7946d7",
@@ -20871,30 +20892,30 @@
       "updated_at": "2026-12-14T04:15:56.695950+00:00"
     },
     "db06d38cdc5fe88ee143df3abe7f2a5c82b078e8309c847e37a96a6c3c364ffe": {
-      "id": "6d9b9693086603db",
+      "id": "ede5539dca721682",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
-        "event_type": null,
-        "event_evidence": null,
-        "exam_name": "CSIR Director Recruitment 2026 (Advt No. 06/2026)",
+        "event_type": "application_window_open",
+        "event_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
+        "exam_name": "CSIR Director Recruitment 2026 (Advt 06/2026)",
         "cycle_label": "Advt. No. 06/2026",
-        "related_exams": [
-          "CSIR Director Recruitment 2026 (Advt No. 06/2026)"
-        ],
+        "related_exams": [],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "The Council of Scientific & Industrial Research (CSIR) released Advertisement No. 06/2026 inviting applications for the posts of Director at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi with an application deadline of 31/01/2027.",
-        "notice_type": "Recruitment Notification",
-        "post_title": "CSIR Director Recruitment 2026 Notification Released",
+        "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] advt_no_06-2026_hnd_0.pdf",
+        "notice_type": "recruitment",
+        "post_title": "CSIR Director Recruitment 2026 Notification",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
-          "Director"
+          "Director (CSIR-SERC, Chennai)",
+          "Director (CSIR-CCMB, Hyderabad)",
+          "Director (CSIR-NPL, New Delhi)"
         ],
         "advertisement_number": "06/2026",
         "vacancy_count": null,
@@ -20909,12 +20930,12 @@
         "important_dates": [
           "Application deadline: 2027-01-31"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has published an advertisement for Director positions across CSIR-SERC (Chennai), CSIR-CCMB (Hyderabad), and CSIR-NPL (New Delhi). Interested candidates must submit their applications by January 31, 2027.",
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has released an advertisement inviting applications for the post of Director across three constituent institutes: CSIR-SERC (Chennai), CSIR-CCMB (Hyderabad), and CSIR-NPL (New Delhi). The last date to submit applications is January 31, 2027.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.6-flash"
+        "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-24T19:19:31.588498+00:00"
+      "updated_at": "2026-12-25T09:29:39.237460+00:00"
     },
     "25dee940c783724c578998d85159f05ee3d5b92dee50e29e993f873f1c1bb1d1": {
       "id": "4717ebcdc71261fc",
@@ -23266,6 +23287,156 @@
         "model": "gemini-3.5-flash-lite"
       },
       "updated_at": "2026-12-24T19:24:03.513589+00:00"
+    },
+    "a5b071947f0b529d9f141ce902a8edf88026987e7ab904091f6025c6ee2ff59b": {
+      "id": "3c6b571ca6e4025c",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "corrigendum",
+        "event_type": "corrigendum",
+        "event_evidence": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+        "exam_name": "IBPS CRP Specialist Officers XVI",
+        "cycle_label": "CRP-SPL-XVI",
+        "related_exams": [
+          "IBPS CRP SPL-XVI"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": "2026-12-24",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "Corrigendum",
+        "post_title": "IBPS Specialist Officers XVI Corrigendum Released",
+        "organisation": "Institute of Banking Personnel Selection",
+        "post_names": [
+          "Specialist Officer"
+        ],
+        "advertisement_number": "CRP-SPL-XVI",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+        "application_url": null,
+        "important_dates": [
+          "2026-12-24: Corrigendum and updated vacancy details issued"
+        ],
+        "summary": "The Institute of Banking Personnel Selection (IBPS) has issued a corrigendum along with updated vacancies for the CRP Specialist Officers XVI recruitment cycle. Candidates can check the portal to view the latest revisions under CRP-SPL-XVI.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.8-flash"
+      },
+      "updated_at": "2026-12-25T09:35:27.369191+00:00"
+    },
+    "67b6d7a95960bd0ec1b9a177b79d757c56aac620c87f6e1d47440c0f1afef150": {
+      "id": "0a8e333312bd57bd",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "exam_schedule",
+        "event_type": "exam_schedule",
+        "event_evidence": "UPSC has uploaded the Schedule for Recruitment Tests and Interviews for 18 Posts of Veterinary Assistant Surgeon (Advt. No. 07 - 2025) on 23/12/2026 and 01 Post of Data Processing Assistant (Advt. No. 06 - 2025) on 22/12/2026.",
+        "exam_name": "UPSC Recruitment Tests and Interviews 2025",
+        "cycle_label": "2025",
+        "related_exams": [
+          "UPSC Veterinary Assistant Surgeon Recruitment 2025 (Advt No 07 - 2025)",
+          "UPSC Data Processing Assistant Recruitment 2025 (Advt No 06 - 2025)"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": null,
+        "post_title": "UPSC Recruitment Tests and Interviews Schedule",
+        "organisation": "Union Public Service Commission",
+        "post_names": [
+          "Veterinary Assistant Surgeon",
+          "Data Processing Assistant"
+        ],
+        "advertisement_number": "07 - 2025, 06 - 2025",
+        "vacancy_count": "19",
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://cms.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
+        "application_url": null,
+        "important_dates": [
+          "Schedule Uploaded (Advt 07-2025): 2026-12-23",
+          "Schedule Uploaded (Advt 06-2025): 2026-12-22"
+        ],
+        "summary": "The Union Public Service Commission (UPSC) has released the recruitment test and interview schedules for Veterinary Assistant Surgeon (Advt. No. 07-2025) and Data Processing Assistant (Advt. No. 06-2025). The official schedule documents are now available for view and download on the UPSC portal.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-25T09:40:35.164746+00:00"
+    },
+    "05b8c70076cd02b86c90e75a0c7771d073af167222949fcccb6092587ffa2e54": {
+      "id": "1e6e968200a7254a",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "result",
+        "event_type": "result",
+        "event_evidence": "Results – Recruitment Tests | UPSC ... Written Results Final Results ... Date of Upload 18/12/2026",
+        "exam_name": "UPSC Recruitment Tests (Advt. 05/2026)",
+        "cycle_label": "Advt. 05/2026",
+        "related_exams": [
+          "UPSC Recruitment Tests (Advt. 05/2026)"
+        ],
+        "result_url": "https://cms.upsc.gov.in/recruitment-tests/results/",
+        "result_declared": true,
+        "related_notice": null,
+        "event_date": "2026-12-18",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Results – Recruitment Tests | UPSC ... 05 - 2026 26050512623 07 posts of Scientist-B (Atmospheric Sciences) in Ministry of Earth Sciences",
+        "notice_type": "result",
+        "post_title": "UPSC Recruitment Test Results Declared for Advt 05/2026",
+        "organisation": "Union Public Service Commission",
+        "post_names": [
+          "Scientist-B (Atmospheric Sciences)",
+          "Assistant Director Grade-I (IEDS) (Chemical)",
+          "Assistant Director Grade-I (IEDS) (Leather & Footwear)",
+          "Assistant Director Grade-II (IEDS) (Leather & Footwear)",
+          "Assistant Director Grade-II (IEDS) (Hosiery)",
+          "Assistant Director Grade-I (IEDS) (Hosiery)",
+          "Assistant Director Grade-I (IEDS) (Food)",
+          "Assistant Director Grade-I (IEDS) (Metal Finishing)",
+          "Assistant Director Grade-II (IEDS) (Chemical)",
+          "Assistant Director Grade-II (IEDS) (Food)"
+        ],
+        "advertisement_number": "05 - 2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": null,
+        "important_dates": [
+          "2026-12-18: Date of upload of results"
+        ],
+        "summary": "The Union Public Service Commission (UPSC) has announced recruitment test results under Advertisement Number 05 - 2026. The results cover various posts, including Scientist-B in the Ministry of Earth Sciences and multiple Assistant Director positions across different disciplines in the Ministry of MSME.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.8-flash"
+      },
+      "updated_at": "2026-12-25T09:49:40.899926+00:00"
     }
   }
 }
