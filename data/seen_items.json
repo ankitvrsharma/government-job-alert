@@ -468,7 +468,8 @@
     "https://ibpsreg.ibps.in/rcflocedec26",
     "https://ibpsreg.ibps.in/nabrdamdec26",
     "https://ibpsreg.ibps.in/rcflvapdec26",
-    "https://ibpsreg.ibps.in/bomgeooct26"
+    "https://ibpsreg.ibps.in/bomgeooct26",
+    "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1924,7 +1925,13 @@
     "ac0f3748b64c9c858a6184b2666a225111669bdc4e8c0da3b2dba40ecb68faf0",
     "e0daa0495bd84f2ee28201c1b2ae7f973c234f2971e0df79274bccba51610da1",
     "3cd3bb2ff5b11642af4909c78aad4ae743928849f1c743ab28dc9fc162971c90",
-    "f71d050b9a43f4643b58e6c0db34becaba07a1df7f82c62ed63d284832aa4480"
+    "f71d050b9a43f4643b58e6c0db34becaba07a1df7f82c62ed63d284832aa4480",
+    "11d9d5a92437e52f138e395b6774fb8cf41d65a438d7b9549826e90b3a5a757b",
+    "e2b41a02f8e7878d849fd9b51f6735e2bfe044362b28424903f8e5a66db5ce5d",
+    "4c3ae65a0fec27d35b9d3decef2d62de0cc7c4ee5ee8df2ea36a2f1f1096dcd0",
+    "d2da80dc1e17c9360b4707ca46e8f67700ade4485eb6e74e7ceaeb3c16638983",
+    "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
+    "14f6f7a13ca3a4e90092fbe6b0e2929a802ab62d6666a4c5eaf8e95de3c5ab93"
   ],
   "snapshots": {
     "https://nta.ac.in": "ad87c3eaecb34b84ea47bfc645970a30d75257d7bc2e9e629652c84c4814eed0",
@@ -2069,11 +2076,11 @@
     "https://www.ugc.gov.in/pdfnews/4043441_India_france-year-of-innovation.pdf": "f6d33ad1fed2360f0396a0808d2dcd6733832b771afd0dcab2ce4a05f0ee39a2",
     "https://www.ugc.gov.in/pdfnews/7145009_INCP2-Letter.pdf": "a74f72ebc101db2ee0c730fe06791018a96edbd43f9773fccb3cfb84c77b07ad",
     "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf": "9eda25d8d8b02f2b7468c1f765fd848ee855d4762fbbf701381eb4d7fda84efc",
-    "https://ncs.gov.in": "1124dce043c146bc57ad186ddc410b0ff86197ad518735914744b4372597e2b4",
-    "https://ncs.gov.in/career-counsellors": "56afe0905d3876c2c2ae520272fb70216ca2df6855d502d2b83986a0e67c72e1",
-    "https://ncs.gov.in/career-center": "756b767b57ce542a032a9fb55b42ad7d6abd202a1de6ab657e9599359e72482f",
+    "https://ncs.gov.in": "e2b41a02f8e7878d849fd9b51f6735e2bfe044362b28424903f8e5a66db5ce5d",
+    "https://ncs.gov.in/career-counsellors": "4c3ae65a0fec27d35b9d3decef2d62de0cc7c4ee5ee8df2ea36a2f1f1096dcd0",
+    "https://ncs.gov.in/career-center": "d2da80dc1e17c9360b4707ca46e8f67700ade4485eb6e74e7ceaeb3c16638983",
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
-    "https://ncs.gov.in/careerSchemes": "c7bdfdfd2757c6f46cd080aa648638bec88c2a83a151685a09d7cb806314caef",
+    "https://ncs.gov.in/careerSchemes": "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
     "https://www.csir.res.in/hi/career-opportunities/recruitment": "90c8ac0985c88612d482493464368fe601d9f9fc7de8ccf854056e8e75881c6c",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
@@ -2110,7 +2117,7 @@
     "https://sbi.bank.in/web/careers/roles-sbi": "3e18853bcd2e875d9e41a493168bdb1a269ad59a2b5a1e14ecbe4b5fc85a62ba",
     "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf": "5124f76a27644e210e49d71be51a100e6536d8addc76768b7a451c84c92e7ebd",
     "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf": "8f143624019bc9a242842337c5f9e35b513fe9499da7e053f9721cf717651189",
-    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "1124dce043c146bc57ad186ddc410b0ff86197ad518735914744b4372597e2b4",
+    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "e2b41a02f8e7878d849fd9b51f6735e2bfe044362b28424903f8e5a66db5ce5d",
     "https://www.csir.res.in/sites/default/files/2025-09/security-audit-2025_d10.pdf": "67f72071c007fd9042cf8eca438088a1a5ec8c7992fbbce85efcea9f2f953a45",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1791972387_carassistivetechcall_v2.pdf": "cf8c637bb2245c1c30254bb63865a674cb431e45df19b73d91af937109fe56c1",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf": "24abb00705351667dfb0689478316eb7b6387bae4c8dc68a8650ac35812c630d",
@@ -2352,7 +2359,7 @@
     "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session": "df828fe34502cc299f1a0847bafbec1feecbd6e979b52292cfd0eefa8d477b87",
     "https://www.ugc.gov.in/pdfnews/5997773_Tele-Mental-Health-Assurance-and-Networking-Across-States.pdf": "3e9e3f69523413c4e9a120172d5f597995353270d0fc385973f333ed1273edb6",
     "https://www.ugc.gov.in/pdfnews/6754923_Public-Notice-Equity.pdf": "a6224a9de982d4aa5e97478c0ba5b933cbf0005741d9801b729d993a1c599aca",
-    "https://ncs.gov.in/employeeGenerationSchemes": "d06c091ac5ab3f7c360d53900ef162c15ae8958673476003b8e121bf349e4577",
+    "https://ncs.gov.in/employeeGenerationSchemes": "14f6f7a13ca3a4e90092fbe6b0e2929a802ab62d6666a4c5eaf8e95de3c5ab93",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaah-ecaaradaijaijaijanaasaa012026-kae": "126dc594b137793d1ae8215681818045da1d47a3256c0e9d54690226d3c16aea",
     "https://www.tnpsc.gov.in/static_pdf/document/dpc-faq.pdf": "20a4cbcbfb0af9f0299bc91d83b96b1c37dab9440271b9e0ba7687bf5dd3dbca",
     "https://www.tnpsc.gov.in/static_pdf/document/con-faq.pdf": "96c0fa1eda36cc4274b635153e97581332da126972f0012a7589d68da6e308a9",
@@ -2392,7 +2399,8 @@
     "https://ibpsreg.ibps.in/rcflocedec26": "106c929b7b67e4e21d139c2e9a5f0981b3d17267f469c478a2f7139af50c92cb",
     "https://ibpsreg.ibps.in/nabrdamdec26": "0ce9b56cc769bfde1020180415aab34f80689ae893db9d960007e54e21ded02f",
     "https://ibpsreg.ibps.in/rcflvapdec26": "5e3f0a4b2a337e83aabbe586e2e0f0e430ff8fc37ccf15812a6065fa30837c21",
-    "https://ibpsreg.ibps.in/bomgeooct26": "5df0db37a09a605e0ed75a42286c62170ee73eff6fdbedf3995992de17540f7a"
+    "https://ibpsreg.ibps.in/bomgeooct26": "5df0db37a09a605e0ed75a42286c62170ee73eff6fdbedf3995992de17540f7a",
+    "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf": "11d9d5a92437e52f138e395b6774fb8cf41d65a438d7b9549826e90b3a5a757b"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
