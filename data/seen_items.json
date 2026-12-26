@@ -1939,7 +1939,13 @@
     "970b435adde9208998dcbc491e4bad01569f1a6eb5fc583cefe93a1dff86a60a",
     "5d718a0f4cee3168096dd5d62c92943c93a4eea0831f5555fb9f8be1d52a3e49",
     "0a7c99f427d43ec6098884147171606720138c6875a365601b1d3e219f7f17de",
-    "4acc26a75c7db5f82d5552bc880a2b3855d791d0539fd5439064b0f5a1d57827"
+    "4acc26a75c7db5f82d5552bc880a2b3855d791d0539fd5439064b0f5a1d57827",
+    "fe0e6d1eebfda76488d2dd89a009d2a00c65933bed3b5dd8196ea4d8d41233d9",
+    "f8438315d16350a2ef51d09507f7d0b56098cd3c5661b948894f6c98f6c67b05",
+    "ff7037fcb409f5c1036dc9915c14db136b4007cb7589fa08db0fcb420b588e7b",
+    "1495e7043d0489925fdfeae74e16a3b0d7b316dd11a3cbb7b5ec0bd34a5fa816",
+    "7249038274aa35a0080dd5c3e0841ccc1adfd80fa07028224e7e89fcc5295f72",
+    "71beaa560563e2dd0723efae7cf5c4855dff8fc4ffff3309369e202c4ddb979e"
   ],
   "snapshots": {
     "https://nta.ac.in": "ad87c3eaecb34b84ea47bfc645970a30d75257d7bc2e9e629652c84c4814eed0",
@@ -2090,14 +2096,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "8992f63117b4e4231a2b92734877ea97b8d5bb6cc983bb45c92a97c75cfa5cda",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "fe0e6d1eebfda76488d2dd89a009d2a00c65933bed3b5dd8196ea4d8d41233d9",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "c6c0923feddaf8d97432edfeaf5a5f594d0ba88985936a6f8d0dd5cc454df2ff",
-    "https://www.csir.res.in/hi/notification": "970b435adde9208998dcbc491e4bad01569f1a6eb5fc583cefe93a1dff86a60a",
+    "https://www.csir.res.in/hi/career-opportunities": "ff7037fcb409f5c1036dc9915c14db136b4007cb7589fa08db0fcb420b588e7b",
+    "https://www.csir.res.in/hi/notification": "1495e7043d0489925fdfeae74e16a3b0d7b316dd11a3cbb7b5ec0bd34a5fa816",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "f95df4ba88e6610342aabcd7f05c3de25c62deaf729aabb957efa2b3f06eca51",
     "https://www.icmr.gov.in/career-results": "bf0d505ed7eb0541e08bacb3a76ab7ea3b20f49dd1df096c9cac65129730c6dc",
@@ -2294,7 +2300,7 @@
     "https://cms.upsc.gov.in/recruitment-tests/answer-keys": "27ba49744040370ca9fcb704088811a1c379454931f2be85bb82ede326caba32",
     "https://cms.upsc.gov.in/recruitment-tests/question-papers": "0a7c99f427d43ec6098884147171606720138c6875a365601b1d3e219f7f17de",
     "https://cms.upsc.gov.in/active-examinations/indian-forest-service-main-examination-2026": "1fe9da765065eebaad7c9d8b84b64956e453624e799c7ab05f7316b3a5110532",
-    "https://cms.upsc.gov.in/active-examinations/combined-section-officers-grade-b-ldce-2026-and-combined-stenographers-grade-b-grade-i-ldce-2022-2023-and-2024": "2817fc8a261397e18c38de31c06aea43e06e51b4351edcb514f5947097e75422",
+    "https://cms.upsc.gov.in/active-examinations/combined-section-officers-grade-b-ldce-2026-and-combined-stenographers-grade-b-grade-i-ldce-2022-2023-and-2024": "890face572be4fc0b43fac9278d31c03b968557ad3fa15bf6e44fd26a6c14ec3",
     "https://cms.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027": "9d7c4c5437ce69ef5dd2b3461a779827f8d24b2f599a957daf66633f8da9f187",
     "https://cms.upsc.gov.in/active-examinations/combined-geo-scientist-preliminary-examination-2027-2": "6506bbf35e88d8841811b76f30f50b7c0657a04e639b643e16c467a7a46688d0",
     "https://cms.upsc.gov.in/active-examinations/civil-services-main-examination-2026": "1e74b6d7c27e27cce9c2557ecf5dd8da457a14afaae0b4b69551000cbebb898a",
@@ -2331,8 +2337,8 @@
     "https://ibpsreg.ibps.in/psbltoct26": "59a92ebf4884deb5b6b5042aafc90f0263808dbb16407d33a4ce16686742035f",
     "https://ibpsreg.ibps.in/sbirajmoct26": "b3d4d1967458c8c00f6155a03cf5c3c4b8103ab3387ef0dfa634ec3cb4cf234e",
     "https://www.ugc.gov.in/pdfnews/8447989_Speed-Post-for-dispatch-official-documents.pdf": "395cd113fda78a0f479d4e3ae421fcf9b4bca64db62fec26ec5f6a1cab2cd410",
-    "https://cms.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027": "273e2b04748c5e88a524b928ba1ffa414e51c20f9d2a83361e64c8fc771b29b2",
-    "https://cms.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027": "03c55f4db480ab2629bf3853aa88eac4f9d2d6b23194a92b3456f2fc2deacf83",
+    "https://cms.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027": "7249038274aa35a0080dd5c3e0841ccc1adfd80fa07028224e7e89fcc5295f72",
+    "https://cms.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027": "71beaa560563e2dd0723efae7cf5c4855dff8fc4ffff3309369e202c4ddb979e",
     "https://npsc.nagaland.gov.in/routines/179628636652917": "bd43fd62b2abc871db49bc666f9a06d5c683b839f4b88cc17b37443da8972def",
     "https://npsc.nagaland.gov.in/notification/179577365138572": "399cf824a7e7a8d2cd89f52b4e94b5d8167e3dab12c9ee00008c41ef09f5b097",
     "https://npsc.nagaland.gov.in/results/179577187228084": "1ef80ca4cf80999bda334da7278cd2a1447631dd385e7d80f14fb7fc9f52b8f3",
@@ -2385,7 +2391,7 @@
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
     "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "89d67068dc9f374a8b1e8619ec4d3f142943153c00dfa75ada3639ab168c1e8c",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "f8438315d16350a2ef51d09507f7d0b56098cd3c5661b948894f6c98f6c67b05",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0": "3c903b8080a311c2e8cb7402c3de006bbeb672a8e8241cc4a6cb7f26c17b4ea8",
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "61f7bd29204a40e9c857f67a581d724d6e8a4bd2e3e017ee30057d132e91cdad",
     "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "dc49d4b871ebdbe9410003f97775ec2e70e403ab114c120a7dbbef0df0a3c319",
@@ -21501,15 +21507,15 @@
       "updated_at": "2026-12-16T06:21:49.064163+00:00"
     },
     "82690500f25a20000cd066a06a6e5e0fb742b2dece3e448c9075545148376dbc": {
-      "id": "5180386e5762f234",
+      "id": "b48ce526fcedc409",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
         "event_type": null,
         "event_evidence": null,
-        "exam_name": "CSIR Director Recruitment 2026",
-        "cycle_label": "Advt. No. 06-2026",
+        "exam_name": "CSIR Director Recruitment (Advt. 06/2026)",
+        "cycle_label": "Advt. 06/2026",
         "related_exams": [],
         "result_url": null,
         "result_declared": false,
@@ -21519,7 +21525,7 @@
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] advt_no_06-2026_hnd_0.pdf",
         "notice_type": "Recruitment Advertisement",
-        "post_title": "CSIR Director Recruitment 2026",
+        "post_title": "CSIR Director Recruitment 2026 Notification",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
           "Director (CSIR-SERC, Chennai)",
@@ -21537,14 +21543,14 @@
         "official_notification_url": null,
         "application_url": null,
         "important_dates": [
-          "Application deadline: 31/01/2027"
+          "Application deadline: 2027-01-31"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has invited applications for the post of Director across three institutes: CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi under Advertisement No. 06-2026. The last date to submit applications is 31 January 2027.",
+        "summary": "The Council of Scientific and Industrial Research (CSIR) has announced vacancies for the post of Director across CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi under Advertisement No. 06-2026. Eligible candidates must submit their applications by 31 January 2027.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.8-flash"
       },
-      "updated_at": "2026-12-24T09:17:29.436327+00:00"
+      "updated_at": "2026-12-26T17:54:06.424131+00:00"
     },
     "407c7d71f77addedc6fe79c6846315d23dc98ea8fdc84e084867a8082fad7995": {
       "id": "c33abca9a4b57f1d",
