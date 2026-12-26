@@ -469,7 +469,8 @@
     "https://ibpsreg.ibps.in/nabrdamdec26",
     "https://ibpsreg.ibps.in/rcflvapdec26",
     "https://ibpsreg.ibps.in/bomgeooct26",
-    "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf"
+    "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf",
+    "https://cms.upsc.gov.in/recruitment-tests/provisional-answer-key"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1931,7 +1932,14 @@
     "4c3ae65a0fec27d35b9d3decef2d62de0cc7c4ee5ee8df2ea36a2f1f1096dcd0",
     "d2da80dc1e17c9360b4707ca46e8f67700ade4485eb6e74e7ceaeb3c16638983",
     "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
-    "14f6f7a13ca3a4e90092fbe6b0e2929a802ab62d6666a4c5eaf8e95de3c5ab93"
+    "14f6f7a13ca3a4e90092fbe6b0e2929a802ab62d6666a4c5eaf8e95de3c5ab93",
+    "8992f63117b4e4231a2b92734877ea97b8d5bb6cc983bb45c92a97c75cfa5cda",
+    "89d67068dc9f374a8b1e8619ec4d3f142943153c00dfa75ada3639ab168c1e8c",
+    "c6c0923feddaf8d97432edfeaf5a5f594d0ba88985936a6f8d0dd5cc454df2ff",
+    "970b435adde9208998dcbc491e4bad01569f1a6eb5fc583cefe93a1dff86a60a",
+    "5d718a0f4cee3168096dd5d62c92943c93a4eea0831f5555fb9f8be1d52a3e49",
+    "0a7c99f427d43ec6098884147171606720138c6875a365601b1d3e219f7f17de",
+    "4acc26a75c7db5f82d5552bc880a2b3855d791d0539fd5439064b0f5a1d57827"
   ],
   "snapshots": {
     "https://nta.ac.in": "ad87c3eaecb34b84ea47bfc645970a30d75257d7bc2e9e629652c84c4814eed0",
@@ -2082,14 +2090,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "90c8ac0985c88612d482493464368fe601d9f9fc7de8ccf854056e8e75881c6c",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "8992f63117b4e4231a2b92734877ea97b8d5bb6cc983bb45c92a97c75cfa5cda",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "af08c4f0d4a9e527c5ada1476b5a941f68688dc39f3dd89fea12166c6241a5c7",
-    "https://www.csir.res.in/hi/notification": "c925af2d36dfb4142d498907dbdc177ec8e9c202bcb383722cd31a6b10bae91c",
+    "https://www.csir.res.in/hi/career-opportunities": "c6c0923feddaf8d97432edfeaf5a5f594d0ba88985936a6f8d0dd5cc454df2ff",
+    "https://www.csir.res.in/hi/notification": "970b435adde9208998dcbc491e4bad01569f1a6eb5fc583cefe93a1dff86a60a",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "f95df4ba88e6610342aabcd7f05c3de25c62deaf729aabb957efa2b3f06eca51",
     "https://www.icmr.gov.in/career-results": "bf0d505ed7eb0541e08bacb3a76ab7ea3b20f49dd1df096c9cac65129730c6dc",
@@ -2229,7 +2237,7 @@
     "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf": "2293242c12b406cdee2e6c47693048a77bfdb2980606cf8a3e66e7e3d72154bd",
     "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf": "6f5bb1a7f660c12ab030a8080813c79e7273cd452fe3f13074615935e3b8cd40",
-    "https://www.ibps.in/index.php/recruitment": "0e4464a4dad62e05cb9ac23752ef005139ff22d83be2f9533fee7d6f94c193b1",
+    "https://www.ibps.in/index.php/recruitment": "5d718a0f4cee3168096dd5d62c92943c93a4eea0831f5555fb9f8be1d52a3e49",
     "https://www.ibps.in/index.php/services": "a3c36f3f402481d0ed6c8da271d7df8435045f7463dd69b8c70edd79d9695fb9",
     "https://mpscmanipur.gov.in/files/GAT_CE.pdf": "d71a868bfca828a98866d62fbe05804759b22b974c04cf80ce023f37815fdba2",
     "https://mpscmanipur.gov.in/files/GAT_EE.pdf": "56fdaa768bd9478916e9ef3c28df153e2c8e7e7e57864637131730d779f82398",
@@ -2284,7 +2292,7 @@
     "https://cms.upsc.gov.in/recruitment-tests/cut-off-marks": "28704a02b712bffc37374ce2032977f85d0016b8303f333416d59fabbbcebcbc",
     "https://cms.upsc.gov.in/recruitment-tests/result-details": "9ea1511606e88f7fed13899670caeaa0fb867579adfc1ae6310662ebd4e2697c",
     "https://cms.upsc.gov.in/recruitment-tests/answer-keys": "27ba49744040370ca9fcb704088811a1c379454931f2be85bb82ede326caba32",
-    "https://cms.upsc.gov.in/recruitment-tests/question-papers": "cb5e6245f15b37257f6fe9487895b6f492d88b1905db726042c28ee2b0ad7eaa",
+    "https://cms.upsc.gov.in/recruitment-tests/question-papers": "0a7c99f427d43ec6098884147171606720138c6875a365601b1d3e219f7f17de",
     "https://cms.upsc.gov.in/active-examinations/indian-forest-service-main-examination-2026": "1fe9da765065eebaad7c9d8b84b64956e453624e799c7ab05f7316b3a5110532",
     "https://cms.upsc.gov.in/active-examinations/combined-section-officers-grade-b-ldce-2026-and-combined-stenographers-grade-b-grade-i-ldce-2022-2023-and-2024": "2817fc8a261397e18c38de31c06aea43e06e51b4351edcb514f5947097e75422",
     "https://cms.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027": "9d7c4c5437ce69ef5dd2b3461a779827f8d24b2f599a957daf66633f8da9f187",
@@ -2377,7 +2385,7 @@
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
     "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "36c60aec8437b2af80ac5f81bb406b079974402935a7bee83f311def77287b85",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "89d67068dc9f374a8b1e8619ec4d3f142943153c00dfa75ada3639ab168c1e8c",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0": "3c903b8080a311c2e8cb7402c3de006bbeb672a8e8241cc4a6cb7f26c17b4ea8",
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "61f7bd29204a40e9c857f67a581d724d6e8a4bd2e3e017ee30057d132e91cdad",
     "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "dc49d4b871ebdbe9410003f97775ec2e70e403ab114c120a7dbbef0df0a3c319",
@@ -2400,7 +2408,8 @@
     "https://ibpsreg.ibps.in/nabrdamdec26": "0ce9b56cc769bfde1020180415aab34f80689ae893db9d960007e54e21ded02f",
     "https://ibpsreg.ibps.in/rcflvapdec26": "5e3f0a4b2a337e83aabbe586e2e0f0e430ff8fc37ccf15812a6065fa30837c21",
     "https://ibpsreg.ibps.in/bomgeooct26": "5df0db37a09a605e0ed75a42286c62170ee73eff6fdbedf3995992de17540f7a",
-    "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf": "11d9d5a92437e52f138e395b6774fb8cf41d65a438d7b9549826e90b3a5a757b"
+    "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf": "11d9d5a92437e52f138e395b6774fb8cf41d65a438d7b9549826e90b3a5a757b",
+    "https://cms.upsc.gov.in/recruitment-tests/provisional-answer-key": "4acc26a75c7db5f82d5552bc880a2b3855d791d0539fd5439064b0f5a1d57827"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -23445,6 +23454,55 @@
         "model": "gemini-3.8-flash"
       },
       "updated_at": "2026-12-25T09:49:40.899926+00:00"
+    },
+    "9b7f90ef1b01b37f1fef22d26f45c6d06bb851a98d7346ad531307a90ce3526f": {
+      "id": "99cd36934460d930",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": null,
+        "exam_name": "CSIR Director and Security Assistant Recruitment 2026",
+        "cycle_label": "2026",
+        "related_exams": [
+          "CSIR Director Recruitment 2026 (Advt. No. 06/2026)",
+          "CSIR CMERI Security Assistant Recruitment 2026 (Advt. No. 02/2026)"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "CSIR published advertisements for Director posts across CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi (Advt No. 06/2026, application deadline 31/01/2027) and Security Assistant at CSIR-CMERI (Advt No. 02/2026, application deadline 12/01/2027).",
+        "notice_type": "recruitment_advertisement",
+        "post_title": "CSIR Director and Security Assistant Recruitment 2026",
+        "organisation": "Council of Scientific & Industrial Research",
+        "post_names": [
+          "Director",
+          "Security Assistant"
+        ],
+        "advertisement_number": "06/2026, 02/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-31",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+        "application_url": null,
+        "important_dates": [
+          "Application deadline for Security Assistant (Advt. 02/2026): 12-01-2027",
+          "Application deadline for Director posts (Advt. 06/2026): 31-01-2027"
+        ],
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has published advertisements for Director positions across CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi, along with the post of Security Assistant at CSIR-CMERI. Interested candidates must submit their applications by January 12, 2027 for Security Assistant and by January 31, 2027 for Director posts.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-26T09:00:39.944247+00:00"
     }
   }
 }

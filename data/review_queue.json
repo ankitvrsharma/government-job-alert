@@ -46257,5 +46257,69 @@
       "status": "ai_draft",
       "model": "gemini-3.8-flash"
     }
+  },
+  {
+    "id": "99cd36934460d930",
+    "detected_at_utc": "2026-12-26T09:00:39.944227+00:00",
+    "source_name": "CSIR",
+    "source_page": "https://www.csir.res.in/",
+    "candidate_title": "भर्ती",
+    "candidate_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+    "document_sha256": "8992f63117b4e4231a2b92734877ea97b8d5bb6cc983bb45c92a97c75cfa5cda",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "new",
+    "previous_post_id": null,
+    "change_summary": [],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "vacancy",
+      "event_type": null,
+      "event_evidence": null,
+      "exam_name": "CSIR Director and Security Assistant Recruitment 2026",
+      "cycle_label": "2026",
+      "related_exams": [
+        "CSIR Director Recruitment 2026 (Advt. No. 06/2026)",
+        "CSIR CMERI Security Assistant Recruitment 2026 (Advt. No. 02/2026)"
+      ],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "CSIR published advertisements for Director posts across CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi (Advt No. 06/2026, application deadline 31/01/2027) and Security Assistant at CSIR-CMERI (Advt No. 02/2026, application deadline 12/01/2027).",
+      "notice_type": "recruitment_advertisement",
+      "post_title": "CSIR Director and Security Assistant Recruitment 2026",
+      "organisation": "Council of Scientific & Industrial Research",
+      "post_names": [
+        "Director",
+        "Security Assistant"
+      ],
+      "advertisement_number": "06/2026, 02/2026",
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": "2027-01-31",
+      "application_fee": null,
+      "selection_process": null,
+      "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+      "application_url": null,
+      "important_dates": [
+        "Application deadline for Security Assistant (Advt. 02/2026): 12-01-2027",
+        "Application deadline for Director posts (Advt. 06/2026): 31-01-2027"
+      ],
+      "summary": "The Council of Scientific & Industrial Research (CSIR) has published advertisements for Director positions across CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi, along with the post of Security Assistant at CSIR-CMERI. Interested candidates must submit their applications by January 12, 2027 for Security Assistant and by January 31, 2027 for Director posts.",
+      "uncertainties": [],
+      "status": "ai_draft",
+      "model": "gemini-3.6-flash"
+    }
   }
 ]
