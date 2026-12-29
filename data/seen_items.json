@@ -1975,7 +1975,14 @@
     "95ad6ba160d9f93941a988e36aa480d5b795d75663099c70c3ba758adb51c252",
     "383dd13e4568369059c5d9d517590b8dad4f03e2ef2c4cf780435b8dda93d2f5",
     "393149cbb20e19518278a80d5f1bc35d7c4c51e7464b11c02ad4d6421fa25310",
-    "fdd6450357a6a4fec9be2cb5886e74cfbc231a5a0ff83d6c6327690b299a4e5c"
+    "fdd6450357a6a4fec9be2cb5886e74cfbc231a5a0ff83d6c6327690b299a4e5c",
+    "b12142dcde6490d91474f5aadc91f9382d2fedfffbb9fed14b963ec38cd3699d",
+    "d2c8da293ea7e8ec902ada8251998cf0a3d101f59745bfd5cf5981f914507e71",
+    "884132d1f8e24ce1636ff140af6925610d21909df889c1607225b6448797a12d",
+    "721c034e9d38687175b91a451945ab303c0d5f5a9ed28b439206bdf0d74ed985",
+    "b8f89f2f9cbe2aecbd94020ff14f7510e79896a751ca1603138026025e921066",
+    "d7cc410eb25a65fb3ce96e7bfa87d2ee6a0fd6b6936ebabc37ca6c0e22dbb1ef",
+    "07fd4f5427d63f55835c56d68bf0b9794f75dbd80cbf532b902e9a8b8dab9115"
   ],
   "snapshots": {
     "https://nta.ac.in": "a030b698ade8cbe72e185370632c16d289af428382330b4772a7926b6a302f61",
@@ -2126,17 +2133,17 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "3b24967f1a0e32aa1579e8f306727440b22b03f0e37acd4c8b60fad81ccafe0c",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "b12142dcde6490d91474f5aadc91f9382d2fedfffbb9fed14b963ec38cd3699d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "4e2fa17fbe8735de33205ffe212a1fd153b709a944940d409bee193d1707cb93",
-    "https://www.csir.res.in/hi/notification": "9310f7f1460941319e3f9e9cd06b5af5ea3d12afec9e6cf4a17a3572043bce4a",
+    "https://www.csir.res.in/hi/career-opportunities": "884132d1f8e24ce1636ff140af6925610d21909df889c1607225b6448797a12d",
+    "https://www.csir.res.in/hi/notification": "721c034e9d38687175b91a451945ab303c0d5f5a9ed28b439206bdf0d74ed985",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "95ad6ba160d9f93941a988e36aa480d5b795d75663099c70c3ba758adb51c252",
-    "https://www.icmr.gov.in/career-results": "05a09805131dfbb258276038d5ce2b095bb30ad62ce30fc71c48167589d60333",
+    "https://www.icmr.gov.in/career-results": "b8f89f2f9cbe2aecbd94020ff14f7510e79896a751ca1603138026025e921066",
     "https://www.icmr.gov.in/post/recruitment-no-icmr-r-pcell-deputation-adg-a-of-assistant-director-general-admin-pay-level-12-on-deputation-basis-including-short-term-contract-at-icmr-headquarters": "edf4d330355397b1a01e7539aa59a17a9c497b094865a9e4cfedf31b369accd0",
     "https://www.icmr.gov.in/post/result-for-the-post-of-director-national-institute-of-one-health-nioh-nagpur-on-direct-recruitment-basis-advt-no-icmr-dir-sc-h-nioh-ngp-01-2026-pers": "3eb4462e500ff229f4672c4ac00fe693da62166bfa13258013d588cbd1a401e1",
     "https://www.icmr.gov.in/post/applications-are-invited-for-dissertation-training-6-months-for-students-who-are-pursuing-post-graduate-studies-all-branches-of-life-sciences-including-public-health-bioinformatics-in-universities-institutes-last-date-november-06-2026": "a3503ffabf8307e6eef75330819488ad4cd8045cc7d8ad95abbfbcc8147e1656",
@@ -2312,9 +2319,9 @@
     "https://cms.upsc.gov.in/active-examinations": "561dfb40396ed6aedab5925dc7c8be3ae0cd96ba61c3427d805bded7b81972a2",
     "https://cms.upsc.gov.in/examination-calendar": "d7516ddaecdfcd88a73a316406502e34edade9d90afb5789df354e56d1bf3da5",
     "https://cms.upsc.gov.in/previous-exam-details": "4d1cdfabd3071184f2ba1599913aa972bdb94ed15f8f39f775b7dda11ae9b64d",
-    "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list": "0fd71cd50e62db3cf25dc29b7a6337b7df46530b1e42a481c1d067c93257b637",
+    "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list": "d7cc410eb25a65fb3ce96e7bfa87d2ee6a0fd6b6936ebabc37ca6c0e22dbb1ef",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/notices": "9b7467611e566b04b2e32826312ab11c704ff52954cca25ff853afade16a42b3",
-    "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny": "393149cbb20e19518278a80d5f1bc35d7c4c51e7464b11c02ad4d6421fa25310",
+    "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny": "07fd4f5427d63f55835c56d68bf0b9794f75dbd80cbf532b902e9a8b8dab9115",
     "https://ibpsreg.ibps.in/manitboct26": "23b61242de8cae6d1bc649aac4abef55427c115413c27c22c073001645ddfc14",
     "https://ibpsreg.ibps.in/bpcljul26": "4758d91fcc89df2bd140cc61ed0cde55b1c5d836e210a1edb786c5b08917555d",
     "https://ibpsreg.ibps.in/jkbvpocto26": "613e4e1a156ac0695dca40e8819951782634a64512040c81fdae97c088365bcc",
@@ -2421,7 +2428,7 @@
     "https://www.tnpsc.gov.in/english/DNotification.aspx": "47624cfa8a5e7ce7ff9f636a3b42e9db4f1d99b265001089187d29d11ad189a0",
     "https://www.tnpsc.gov.in/english/DResultView.aspx": "c56a0ec90fa02e35329edcaa692f2c2a10c1d1ef888da97b0d97f759c56c1e95",
     "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "503f22370810258b8b57f833c11ae25bf08249916e3acf397309bdb1304461ae",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai": "d2c8da293ea7e8ec902ada8251998cf0a3d101f59745bfd5cf5981f914507e71",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/umamaidavaara-kae-cayana-kao-radada-karanaa-aura-parataikasaa-0": "3c903b8080a311c2e8cb7402c3de006bbeb672a8e8241cc4a6cb7f26c17b4ea8",
     "https://www.icmr.gov.in/post/result-for-the-post-of-scientist-b-non-medical-at-crmch-new-chandrapur-under-icmr-niih-mumbai-adv-no-icmr-rectt-crmch-01-2026-rpcell-dated-03-06-2026": "61f7bd29204a40e9c857f67a581d724d6e8a4bd2e3e017ee30057d132e91cdad",
     "https://www.icmr.gov.in/post/interview-notice-for-assessment-promotion-of-icmr-technical-cadre-for-the-year-2026-reg": "dc49d4b871ebdbe9410003f97775ec2e70e403ab114c120a7dbbef0df0a3c319",
@@ -20944,18 +20951,16 @@
       "updated_at": "2026-12-14T04:15:56.695950+00:00"
     },
     "db06d38cdc5fe88ee143df3abe7f2a5c82b078e8309c847e37a96a6c3c364ffe": {
-      "id": "5dfc817616a07996",
+      "id": "8c53f02107a866e5",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
         "event_type": null,
-        "event_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
-        "exam_name": "CSIR Director Recruitment 2026",
+        "event_evidence": null,
+        "exam_name": "CSIR Director Recruitment 06/2026",
         "cycle_label": "Advt. No. 06/2026",
-        "related_exams": [
-          "CSIR Director Recruitment 2026"
-        ],
+        "related_exams": [],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
@@ -20963,11 +20968,13 @@
         "previous_event_date": null,
         "change_reason": null,
         "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
-        "notice_type": "recruitment",
-        "post_title": "CSIR Director Recruitment 2026 Notification",
+        "notice_type": "Recruitment Advertisement",
+        "post_title": "CSIR Director Recruitment 2026",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
-          "Director"
+          "Director (CSIR-SERC, Chennai)",
+          "Director (CSIR-CCMB, Hyderabad)",
+          "Director (CSIR-NPL, New Delhi)"
         ],
         "advertisement_number": "06/2026",
         "vacancy_count": null,
@@ -20980,14 +20987,14 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai",
         "application_url": null,
         "important_dates": [
-          "Application Deadline: 2027-01-31"
+          "Application End Date: 2027-01-31"
         ],
-        "summary": "The Council of Scientific & Industrial Research has invited applications for the posts of Director at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi. Eligible candidates must submit their applications by January 31, 2027.",
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has published an advertisement for the post of Director at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi. Interested candidates must submit their applications on or before January 31, 2027.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-28T10:20:16.654792+00:00"
+      "updated_at": "2026-12-29T10:04:49.367933+00:00"
     },
     "25dee940c783724c578998d85159f05ee3d5b92dee50e29e993f873f1c1bb1d1": {
       "id": "4717ebcdc71261fc",

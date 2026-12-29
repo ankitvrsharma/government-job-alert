@@ -46949,5 +46949,70 @@
       "status": "ai_draft",
       "model": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "8c53f02107a866e5",
+    "detected_at_utc": "2026-12-29T10:04:49.367906+00:00",
+    "source_name": "CSIR",
+    "source_page": "https://www.csir.res.in/",
+    "candidate_title": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
+    "candidate_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai",
+    "document_sha256": "d2c8da293ea7e8ec902ada8251998cf0a3d101f59745bfd5cf5981f914507e71",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "update",
+    "previous_post_id": "5dfc817616a07996",
+    "change_summary": [
+      "Posts: Director -> Director (CSIR-SERC, Chennai); Director (CSIR-CCMB, Hyderabad); Director (CSIR-NPL, New Delhi)",
+      "Examination: CSIR Director Recruitment 2026 -> CSIR Director Recruitment 06/2026",
+      "Important dates: Application Deadline: 2027-01-31 -> Application End Date: 2027-01-31"
+    ],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "vacancy",
+      "event_type": null,
+      "event_evidence": null,
+      "exam_name": "CSIR Director Recruitment 06/2026",
+      "cycle_label": "Advt. No. 06/2026",
+      "related_exams": [],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
+      "notice_type": "Recruitment Advertisement",
+      "post_title": "CSIR Director Recruitment 2026",
+      "organisation": "Council of Scientific & Industrial Research",
+      "post_names": [
+        "Director (CSIR-SERC, Chennai)",
+        "Director (CSIR-CCMB, Hyderabad)",
+        "Director (CSIR-NPL, New Delhi)"
+      ],
+      "advertisement_number": "06/2026",
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": "2027-01-31",
+      "application_fee": null,
+      "selection_process": null,
+      "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai",
+      "application_url": null,
+      "important_dates": [
+        "Application End Date: 2027-01-31"
+      ],
+      "summary": "The Council of Scientific & Industrial Research (CSIR) has published an advertisement for the post of Director at CSIR-SERC Chennai, CSIR-CCMB Hyderabad, and CSIR-NPL New Delhi. Interested candidates must submit their applications on or before January 31, 2027.",
+      "uncertainties": [],
+      "status": "ai_draft",
+      "model": "gemini-3.6-flash"
+    }
   }
 ]
