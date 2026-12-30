@@ -476,7 +476,11 @@
     "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf",
     "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-bmhrc-faculty-01-2026-rpcell-for-the-post-of-faculty-medical-icmr-bmhrc-bhopal-last-date-extended-to-july-29-2026",
     "https://jpsc.gov.in/exam_files.php?id=13045",
-    "https://jpsc.gov.in/exam_files.php?id=13044"
+    "https://jpsc.gov.in/exam_files.php?id=13044",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf",
+    "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798624216_noticeforinterviewbmhrcfacultypositions2026.pdf"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -2008,10 +2012,22 @@
     "b2f9ebe7e70e4c49fba354991068321084237ae8d355bd50212dd192dd411835",
     "c11bca93a5ca5794439f814c9d5036ba116456beb32d939ffe856ed97d28ef0b",
     "545a9cfb9e2abde28aed3477d686f7c67134eb3716ee87d75f71b6f5925412d5",
-    "01cccf66a2025f32d0f66658a35d7406241243916a8f1d7f161ead8912124fe3"
+    "01cccf66a2025f32d0f66658a35d7406241243916a8f1d7f161ead8912124fe3",
+    "890833bd9f122dd8b4e190ed797690eccad2e9c9ed4dffc1cfa6257eb1847d0f",
+    "5a8378086afcff6186f31810e7d0b407250719f41ac46b1b48707fa671695efe",
+    "1689aa410ad65cb56874fa657dee1966a33cde9ebca8251f6f957397fec72bb0",
+    "5860a9aa0d3914c1b3bf8dfe98303b5c2df7965b4dc9e71ec419be98dec13628",
+    "5b2f247b5ba6004530117b510fea0f5006ce7db61b7cd371ae7a862d9ebbfe6d",
+    "0c08f360db48e36a9ffe7bc55958e26277bd1f828de61022eae0230eb02e7866",
+    "53ea5f810b4a3e6b0503ca3e2330719841f30c0e1f0987223c5260769e2817ca",
+    "2a6eae599a8d65247f7c9395f070b6b9b7380211b5fbec92063b3d447dd961fd",
+    "7f489c7183e239e971a00f14e19dbfd79671bb840b14c6c3d9dfda56544b4393",
+    "c57f3c869087bd7a616c8a9dbb9fc4accc511aa20c5907dbe4b20c2dfa6209ac",
+    "47a9cfa17207cc069f20537a56a6579d19ae55f51447f5f40fe5a070a2201885",
+    "8f478c0af11cd2c28f00ab169f8493068ce03eeba26646160545309f7e2870bc"
   ],
   "snapshots": {
-    "https://nta.ac.in": "35ed98ed8db3bc93093c3eaf09cd792b40634e08f63a7e52c75ecf0364a464b2",
+    "https://nta.ac.in": "890833bd9f122dd8b4e190ed797690eccad2e9c9ed4dffc1cfa6257eb1847d0f",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -2153,20 +2169,20 @@
     "https://www.ugc.gov.in/pdfnews/4043441_India_france-year-of-innovation.pdf": "f6d33ad1fed2360f0396a0808d2dcd6733832b771afd0dcab2ce4a05f0ee39a2",
     "https://www.ugc.gov.in/pdfnews/7145009_INCP2-Letter.pdf": "a74f72ebc101db2ee0c730fe06791018a96edbd43f9773fccb3cfb84c77b07ad",
     "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf": "9eda25d8d8b02f2b7468c1f765fd848ee855d4762fbbf701381eb4d7fda84efc",
-    "https://ncs.gov.in": "a5f2dde4c12421dfa41712ece0092298e14fd5d2208b5bd1b678111c445b81ff",
-    "https://ncs.gov.in/career-counsellors": "333d94f58b682b1a220da5a9cc83081f2cb4c7d8ea04ec7f89d5cc7b7da33f90",
+    "https://ncs.gov.in": "5b2f247b5ba6004530117b510fea0f5006ce7db61b7cd371ae7a862d9ebbfe6d",
+    "https://ncs.gov.in/career-counsellors": "0c08f360db48e36a9ffe7bc55958e26277bd1f828de61022eae0230eb02e7866",
     "https://ncs.gov.in/career-center": "d2da80dc1e17c9360b4707ca46e8f67700ade4485eb6e74e7ceaeb3c16638983",
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "fa3ca65800f6d475b4b1a7e95e61bd757e773799086edaef85b1b595f8c5e25c",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "53ea5f810b4a3e6b0503ca3e2330719841f30c0e1f0987223c5260769e2817ca",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "2e4b378b363888f8ba13487b4a64d28fdcb7e68cd9a36317b9d9189a78dfe5f1",
-    "https://www.csir.res.in/hi/notification": "b2f9ebe7e70e4c49fba354991068321084237ae8d355bd50212dd192dd411835",
+    "https://www.csir.res.in/hi/career-opportunities": "2a6eae599a8d65247f7c9395f070b6b9b7380211b5fbec92063b3d447dd961fd",
+    "https://www.csir.res.in/hi/notification": "7f489c7183e239e971a00f14e19dbfd79671bb840b14c6c3d9dfda56544b4393",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "95ad6ba160d9f93941a988e36aa480d5b795d75663099c70c3ba758adb51c252",
     "https://www.icmr.gov.in/career-results": "b8f89f2f9cbe2aecbd94020ff14f7510e79896a751ca1603138026025e921066",
@@ -2194,7 +2210,7 @@
     "https://sbi.bank.in/web/careers/roles-sbi": "3e18853bcd2e875d9e41a493168bdb1a269ad59a2b5a1e14ecbe4b5fc85a62ba",
     "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf": "5124f76a27644e210e49d71be51a100e6536d8addc76768b7a451c84c92e7ebd",
     "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf": "8f143624019bc9a242842337c5f9e35b513fe9499da7e053f9721cf717651189",
-    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "a5f2dde4c12421dfa41712ece0092298e14fd5d2208b5bd1b678111c445b81ff",
+    "https://www.ncs.gov.in/_layouts/15/ncsp/calendar.aspx": "5b2f247b5ba6004530117b510fea0f5006ce7db61b7cd371ae7a862d9ebbfe6d",
     "https://www.csir.res.in/sites/default/files/2025-09/security-audit-2025_d10.pdf": "67f72071c007fd9042cf8eca438088a1a5ec8c7992fbbce85efcea9f2f953a45",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1791972387_carassistivetechcall_v2.pdf": "cf8c637bb2245c1c30254bb63865a674cb431e45df19b73d91af937109fe56c1",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf": "24abb00705351667dfb0689478316eb7b6387bae4c8dc68a8650ac35812c630d",
@@ -2306,7 +2322,7 @@
     "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf": "2293242c12b406cdee2e6c47693048a77bfdb2980606cf8a3e66e7e3d72154bd",
     "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf": "6f5bb1a7f660c12ab030a8080813c79e7273cd452fe3f13074615935e3b8cd40",
-    "https://www.ibps.in/index.php/recruitment": "5d718a0f4cee3168096dd5d62c92943c93a4eea0831f5555fb9f8be1d52a3e49",
+    "https://www.ibps.in/index.php/recruitment": "47a9cfa17207cc069f20537a56a6579d19ae55f51447f5f40fe5a070a2201885",
     "https://www.ibps.in/index.php/services": "a3c36f3f402481d0ed6c8da271d7df8435045f7463dd69b8c70edd79d9695fb9",
     "https://mpscmanipur.gov.in/files/GAT_CE.pdf": "d71a868bfca828a98866d62fbe05804759b22b974c04cf80ce023f37815fdba2",
     "https://mpscmanipur.gov.in/files/GAT_EE.pdf": "56fdaa768bd9478916e9ef3c28df153e2c8e7e7e57864637131730d779f82398",
@@ -2476,7 +2492,7 @@
     "https://ibpsreg.ibps.in/rcflocedec26": "106c929b7b67e4e21d139c2e9a5f0981b3d17267f469c478a2f7139af50c92cb",
     "https://ibpsreg.ibps.in/nabrdamdec26": "0ce9b56cc769bfde1020180415aab34f80689ae893db9d960007e54e21ded02f",
     "https://ibpsreg.ibps.in/rcflvapdec26": "5e3f0a4b2a337e83aabbe586e2e0f0e430ff8fc37ccf15812a6065fa30837c21",
-    "https://ibpsreg.ibps.in/bomgeooct26": "5df0db37a09a605e0ed75a42286c62170ee73eff6fdbedf3995992de17540f7a",
+    "https://ibpsreg.ibps.in/bomgeooct26": "8f478c0af11cd2c28f00ab169f8493068ce03eeba26646160545309f7e2870bc",
     "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf": "11d9d5a92437e52f138e395b6774fb8cf41d65a438d7b9549826e90b3a5a757b",
     "https://cms.upsc.gov.in/recruitment-tests/provisional-answer-key": "4acc26a75c7db5f82d5552bc880a2b3855d791d0539fd5439064b0f5a1d57827",
     "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf": "a1589b32ed7f473a22d5bb339ee416bee326e7441944fc87123857c19f775be4",
@@ -2484,7 +2500,11 @@
     "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf": "22940e99e005052293e208afcf474630014347ebd8d6593f67241ed7ddcb763d",
     "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-bmhrc-faculty-01-2026-rpcell-for-the-post-of-faculty-medical-icmr-bmhrc-bhopal-last-date-extended-to-july-29-2026": "c11bca93a5ca5794439f814c9d5036ba116456beb32d939ffe856ed97d28ef0b",
     "https://jpsc.gov.in/exam_files.php?id=13045": "545a9cfb9e2abde28aed3477d686f7c67134eb3716ee87d75f71b6f5925412d5",
-    "https://jpsc.gov.in/exam_files.php?id=13044": "01cccf66a2025f32d0f66658a35d7406241243916a8f1d7f161ead8912124fe3"
+    "https://jpsc.gov.in/exam_files.php?id=13044": "01cccf66a2025f32d0f66658a35d7406241243916a8f1d7f161ead8912124fe3",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf": "5a8378086afcff6186f31810e7d0b407250719f41ac46b1b48707fa671695efe",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf": "1689aa410ad65cb56874fa657dee1966a33cde9ebca8251f6f957397fec72bb0",
+    "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf": "5860a9aa0d3914c1b3bf8dfe98303b5c2df7965b4dc9e71ec419be98dec13628",
+    "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798624216_noticeforinterviewbmhrcfacultypositions2026.pdf": "c57f3c869087bd7a616c8a9dbb9fc4accc511aa20c5907dbe4b20c2dfa6209ac"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -23538,7 +23558,7 @@
       "updated_at": "2026-12-25T09:49:40.899926+00:00"
     },
     "9b7f90ef1b01b37f1fef22d26f45c6d06bb851a98d7346ad531307a90ce3526f": {
-      "id": "0cada7955347da1e",
+      "id": "d83fb692c9423d15",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
@@ -23547,15 +23567,18 @@
         "event_evidence": null,
         "exam_name": "CSIR Recruitment 2026",
         "cycle_label": "2026",
-        "related_exams": [],
+        "related_exams": [
+          "CSIR Director Recruitment 2026",
+          "CSIR CMERI Security Assistant Recruitment 2026"
+        ],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] एवं सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
-        "notice_type": "recruitment_advertisement",
+        "recruitment_evidence": "Advertisements published for Director posts (Advt No. 06/2026, Last Date: 31-01-2027) and Security Assistant post at CSIR-CMERI (Advt No. 02/2026, Last Date: 12-01-2027).",
+        "notice_type": "Recruitment Advertisement",
         "post_title": "CSIR Recruitment 2026 for Director and Security Assistant Posts",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
@@ -23573,15 +23596,15 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
         "application_url": null,
         "important_dates": [
-          "Application deadline for Security Assistant (Advt. 02/2026): 12-01-2027",
-          "Application deadline for Director posts (Advt. 06/2026): 31-01-2027"
+          "2027-01-12: Last date to apply for Security Assistant (Advt. No. 02/2026)",
+          "2027-01-31: Last date to apply for Director posts (Advt. No. 06/2026)"
         ],
-        "summary": "The Council of Scientific & Industrial Research (CSIR) has announced recruitment openings for the positions of Director at multiple CSIR institutes and Security Assistant at CSIR-CMERI. Eligible candidates can apply on or before the specified deadlines of 12 January 2027 for Security Assistant and 31 January 2027 for Director posts.",
+        "summary": "The Council of Scientific & Industrial Research has invited applications for the posts of Director and Security Assistant under Advertisements 06/2026 and 02/2026. Interested candidates can apply before the specified deadlines in January 2027.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-30T09:49:38.105222+00:00"
+      "updated_at": "2026-12-30T20:03:12.563281+00:00"
     },
     "f4909f92f68189a39f20750d3cbbafb2643724ab017bae0e8f37a03c6b10c23a": {
       "id": "26917dd6051b84d8",
@@ -23737,6 +23760,104 @@
         "model": "gemini-3.5-flash-lite"
       },
       "updated_at": "2026-12-30T10:01:34.750315+00:00"
+    },
+    "9ddf6c6331d56c7e51d987bece417c0ad42c3d2bc6f12d2c592140cba4d293b3": {
+      "id": "3e7d5fea06659128",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": false,
+        "post_category": "interview_schedule",
+        "event_type": "interview_schedule",
+        "event_evidence": "Competent authority, ICMR has decided to hold the interview for the above said vacancies virtually on 06th January, 2027 from 10:00 AM onwards.",
+        "exam_name": "ICMR BMHRC Faculty Recruitment 2026",
+        "cycle_label": "Advt. No. ICMR/Rectt./BMHRC/Faculty/01/2026-RPCell",
+        "related_exams": [
+          "ICMR BMHRC Faculty Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": "2027-01-06",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": null,
+        "notice_type": "Interview Notice",
+        "post_title": "ICMR BMHRC Faculty 2026 Virtual Interview Schedule Released",
+        "organisation": "Indian Council of Medical Research",
+        "post_names": [
+          "Professor",
+          "Associate Professor",
+          "Assistant Professor"
+        ],
+        "advertisement_number": "ICMR/Rectt./BMHRC/Faculty/01/2026-RPCell",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798624216_noticeforinterviewbmhrcfacultypositions2026.pdf",
+        "application_url": null,
+        "important_dates": [
+          "Interview Date: 2027-01-06 (10:00 AM onwards)"
+        ],
+        "summary": "The Indian Council of Medical Research has scheduled virtual interviews for various Faculty positions at BMHRC, Bhopal on January 6, 2027, starting at 10:00 AM. Shortlisted candidates will receive video conferencing links on their registered email addresses.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-30T20:08:31.393670+00:00"
+    },
+    "f434aee698f8779f85b5dfd1b0dd5099922d501238b7592a01c3347795a303bc": {
+      "id": "de900264f5da3ecb",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": null,
+        "exam_name": "BOM Generalist Officers Scale II Recruitment 2026-27",
+        "cycle_label": "Project 2026-27",
+        "related_exams": [
+          "BOM Generalist Officers Scale II Recruitment 2026-27"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Recruitment of Generalist Officers in Scale II - Project 2026-27. Commencement of online registration of application 16/12/2026 Closure of registration of application 14/01/2027",
+        "notice_type": null,
+        "post_title": "BOM Generalist Officers Scale II Recruitment 2026 Application Open",
+        "organisation": "Bank of Maharashtra",
+        "post_names": [
+          "Generalist Officers in Scale II"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-16",
+        "application_end_date": "2027-01-14",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/bomgeooct26/",
+        "important_dates": [
+          "Commencement of online registration of application: 16/12/2026",
+          "Closure of registration of application: 14/01/2027",
+          "Closure for editing application details: 14/01/2027",
+          "Last date for printing application: 29/01/2027",
+          "Online Fee Payment: 16/12/2026 to 14/01/2027"
+        ],
+        "summary": "Bank of Maharashtra has opened the online application process for the recruitment of Generalist Officers in Scale II for Project 2026-27. Candidates can register and submit their applications online through the official portal before January 14, 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-30T20:09:58.665217+00:00"
     }
   }
 }
