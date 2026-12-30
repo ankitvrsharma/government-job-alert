@@ -473,7 +473,10 @@
     "https://cms.upsc.gov.in/recruitment-tests/provisional-answer-key",
     "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf",
     "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf",
-    "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf"
+    "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf",
+    "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-bmhrc-faculty-01-2026-rpcell-for-the-post-of-faculty-medical-icmr-bmhrc-bhopal-last-date-extended-to-july-29-2026",
+    "https://jpsc.gov.in/exam_files.php?id=13045",
+    "https://jpsc.gov.in/exam_files.php?id=13044"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -1999,7 +2002,13 @@
     "1ab111fc22b8157606a6f346de6a92e26d006c0e6855cb5de3eb87755cff4e11",
     "9bb9d64de8ff52345bb56c5d75ca505667f665eaed278e031fd1881e5fa29b34",
     "ec565046a6b51d9b33dcbe7f0b68ac2640bdf8a2141ca03cf35775072d346676",
-    "416463cac5b45fa6f17d776ac914320a319708a35b4ba4c2880ccefa8bfee8ac"
+    "416463cac5b45fa6f17d776ac914320a319708a35b4ba4c2880ccefa8bfee8ac",
+    "fa3ca65800f6d475b4b1a7e95e61bd757e773799086edaef85b1b595f8c5e25c",
+    "2e4b378b363888f8ba13487b4a64d28fdcb7e68cd9a36317b9d9189a78dfe5f1",
+    "b2f9ebe7e70e4c49fba354991068321084237ae8d355bd50212dd192dd411835",
+    "c11bca93a5ca5794439f814c9d5036ba116456beb32d939ffe856ed97d28ef0b",
+    "545a9cfb9e2abde28aed3477d686f7c67134eb3716ee87d75f71b6f5925412d5",
+    "01cccf66a2025f32d0f66658a35d7406241243916a8f1d7f161ead8912124fe3"
   ],
   "snapshots": {
     "https://nta.ac.in": "35ed98ed8db3bc93093c3eaf09cd792b40634e08f63a7e52c75ecf0364a464b2",
@@ -2150,14 +2159,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "e8e23b333d6ccf5da1c44e321338e7d6dc663ac036f0a44f9532483c8b576b71",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "fa3ca65800f6d475b4b1a7e95e61bd757e773799086edaef85b1b595f8c5e25c",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "f03e94ef11210d0a106280d58f5b28bd7eb70958499e892385ac85aa1205b418",
-    "https://www.csir.res.in/hi/notification": "1a86ea12c0bbfe545bacccdf210e5870d0749fd6163e90398ba6884336e2e263",
+    "https://www.csir.res.in/hi/career-opportunities": "2e4b378b363888f8ba13487b4a64d28fdcb7e68cd9a36317b9d9189a78dfe5f1",
+    "https://www.csir.res.in/hi/notification": "b2f9ebe7e70e4c49fba354991068321084237ae8d355bd50212dd192dd411835",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "95ad6ba160d9f93941a988e36aa480d5b795d75663099c70c3ba758adb51c252",
     "https://www.icmr.gov.in/career-results": "b8f89f2f9cbe2aecbd94020ff14f7510e79896a751ca1603138026025e921066",
@@ -2472,7 +2481,10 @@
     "https://cms.upsc.gov.in/recruitment-tests/provisional-answer-key": "4acc26a75c7db5f82d5552bc880a2b3855d791d0539fd5439064b0f5a1d57827",
     "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf": "a1589b32ed7f473a22d5bb339ee416bee326e7441944fc87123857c19f775be4",
     "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf": "c9aca2d9f5231324b5fe2d7d04b62198ac70db5cc0ff041dbdfed4557f42de3a",
-    "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf": "22940e99e005052293e208afcf474630014347ebd8d6593f67241ed7ddcb763d"
+    "https://nta.ac.in/Download/Notice/Notice_20261229184409.pdf": "22940e99e005052293e208afcf474630014347ebd8d6593f67241ed7ddcb763d",
+    "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-bmhrc-faculty-01-2026-rpcell-for-the-post-of-faculty-medical-icmr-bmhrc-bhopal-last-date-extended-to-july-29-2026": "c11bca93a5ca5794439f814c9d5036ba116456beb32d939ffe856ed97d28ef0b",
+    "https://jpsc.gov.in/exam_files.php?id=13045": "545a9cfb9e2abde28aed3477d686f7c67134eb3716ee87d75f71b6f5925412d5",
+    "https://jpsc.gov.in/exam_files.php?id=13044": "01cccf66a2025f32d0f66658a35d7406241243916a8f1d7f161ead8912124fe3"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -23526,27 +23538,24 @@
       "updated_at": "2026-12-25T09:49:40.899926+00:00"
     },
     "9b7f90ef1b01b37f1fef22d26f45c6d06bb851a98d7346ad531307a90ce3526f": {
-      "id": "c5720cac0d9da469",
+      "id": "0cada7955347da1e",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
         "post_category": "vacancy",
-        "event_type": "vacancy",
-        "event_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] ... सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
+        "event_type": null,
+        "event_evidence": null,
         "exam_name": "CSIR Recruitment 2026",
         "cycle_label": "2026",
-        "related_exams": [
-          "CSIR Director Recruitment 2026 (Advt. 06/2026)",
-          "CSIR-CMERI Security Assistant Recruitment 2026 (Advt. 02/2026)"
-        ],
+        "related_exams": [],
         "result_url": null,
         "result_declared": false,
         "related_notice": null,
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] 06/2026 ... सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027] 02/2026",
-        "notice_type": "Recruitment Notification",
+        "recruitment_evidence": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027] एवं सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
+        "notice_type": "recruitment_advertisement",
         "post_title": "CSIR Recruitment 2026 for Director and Security Assistant Posts",
         "organisation": "Council of Scientific & Industrial Research",
         "post_names": [
@@ -23564,15 +23573,15 @@
         "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
         "application_url": null,
         "important_dates": [
-          "Security Assistant application last date: 12-01-2027",
-          "Director posts application last date: 31-01-2027"
+          "Application deadline for Security Assistant (Advt. 02/2026): 12-01-2027",
+          "Application deadline for Director posts (Advt. 06/2026): 31-01-2027"
         ],
-        "summary": "The Council of Scientific & Industrial Research has announced openings for Director positions across multiple institutes (CSIR-SERC, CSIR-CCMB, and CSIR-NPL) along with a Security Assistant post at CSIR-CMERI. Applications for the Security Assistant role close on 12 January 2027, while the deadline for Director positions is 31 January 2027.",
+        "summary": "The Council of Scientific & Industrial Research (CSIR) has announced recruitment openings for the positions of Director at multiple CSIR institutes and Security Assistant at CSIR-CMERI. Eligible candidates can apply on or before the specified deadlines of 12 January 2027 for Security Assistant and 31 January 2027 for Director posts.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.8-flash"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-28T10:19:34.088934+00:00"
+      "updated_at": "2026-12-30T09:49:38.105222+00:00"
     },
     "f4909f92f68189a39f20750d3cbbafb2643724ab017bae0e8f37a03c6b10c23a": {
       "id": "26917dd6051b84d8",
@@ -23636,6 +23645,98 @@
         "model": "gemini-3.6-flash"
       },
       "updated_at": "2026-12-28T23:08:48.624867+00:00"
+    },
+    "faceee0232131caa5c4188dd5e7a6b6972ee1c0017e9ac3679fca59bd38f5520": {
+      "id": "95cf5e6e5c093f6f",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "recruitment",
+        "event_type": "extension",
+        "event_evidence": "Last Date extended to July 29, 2026",
+        "exam_name": "ICMR BMHRC Faculty Medical Recruitment 2026",
+        "cycle_label": "01/2026-RPCell",
+        "related_exams": [
+          "ICMR BMHRC Faculty Medical Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": "2026-07-29",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Advertisement for the post of Faculty (Medical), ICMR-BMHRC, Bhopal",
+        "notice_type": "Corrigendum / Date Extension",
+        "post_title": "ICMR BMHRC Faculty Medical Recruitment 2026 Last Date Extended",
+        "organisation": "Indian Council of Medical Research (ICMR) - BMHRC Bhopal",
+        "post_names": [
+          "Faculty (Medical)"
+        ],
+        "advertisement_number": "ICMR/Rectt/BMHRC/Faculty/01/2026-RPCell",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2026-07-29",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-bmhrc-faculty-01-2026-rpcell-for-the-post-of-faculty-medical-icmr-bmhrc-bhopal-last-date-extended-to-july-29-2026",
+        "application_url": null,
+        "important_dates": [
+          "Application last date extended to 2026-07-29"
+        ],
+        "summary": "The Indian Council of Medical Research has extended the application deadline for the Faculty (Medical) position at ICMR-BMHRC, Bhopal. Candidates can now submit their applications until July 29, 2026.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "updated_at": "2026-12-30T09:53:44.846882+00:00"
+    },
+    "624ba30aa589848a946f44bad6fad2c889cfcd116d1e51be164094f2766008ef": {
+      "id": "2c5a5a6c2486abeb",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "advertisement",
+        "event_evidence": "Advertisement dtd.15-04-2026 for Recruitment of Assistant Professor in Medical Colleges(Super Specialist)Department Advt.No.-07/2026",
+        "exam_name": "JPSC Assistant Professor in Medical Colleges Super Specialist Department Advt 07/2026",
+        "cycle_label": "Advt.No.-07/2026",
+        "related_exams": [
+          "JPSC Assistant Professor in Medical Colleges Super Specialist Department Advt 07/2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": "2026-04-15",
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Recruitment of Assistant Professor in Medical Colleges(Super Specialist)Department Advt.No.-07/2026 Press Release dtd.15-04-2026 Advertisement dtd.15-04-2026",
+        "notice_type": "Advertisement",
+        "post_title": "JPSC Assistant Professor in Medical Colleges Advt 07/2026 Notification",
+        "organisation": "Jharkhand Public Service Commission",
+        "post_names": [
+          "Assistant Professor"
+        ],
+        "advertisement_number": "Advt.No.-07/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://jpsc.gov.in/exam_files.php?id=13045",
+        "application_url": null,
+        "important_dates": [
+          "Advertisement Date: 15-04-2026"
+        ],
+        "summary": "Jharkhand Public Service Commission has released the advertisement and press release for the recruitment of Assistant Professor in the Medical Colleges Super Specialist Department under Advertisement Number 07/2026.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "updated_at": "2026-12-30T10:01:34.750315+00:00"
     }
   }
 }
