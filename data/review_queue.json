@@ -47763,5 +47763,137 @@
       "status": "ai_draft",
       "model": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "f9ee4b3f1c1024dc",
+    "detected_at_utc": "2026-12-31T10:05:50.807885+00:00",
+    "source_name": "ICMR",
+    "source_page": "https://www.icmr.gov.in/",
+    "candidate_title": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027",
+    "candidate_url": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027",
+    "document_sha256": "354aa2f334db885a7d4b30d498fdf6d778eb7f668d82c0bfdc555c8d109a306d",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "update",
+    "previous_post_id": "fc40e31a9b68998d",
+    "change_summary": [
+      "Vacancy count: 03 -> 3",
+      "Important dates: Application closing date: January 4, 2027 -> Application End Date: Jan 4, 2027",
+      "Exam cycle: Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell -> Advt. No. ICMR/Rectt/CHAMP/01/2026-RPCell"
+    ],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "vacancy",
+      "event_type": null,
+      "event_evidence": null,
+      "exam_name": "ICMR Scientist-C Recruitment 2026",
+      "cycle_label": "Advt. No. ICMR/Rectt/CHAMP/01/2026-RPCell",
+      "related_exams": [
+        "ICMR Scientist-C Recruitment 2026"
+      ],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical)",
+      "notice_type": "vacancy_notification",
+      "post_title": "ICMR Scientist-C Recruitment 2026",
+      "organisation": "Indian Council of Medical Research",
+      "post_names": [
+        "Scientist-C (Medical)",
+        "Scientist-C (Non-Medical)"
+      ],
+      "advertisement_number": "ICMR/Rectt/CHAMP/01/2026-RPCell",
+      "vacancy_count": "3",
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": "2027-01-04",
+      "application_fee": null,
+      "selection_process": null,
+      "official_notification_url": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027",
+      "application_url": null,
+      "important_dates": [
+        "Application End Date: Jan 4, 2027"
+      ],
+      "summary": "The Indian Council of Medical Research has invited applications for 3 posts of Scientist-C (01 Medical and 02 Non-Medical) at the ICMR Centre for High Altitude Medicine and Public Health Research. The last date to submit applications is January 4, 2027.",
+      "uncertainties": [],
+      "status": "ai_draft",
+      "model": "gemini-3.6-flash"
+    }
+  },
+  {
+    "id": "a2abfb15134b7292",
+    "detected_at_utc": "2026-12-31T10:08:53.207475+00:00",
+    "source_name": "ICMR",
+    "source_page": "https://www.icmr.gov.in/",
+    "candidate_title": "Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026",
+    "candidate_url": "https://www.icmr.gov.in/post/advertisement-no-icmr-rectt-sc-d-02-2026-rpcell-scientist-d-non-medical-at-icmr-nirbi-kolkata-the-online-application-portal-https-recruitment-icmr-org-in-for-this-advertisement-shall-be-live-shortly-last-date-december-31-2026",
+    "document_sha256": "706727f7893e5b73d93945e0d500a7a246fca5595866bfd658dfd186be1846bc",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "deadline_extension",
+    "previous_post_id": "17ea1111999a60d2",
+    "change_summary": [
+      "Last date: 2026-12-31 -> December 31, 2026",
+      "Examination: ICMR Scientist-D Non-Medical 2026 -> ICMR Scientist-D (Non-Medical) Recruitment 2026",
+      "Important dates: Application End Date: 2026-12-31 -> Application deadline: December 31, 2026",
+      "Exam cycle: 02/2026-RPCell -> Advt. No. ICMR/Rectt/Sc-D/02/2026-RPCell"
+    ],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "vacancy",
+      "event_type": null,
+      "event_evidence": "The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly. Last Date: December 31, 2026",
+      "exam_name": "ICMR Scientist-D (Non-Medical) Recruitment 2026",
+      "cycle_label": "Advt. No. ICMR/Rectt/Sc-D/02/2026-RPCell",
+      "related_exams": [],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": null,
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026",
+      "notice_type": "Recruitment Advertisement",
+      "post_title": "ICMR NIRBI Scientist D Recruitment 2026",
+      "organisation": "Indian Council of Medical Research",
+      "post_names": [
+        "Scientist-D (Non-Medical)"
+      ],
+      "advertisement_number": "ICMR/Rectt/Sc-D/02/2026-RPCell",
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": null,
+      "application_end_date": "December 31, 2026",
+      "application_fee": null,
+      "selection_process": null,
+      "official_notification_url": "https://www.icmr.gov.in/post/advertisement-no-icmr-rectt-sc-d-02-2026-rpcell-scientist-d-non-medical-at-icmr-nirbi-kolkata-the-online-application-portal-https-recruitment-icmr-org-in-for-this-advertisement-shall-be-live-shortly-last-date-december-31-2026",
+      "application_url": "https://recruitment.icmr.org.in",
+      "important_dates": [
+        "Application deadline: December 31, 2026"
+      ],
+      "summary": "The Indian Council of Medical Research has announced recruitment for the post of Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata under Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell. Online applications are accepted via the official portal up to December 31, 2026.",
+      "uncertainties": [
+        "Total vacancy count, eligibility criteria, and fee details are not specified in the extracted text."
+      ],
+      "status": "ai_draft",
+      "model": "gemini-3.8-flash"
+    }
   }
 ]
