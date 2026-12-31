@@ -481,7 +481,12 @@
     "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf",
     "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf",
     "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798624216_noticeforinterviewbmhrcfacultypositions2026.pdf",
-    "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf"
+    "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf",
+    "https://nta.ac.in/Download/Notice/Notice_20261231174801.pdf",
+    "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf",
+    "https://ibpsreg.ibps.in/nabsagnov26",
+    "https://ibpsreg.ibps.in/naboftnov26",
+    "https://ibpsreg.ibps.in/uiiclajul26"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -2039,10 +2044,24 @@
     "3f6c6326d2e6db237e2ba17d80145310ddfd01aa0cd59267855ccd45605fa49f",
     "2d3e8f0bc62826926952166296bfc96f88fa5f537e02ecd484bf9f1f036d9430",
     "354aa2f334db885a7d4b30d498fdf6d778eb7f668d82c0bfdc555c8d109a306d",
-    "706727f7893e5b73d93945e0d500a7a246fca5595866bfd658dfd186be1846bc"
+    "706727f7893e5b73d93945e0d500a7a246fca5595866bfd658dfd186be1846bc",
+    "964a49c742e1a6975ddc9a5a381a4a6ed7349073b5cff77d418063217085d898",
+    "b161e3c9e751a7f55b55fb6638e2d1fe66fdc1f081ffd2c6e18903178f593c9d",
+    "f154929f5718bd24b21352586ee0e2220a69e00a1920d48121027a9ab464611b",
+    "06571e6b80520d50d6f8b5a2f5ebe768036c775bb3ca0d5b272cbb9410fff36b",
+    "bbf490a85a4ed409518e3f442adc853f03ae222247ce521df115a19cd0115a80",
+    "e39b609cf4322707bc68f18e57bdb670687280ab075c6c64219072619e5a3d80",
+    "c86bd0a975b932d976e8ec79528ecfde37879eca80e91e2d23ebebe5023654c8",
+    "fc12f968bb9afd1349c7b4b2f3512f15a8a7e4c193d20dc036a26e0ce749fdc8",
+    "def6abc94cd6246729816c814f6e478112b8e4cd9e8988ce015e0e77cca317e9",
+    "19e3e8ccecbf021da1fdffe80f52bcb6372b0e8800d22c179c0f5f4b8d8c3e36",
+    "60a819738e0a9493e7ded61eb18a05b4b1d314cdea120c674ddb887732f9fbfc",
+    "f5dee308985e279517ed96bb207c8bf6d656d6dd810ce3412b5d1b151bd3e527",
+    "de6083bd56d922c481dfa9bab3109459763cd48f779f68f2e028665debd9d5a7",
+    "2354668b88bfd40977780f81c0a9688afb12bd568188e275276b5752af4b4c42"
   ],
   "snapshots": {
-    "https://nta.ac.in": "871cebd75120f2ff30fc0f8ca9e8f003b83730e9f71a69b7943dfa1fc72c77e0",
+    "https://nta.ac.in": "964a49c742e1a6975ddc9a5a381a4a6ed7349073b5cff77d418063217085d898",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -2190,17 +2209,17 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "d8f74df08930b92ba49a32e991ff934e2371ee8a55fad8c0d69cf17ca3b4d6e3",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "06571e6b80520d50d6f8b5a2f5ebe768036c775bb3ca0d5b272cbb9410fff36b",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "f4d2bbfadeab41522fb9b10e0b79223e85f38f6b3a49d76eb7f7a41f9f3ecaf2",
-    "https://www.csir.res.in/hi/notification": "bef166cdeaac08d50bbe87b377c8d21ea00f5c908fabebe38d7188f78e9d13e6",
+    "https://www.csir.res.in/hi/career-opportunities": "bbf490a85a4ed409518e3f442adc853f03ae222247ce521df115a19cd0115a80",
+    "https://www.csir.res.in/hi/notification": "e39b609cf4322707bc68f18e57bdb670687280ab075c6c64219072619e5a3d80",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
-    "https://www.icmr.gov.in/employment-opportunities": "c5dd2371f7a32b6372e32ae53e541ed74219afae2e9dcea7ea67db0e67fd58ce",
-    "https://www.icmr.gov.in/career-results": "94cdb73faa33a57aadf94080766b629b7dec0a718f608486d426e334a55531f9",
+    "https://www.icmr.gov.in/employment-opportunities": "c86bd0a975b932d976e8ec79528ecfde37879eca80e91e2d23ebebe5023654c8",
+    "https://www.icmr.gov.in/career-results": "fc12f968bb9afd1349c7b4b2f3512f15a8a7e4c193d20dc036a26e0ce749fdc8",
     "https://www.icmr.gov.in/post/recruitment-no-icmr-r-pcell-deputation-adg-a-of-assistant-director-general-admin-pay-level-12-on-deputation-basis-including-short-term-contract-at-icmr-headquarters": "edf4d330355397b1a01e7539aa59a17a9c497b094865a9e4cfedf31b369accd0",
     "https://www.icmr.gov.in/post/result-for-the-post-of-director-national-institute-of-one-health-nioh-nagpur-on-direct-recruitment-basis-advt-no-icmr-dir-sc-h-nioh-ngp-01-2026-pers": "3eb4462e500ff229f4672c4ac00fe693da62166bfa13258013d588cbd1a401e1",
     "https://www.icmr.gov.in/post/applications-are-invited-for-dissertation-training-6-months-for-students-who-are-pursuing-post-graduate-studies-all-branches-of-life-sciences-including-public-health-bioinformatics-in-universities-institutes-last-date-november-06-2026": "a3503ffabf8307e6eef75330819488ad4cd8045cc7d8ad95abbfbcc8147e1656",
@@ -2337,7 +2356,7 @@
     "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5",
     "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf": "2293242c12b406cdee2e6c47693048a77bfdb2980606cf8a3e66e7e3d72154bd",
     "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf": "6f5bb1a7f660c12ab030a8080813c79e7273cd452fe3f13074615935e3b8cd40",
-    "https://www.ibps.in/index.php/recruitment": "47a9cfa17207cc069f20537a56a6579d19ae55f51447f5f40fe5a070a2201885",
+    "https://www.ibps.in/index.php/recruitment": "def6abc94cd6246729816c814f6e478112b8e4cd9e8988ce015e0e77cca317e9",
     "https://www.ibps.in/index.php/services": "a3c36f3f402481d0ed6c8da271d7df8435045f7463dd69b8c70edd79d9695fb9",
     "https://mpscmanipur.gov.in/files/GAT_CE.pdf": "d71a868bfca828a98866d62fbe05804759b22b974c04cf80ce023f37815fdba2",
     "https://mpscmanipur.gov.in/files/GAT_EE.pdf": "56fdaa768bd9478916e9ef3c28df153e2c8e7e7e57864637131730d779f82398",
@@ -2375,7 +2394,7 @@
     "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-november-30-2026-till-5-30-pm": "cf8ee3719b130f84885ef8cb0dc90cd65621ccfd95a3e579c351efadf272e72c",
     "https://cms.upsc.gov.in/active-examinations": "8b887e2390b1d28de45f47d726b746f663d35217a44e0369abf7de96f4ba9eec",
     "https://cms.upsc.gov.in/examination-calendar": "d7516ddaecdfcd88a73a316406502e34edade9d90afb5789df354e56d1bf3da5",
-    "https://cms.upsc.gov.in/previous-exam-details": "5d94436e9762594fd0257bd37f41c5c2ee18de70402b301ffa9c3cd247761831",
+    "https://cms.upsc.gov.in/previous-exam-details": "de6083bd56d922c481dfa9bab3109459763cd48f779f68f2e028665debd9d5a7",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list": "c57010b6415452aa39f83fc6196441e9d052b3a33bb547575c133c4d5b60f0c0",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/notices": "9b7467611e566b04b2e32826312ab11c704ff52954cca25ff853afade16a42b3",
     "https://cms.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/scrutiny": "afd0c93a4271801624537eda37ac28d84d1c2c5513ed01a0ff9f8fd749da3998",
@@ -2417,7 +2436,7 @@
     "https://www.ibps.in/index.php/management-trainees-xvi": "64ccf721cc5c8984470092e3ac9449c6c74b84ff8425dedb7b7924ed40f4c65a",
     "https://www.ibps.in/wp-content/uploads/NOTICE-FOR-PERSONALITY-TEST_CRP-PO-XVI.pdf": "3bd2256c445c3bfb1d37d6b6dc71a857f1098f3c181501c156eea8d49ed2f46e",
     "https://ibpsreg.ibps.in/iebmtmnov26": "441efe5325659c545824db60d742896ab94efabbb8429c87e4e5b00c345a8a31",
-    "https://cms.upsc.gov.in/active-examinations/cisf-acexe-ldce-2027": "32eb7c1d314323995c6f31cd463ee977074c5e4d8aa95d5ea445fabae263b1bb",
+    "https://cms.upsc.gov.in/active-examinations/cisf-acexe-ldce-2027": "2354668b88bfd40977780f81c0a9688afb12bd568188e275276b5752af4b4c42",
     "https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf": "36b1a7bf45a6b10037bdc9bf55899d20bb803f46050d0fe276c9b093bcc6f70a",
     "https://nta.ac.in/Download/Notice/Notice_20261130194711.pdf": "b2e20920eec157dff3666c26e23e40f934d219e8f9265adf9594d6ea0b775090",
     "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf": "89d41d6f8b4e0567801c2b9a53795be8ca8ec4eb0810a121d44890c5e9ec1883",
@@ -2520,7 +2539,12 @@
     "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf": "1689aa410ad65cb56874fa657dee1966a33cde9ebca8251f6f957397fec72bb0",
     "https://nta.ac.in/Download/Notice/Notice_20261230211240.pdf": "5860a9aa0d3914c1b3bf8dfe98303b5c2df7965b4dc9e71ec419be98dec13628",
     "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798624216_noticeforinterviewbmhrcfacultypositions2026.pdf": "c57f3c869087bd7a616c8a9dbb9fc4accc511aa20c5907dbe4b20c2dfa6209ac",
-    "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf": "b51b1b42b387229994e349c291c3b36c073915d4a0da4b0b2ee11ed1f1e8f90a"
+    "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf": "b51b1b42b387229994e349c291c3b36c073915d4a0da4b0b2ee11ed1f1e8f90a",
+    "https://nta.ac.in/Download/Notice/Notice_20261231174801.pdf": "b161e3c9e751a7f55b55fb6638e2d1fe66fdc1f081ffd2c6e18903178f593c9d",
+    "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf": "f154929f5718bd24b21352586ee0e2220a69e00a1920d48121027a9ab464611b",
+    "https://ibpsreg.ibps.in/nabsagnov26": "19e3e8ccecbf021da1fdffe80f52bcb6372b0e8800d22c179c0f5f4b8d8c3e36",
+    "https://ibpsreg.ibps.in/naboftnov26": "60a819738e0a9493e7ded61eb18a05b4b1d314cdea120c674ddb887732f9fbfc",
+    "https://ibpsreg.ibps.in/uiiclajul26": "f5dee308985e279517ed96bb207c8bf6d656d6dd810ce3412b5d1b151bd3e527"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
@@ -4900,50 +4924,54 @@
       "updated_at": "2026-11-03T19:49:05.247137+00:00"
     },
     "98011690574b870d216fa07058204574f480fb6afca156841276f11bfa40f4fc": {
-      "id": "d92e18864abb5aa3",
+      "id": "929344f340c59a98",
       "draft": {
         "is_relevant_notice": true,
-        "is_recruitment_notice": true,
-        "post_category": "vacancy",
-        "event_type": "application_update",
-        "event_evidence": "Notification for the posts of Directors at ICMR Institutes (Advt. No. ICMR/DIR/02/2026-R&PCell) Last Date (Extended): December 8, 2026 till 5:30 PM.",
-        "exam_name": "ICMR Directors Recruitment 2026",
-        "cycle_label": "Advt. No. ICMR/DIR/02/2026-R&PCell",
+        "is_recruitment_notice": false,
+        "post_category": "selection_update",
+        "event_type": "eligibility_list_released",
+        "event_evidence": "Lists of eligible and ineligible candidates, for the posts of Director at ICMR-NITM, Belagavi; ICMR-NIHR South; ICMR-NIHR North; ICMR-RMNIHR, Patna and ICMR-NIMR, New Delhi against Advt. No. ICMR/DIR/02/2026-R&PCell dated 02.11.2026 published on Dec 31, 2026.",
+        "exam_name": "ICMR Director Recruitment 2026",
+        "cycle_label": "2026",
         "related_exams": [
-          "ICMR Directors Recruitment 2026"
+          "ICMR Director Recruitment 2026 (Advt. No. ICMR/DIR/02/2026-R&PCell)",
+          "ICMR Senior Consultant Recruitment 2026"
         ],
-        "result_url": null,
-        "result_declared": false,
-        "related_notice": null,
-        "event_date": "2026-12-08",
+        "result_url": "https://www.icmr.gov.in/career-results",
+        "result_declared": true,
+        "related_notice": "Advt. No. ICMR/DIR/02/2026-R&PCell dated 02.11.2026",
+        "event_date": "2026-12-31",
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Notification for the posts of Directors at ICMR Institutes (Advt. No. ICMR/DIR/02/2026-R&PCell)",
-        "notice_type": "Corrigendum",
-        "post_title": "ICMR Directors Recruitment 2026 Last Date Extended",
+        "recruitment_evidence": null,
+        "notice_type": "selection_update",
+        "post_title": "ICMR Director Posts Candidate Eligibility List and Results 2026",
         "organisation": "Indian Council of Medical Research",
         "post_names": [
-          "Director"
+          "Director",
+          "Senior Consultant",
+          "Consultant"
         ],
         "advertisement_number": "ICMR/DIR/02/2026-R&PCell",
         "vacancy_count": null,
         "qualification": null,
         "age_limit": null,
         "application_start_date": null,
-        "application_end_date": "2026-12-08",
+        "application_end_date": null,
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": "https://www.icmr.gov.in/post/notification-for-the-posts-of-directors-at-icmr-institutes-advt-no-icmr-dir-02-2026-r-pcell-last-date-extended-december-8-2026-till-5-30-pm",
+        "official_notification_url": "https://www.icmr.gov.in/career-results",
         "application_url": null,
         "important_dates": [
-          "Extended Last Date: December 8, 2026 till 5:30 PM"
+          "2026-12-31: Director Posts Candidate Eligibility List Published",
+          "2026-12-30: Senior Consultant/Consultant Result Declared"
         ],
-        "summary": "The Indian Council of Medical Research has extended the application deadline for the Director posts under advertisement number ICMR/DIR/02/2026-R&PCell. Eligible candidates can now submit their applications until December 8, 2026, up to 5:30 PM.",
+        "summary": "The Indian Council of Medical Research has published the lists of eligible and ineligible candidates for the post of Director across multiple ICMR institutes under Advt. No. ICMR/DIR/02/2026-R&PCell. Additionally, results for Senior Consultant and Consultant positions at ICMR Hqrs., New Delhi have been declared.",
         "uncertainties": [],
         "status": "ai_draft",
-        "model": "gemini-3.5-flash-lite"
+        "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-08T23:49:33.023939+00:00"
+      "updated_at": "2026-12-31T20:14:06.509869+00:00"
     },
     "5489a5716d994211d5a0b162d0c9bff24f851449ceea6c7ff3736342d065ad5d": {
       "id": "976591e4916d28fe",
@@ -16589,7 +16617,7 @@
       "updated_at": "2026-12-02T11:24:59.312022+00:00"
     },
     "466a21457500d987dd1722b7513e288aee58a929533bd24aa4852f90794626a7": {
-      "id": "f9ee4b3f1c1024dc",
+      "id": "1520a356611fe1a8",
       "draft": {
         "is_relevant_notice": true,
         "is_recruitment_notice": true,
@@ -16607,9 +16635,9 @@
         "event_date": null,
         "previous_event_date": null,
         "change_reason": null,
-        "recruitment_evidence": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical)",
-        "notice_type": "vacancy_notification",
-        "post_title": "ICMR Scientist-C Recruitment 2026",
+        "recruitment_evidence": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027",
+        "notice_type": "Recruitment Advertisement",
+        "post_title": "ICMR Scientist C Recruitment 2026 Notification",
         "organisation": "Indian Council of Medical Research",
         "post_names": [
           "Scientist-C (Medical)",
@@ -16623,17 +16651,17 @@
         "application_end_date": "2027-01-04",
         "application_fee": null,
         "selection_process": null,
-        "official_notification_url": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027",
+        "official_notification_url": "https://www.icmr.gov.in/employment-opportunities",
         "application_url": null,
         "important_dates": [
-          "Application End Date: Jan 4, 2027"
+          "2027-01-04: Application end date for Scientist-C posts"
         ],
-        "summary": "The Indian Council of Medical Research has invited applications for 3 posts of Scientist-C (01 Medical and 02 Non-Medical) at the ICMR Centre for High Altitude Medicine and Public Health Research. The last date to submit applications is January 4, 2027.",
+        "summary": "The Indian Council of Medical Research (ICMR) is inviting applications for 3 posts of Scientist-C (01 Medical and 02 Non-Medical) at the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP), Keylong. Interested and eligible candidates can submit their applications on or before January 4, 2027.",
         "uncertainties": [],
         "status": "ai_draft",
         "model": "gemini-3.6-flash"
       },
-      "updated_at": "2026-12-31T10:05:50.807943+00:00"
+      "updated_at": "2026-12-31T20:12:48.877937+00:00"
     },
     "18758f95cf4e5edd479e1f089e88b9b0158e371989729fdc00838de296766a2c": {
       "id": "ad94a59736ad0911",
@@ -23874,6 +23902,273 @@
         "model": "gemini-3.6-flash"
       },
       "updated_at": "2026-12-30T20:09:58.665217+00:00"
+    },
+    "34defc4055da69287805ac86a4283b4b4bdb0ff85cadb8e6273ababa5aafc459": {
+      "id": "9913cea1e2213b5e",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "vacancy",
+        "event_evidence": "वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् (CSIR) की करियर और भर्ती सूची पृष्ठ जिसमें निदेशक और सिक्योरिटी असिस्टेंट के पदों के लिए विज्ञापन उपलब्ध हैं।",
+        "exam_name": null,
+        "cycle_label": null,
+        "related_exams": [],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "CSIR ने निदेशक (Advt No. 06/2026) और सिक्योरिटी असिस्टेंट (Advt No. 02/2026) के पदों के लिए आवेदन आमंत्रित किए हैं।",
+        "notice_type": "Recruitment Notice",
+        "post_title": "CSIR Recruitment 2026-2027 Director and Security Assistant Posts",
+        "organisation": "Council of Scientific and Industrial Research (CSIR)",
+        "post_names": [
+          "Director",
+          "Security Assistant"
+        ],
+        "advertisement_number": "06/2026, 02/2026",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": "2027-01-31",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+        "application_url": "https://www.csir.res.in/hi/career-opportunities/recruitment",
+        "important_dates": [
+          "2027-01-31 (Last Date for Director Post - Advt 06/2026)",
+          "2027-01-12 (Last Date for Security Assistant Post - Advt 02/2026)"
+        ],
+        "summary": "The Council of Scientific and Industrial Research (CSIR) has announced recruitment advertisements for Director and Security Assistant positions across various institutes. Interested applicants can submit their applications until January 12, 2027, for Security Assistant and January 31, 2027, for Director posts.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "updated_at": "2026-12-31T20:09:45.383813+00:00"
+    },
+    "3f9c156d74250fa382d3d466be6522e9fff4eccce12a50c21ccbd9f867d26a86": {
+      "id": "1e782870bef97d01",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": null,
+        "exam_name": "IBPS Ongoing Recruitments 2026-2027",
+        "cycle_label": "2026-2027",
+        "related_exams": [
+          "NABFID Officers Senior Analyst Grade Recruitment 2026-2027",
+          "OICL Administrative Officers Scale-I Recruitment 2026-2027",
+          "UIICL Assistant Recruitment 2026-2027",
+          "Canara Bank Internal Ombudsman and Chief Digital Officer Recruitment 2026-2027",
+          "RCF Officer Finance E1 Grade Recruitment 2026-2027",
+          "RCF Operator Chemical Trainee Recruitment 2026-2027",
+          "NABARD Assistant Manager Recruitment 2026-2027",
+          "IPPB Junior Associate and Assistant Manager Recruitment 2026-2027",
+          "NSEL Various Posts Recruitment 2026-2027",
+          "DPA AEE and ATM Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Organization Name Details Registration Starts From Ends On NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) 31-Dec-2026 21-Jan-2027",
+        "notice_type": "Recruitment Listing",
+        "post_title": "IBPS Ongoing Recruitment Applications December 2026",
+        "organisation": "Institute of Banking Personnel Selection",
+        "post_names": [
+          "Officers (Senior Analyst Grade)",
+          "Administrative Officers (Scale-I)",
+          "Assistant",
+          "Internal Ombudsman",
+          "Chief Digital Officer",
+          "Officer (Finance) E1 Grade",
+          "Operator (Chemical) Trainee",
+          "Assistant Manager",
+          "Junior Associate (No Scale)",
+          "AEE",
+          "ATM"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": null,
+        "application_end_date": null,
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": "https://www.ibps.in/index.php/recruitment",
+        "application_url": "https://www.ibps.in/index.php/recruitment",
+        "important_dates": [
+          "NABFID Officers Senior Analyst Grade Application Window: 31-Dec-2026 to 21-Jan-2027",
+          "OICL 596 Administrative Officers Application Window: 29-Dec-2026 to 12-Jan-2027",
+          "UIICL Assistant Application Window: 26-Dec-2026 to 14-Jan-2027",
+          "Canara Bank Posts Application Window: 24-Dec-2026 to 14-Jan-2027",
+          "RCF Officer Finance Application Window: 24-Dec-2026 to 09-Jan-2027",
+          "RCF Operator Chemical Trainee Application Window: 23-Dec-26 to 06-Jan-27",
+          "NABARD Assistant Manager Application Window: 23-Dec-26 to 11-Jan-27",
+          "IPPB Junior Associate and Assistant Manager Application Window: 21-Dec-26 to 10-Jan-27",
+          "NSEL Various Posts Application Window: 09-Dec-2026 to 08-Jan-2027"
+        ],
+        "summary": "The Institute of Banking Personnel Selection (IBPS) has updated its portal with active application links for several client organization recruitments, including NABFID Officers, OICL Administrative Officers, UIICL Assistants, and NABARD Assistant Managers. Registration deadlines for these current recruitment drives range from early to late January 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-31T20:16:01.498952+00:00"
+    },
+    "9809e276fc2ec9a1ce22454b821a2df328c79961b113b67f1e2004549ac1ddef": {
+      "id": "f9378f4bd01c85e9",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": "vacancy",
+        "event_evidence": "Commencement of online registration of application 31/12/2026 Closure of registration of application 21/01/2027",
+        "exam_name": "NaBFID Officers (Senior Analyst Grade) Recruitment 2026-27",
+        "cycle_label": "2026-27",
+        "related_exams": [
+          "NaBFID Officers (Senior Analyst Grade) Recruitment 2026-27"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Advertisement No: NaBFID/REC/SNA/2026-27/01",
+        "notice_type": "recruitment_notice",
+        "post_title": "NaBFID Senior Analyst Recruitment 2026 Applications Open",
+        "organisation": "NaBFID",
+        "post_names": [
+          "Officers (Senior Analyst Grade)"
+        ],
+        "advertisement_number": "NaBFID/REC/SNA/2026-27/01",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-31",
+        "application_end_date": "2027-01-21",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/nabsagnov26/",
+        "important_dates": [
+          "Commencement of online registration of application: 31/12/2026",
+          "Closure of registration of application: 21/01/2027",
+          "Closure for editing application details: 21/01/2027",
+          "Last date for printing application: 05/02/2027",
+          "Online Fee Payment: 31/12/2026 to 21/01/2027"
+        ],
+        "summary": "National Bank for Financing Infrastructure and Development (NaBFID) has commenced online registration for the recruitment of Officers (Senior Analyst Grade) on a regular basis. Eligible candidates can submit their online applications through the portal until January 21, 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-31T20:17:11.971005+00:00"
+    },
+    "2c1ee5730f3349f5e752210d9e1edd95381d2376b5c40c4c549e78a65f3ae347": {
+      "id": "755555205b608ac8",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": "Commencement of online registration of application 31/12/2026 Closure of registration of application 21/01/2027",
+        "exam_name": "NaBFID Officers (Senior Analyst Grade) Recruitment 2026-27",
+        "cycle_label": "2026-27",
+        "related_exams": [],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Advertisement No: NaBFID/REC/SNA/2026-27/02 Commencement of online registration of application 31/12/2026",
+        "notice_type": "vacancy",
+        "post_title": "NaBFID Officers (Senior Analyst Grade) Recruitment 2026-27",
+        "organisation": "National Bank for Financing Infrastructure and Development",
+        "post_names": [
+          "Officers (Senior Analyst Grade)"
+        ],
+        "advertisement_number": "NaBFID/REC/SNA/2026-27/02",
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-31",
+        "application_end_date": "2027-01-21",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/naboftnov26/",
+        "important_dates": [
+          "Commencement of online registration of application: 2026-12-31",
+          "Closure of registration of application: 2027-01-21",
+          "Closure for editing application details: 2027-01-21",
+          "Last date for printing application: 2027-02-05",
+          "Online Fee Payment: 2026-12-31 to 2027-01-21"
+        ],
+        "summary": "NaBFID has opened online registrations for the recruitment of Officers (Senior Analyst Grade) on a fixed-term contract basis under Advertisement No. NaBFID/REC/SNA/2026-27/02. Eligible candidates can submit their applications online starting December 31, 2026, until the deadline on January 21, 2027.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-31T20:18:28.046135+00:00"
+    },
+    "04c9d5da948d6c8cff545fedbe93c13f2784ecb43f51fa39ee5956c4c126468c": {
+      "id": "96b14bb09bad6e6d",
+      "draft": {
+        "is_relevant_notice": true,
+        "is_recruitment_notice": true,
+        "post_category": "vacancy",
+        "event_type": null,
+        "event_evidence": "Commencement of online registration of application 26/12/2026 Closure of registration of application 14/01/2027",
+        "exam_name": "UIICL Assistant Recruitment 2026",
+        "cycle_label": "2026",
+        "related_exams": [
+          "UIICL Assistant Recruitment 2026"
+        ],
+        "result_url": null,
+        "result_declared": false,
+        "related_notice": null,
+        "event_date": null,
+        "previous_event_date": null,
+        "change_reason": null,
+        "recruitment_evidence": "Recruitment of Assistant Commencement of online registration of application 26/12/2026 Closure of registration of application 14/01/2027",
+        "notice_type": "Recruitment Notice",
+        "post_title": "UIICL Assistant Recruitment 2026 Online Application",
+        "organisation": "United India Insurance Company Limited",
+        "post_names": [
+          "Assistant"
+        ],
+        "advertisement_number": null,
+        "vacancy_count": null,
+        "qualification": null,
+        "age_limit": null,
+        "application_start_date": "2026-12-26",
+        "application_end_date": "2027-01-14",
+        "application_fee": null,
+        "selection_process": null,
+        "official_notification_url": null,
+        "application_url": "https://ibpsreg.ibps.in/uiiclajul26/",
+        "important_dates": [
+          "Commencement of online registration: 26/12/2026",
+          "Closure of online registration: 14/01/2027",
+          "Closure for editing application details: 14/01/2027",
+          "Last date for printing application: 29/01/2027",
+          "Online Fee Payment: 26/12/2026 to 14/01/2027"
+        ],
+        "summary": "United India Insurance Company Limited has opened the online application process for the recruitment of Assistants. Interested candidates can register and complete their online applications on the IBPS portal.",
+        "uncertainties": [],
+        "status": "ai_draft",
+        "model": "gemini-3.6-flash"
+      },
+      "updated_at": "2026-12-31T20:19:37.823610+00:00"
     }
   }
 }
