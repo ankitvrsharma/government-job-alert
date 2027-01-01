@@ -48377,5 +48377,67 @@
       "status": "ai_draft",
       "model": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "4e8820882a239379",
+    "detected_at_utc": "2027-01-01T10:27:01.047847+00:00",
+    "source_name": "IBPS",
+    "source_page": "https://www.ibps.in/",
+    "candidate_title": "Careers",
+    "candidate_url": "https://www.ibps.in/index.php/careers/",
+    "document_sha256": "b1c268f1b4975be4122e89e572204446b1914fcabad867c0e4b9e2d340df59bc",
+    "local_pdf": null,
+    "local_attachment": null,
+    "attachment_sha256": null,
+    "attachment_mime_type": null,
+    "attachment_source_url": null,
+    "review_status": "pending_review",
+    "human_verified": false,
+    "post_type": "new",
+    "previous_post_id": null,
+    "change_summary": [],
+    "ai_draft": {
+      "is_relevant_notice": true,
+      "is_recruitment_notice": true,
+      "post_category": "vacancy",
+      "event_type": null,
+      "event_evidence": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis, and appointment of Executive Secretary to Director & Chief Hindi Officer on Fixed-term Full-time Contract basis published on 01 Jan 2027.",
+      "exam_name": "IBPS Various Posts Recruitment 2027",
+      "cycle_label": "2027",
+      "related_exams": [],
+      "result_url": null,
+      "result_declared": false,
+      "related_notice": null,
+      "event_date": "2027-01-01",
+      "previous_event_date": null,
+      "change_reason": null,
+      "recruitment_evidence": "IBPS published advertisements and online application links for recruitment of Professor, Deputy Manager - AI Application Developer, Executive Secretary to Director, and Chief Hindi Officer on 01 Jan 2027.",
+      "notice_type": "Recruitment Advertisement",
+      "post_title": "IBPS Various Posts Recruitment 2027 Notification Released",
+      "organisation": "Institute of Banking Personnel Selection",
+      "post_names": [
+        "Professor",
+        "Deputy Manager - AI Application Developer",
+        "Executive Secretary to Director",
+        "Chief Hindi Officer"
+      ],
+      "advertisement_number": null,
+      "vacancy_count": null,
+      "qualification": null,
+      "age_limit": null,
+      "application_start_date": "2027-01-01",
+      "application_end_date": null,
+      "application_fee": null,
+      "selection_process": null,
+      "official_notification_url": "https://www.ibps.in/index.php/careers/",
+      "application_url": "https://www.ibps.in/index.php/careers/",
+      "important_dates": [
+        "2027-01-01: Application start date / Advertisement release"
+      ],
+      "summary": "The Institute of Banking Personnel Selection (IBPS) has invited online applications for recruitment to various positions, including Professor, Deputy Manager (AI Application Developer), Executive Secretary to Director, and Chief Hindi Officer. Candidates can view official advertisements and submit online applications through the IBPS careers portal.",
+      "uncertainties": [],
+      "status": "ai_draft",
+      "model": "gemini-3.6-flash"
+    }
   }
 ]
