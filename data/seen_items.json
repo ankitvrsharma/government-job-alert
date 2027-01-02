@@ -516,7 +516,8 @@
     "https://jpsc.gov.in/exam_files.php?id=13039",
     "https://jpsc.gov.in/exam_files.php?id=13038",
     "https://jpsc.gov.in/exam_files.php?id=13037",
-    "https://jpsc.gov.in/exam_files.php?id=13036"
+    "https://jpsc.gov.in/exam_files.php?id=13036",
+    "https://www.rbi.org.in/press-releases/processing-applications-received-under-citizens-charter-status-december-31-2026-645803"
   ],
   "hashes": [
     "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
@@ -2144,10 +2145,17 @@
     "075f02be3eb9ec531a46fe0c68ab1db415cfc90877f605f7cd11bbcdca790160",
     "8fabdaffc95840b888e3ec71401646ea7f201ab8ada4444cbc7405e7814990bf",
     "98726ef0680a47561c44a1cb83c8e492f964978aa2d118e1d7ca4a6384c513fa",
-    "69844c637a20233666a4ae9c817f850b1a59c615830ef74dda720675f678eabc"
+    "69844c637a20233666a4ae9c817f850b1a59c615830ef74dda720675f678eabc",
+    "3b2501faa19e12d515eebaba6ef67f8531ce5e9c904ec66efce6d05230302b4a",
+    "94764e5375c86ad5a3e9783967d77efd0b51ea0d048532545818a7ab17661ead",
+    "60d1fe4596f8bf96db9561116838cc0f95f5b5d4498f5607b82772dc05e260cb",
+    "5a22c0f9342bd43cec3fd00146f25dac7149627b43ebfb420eae61b5720abfcb",
+    "4ac58bfb7f3bd92ed5fa215ce603e616fbc6012c9b75b3b58e895f89daa8be7a",
+    "12daebde4b983d0b12a32485a466fa19057207626157efd5a473a0864aca91af",
+    "36967ab34c04fcb1846ac64227ba68fc31dcabd83d45cfef1e171e557ec9d98f"
   ],
   "snapshots": {
-    "https://nta.ac.in": "d10c5f88ad6b795bfcb0fbfe4ef1b87139cca40d0b26da4efc676e11e1adfbc9",
+    "https://nta.ac.in": "3b2501faa19e12d515eebaba6ef67f8531ce5e9c904ec66efce6d05230302b4a",
     "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf": "8f66c1f0e5920930a54f812e71e43e8febd7326e525cc472cd38d825be1f061e",
     "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf": "6dc3b0379b42a405aa8f3bab63851ac718d392ec049732eb60088e52b4128a19",
     "https://nta.ac.in/Download/Notice/Notice_20261028220547.pdf": "d24733397846ca61d0ef44f7ab3eda31f09851b48e9a661d95953f37561b53c3",
@@ -2295,14 +2303,14 @@
     "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf": "a0f63b883aa14f937f5c0c3303f67d7e57076fb806738e126b04b7d63eb91be0",
     "https://ncs.gov.in/careerSchemes": "c460f5d2542207225d423c1b87a76e78e32f1bd35f3f54f6d6b81257e7f1ba4d",
     "https://employmentnews.gov.in/NewEmp/Home.aspx": "b6e4de828683ab7919ced21536bb0c12ad765e82197d641a34e5ee38d9160d1b",
-    "https://www.csir.res.in/hi/career-opportunities/recruitment": "fa2808630b1d05d7c9076e6ba95212a2a56c49725320fa530a56f94e39183479",
+    "https://www.csir.res.in/hi/career-opportunities/recruitment": "94764e5375c86ad5a3e9783967d77efd0b51ea0d048532545818a7ab17661ead",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-taikaedaiela-yauunaita-nai-dailalai-maen-0": "db571728c51e710e046e3b779fd99f229859db2a9efecaa5a1826fa5cab7819d",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/vaijanaapana-sankhayaa-tkdl082026-saovaa-raigapaa-kae-sandarabha": "11760f42e57b3b77b7ed749b771b22f22ed46345c07cc989bad98a38de66ac73",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/paraojaekata-karamaiyaon-kai-naiyaukatai-kae-laie-vaoka-ina": "c1b2ea1dca08ca193b28f26f45ce9d9c31183c7db2bbb82144c3d19b2c2bc0fd",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-kaendaraiya-kaanca-evan-sairaemaika-anausandhaana": "c1fb3a9037ddfde8877eab8fa8c2fb98c79d1001cd7350dbffb3d6160f164efa",
     "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-naesanala-kaemaikala-laebaoraetarai-saiesaaiara": "aa6e80d5472c64f4d1e1c54e744d80edd0813208b8604f62a945119ac3ca631a",
-    "https://www.csir.res.in/hi/career-opportunities": "d33284b93cca37a95b2accc3c272fe32264d3ec136cb7e2c453b5056a17df4f4",
-    "https://www.csir.res.in/hi/notification": "7de0a609f1e3ada6d2432983f63af1f47eb916c34e9975f76cbe28a40667dd65",
+    "https://www.csir.res.in/hi/career-opportunities": "60d1fe4596f8bf96db9561116838cc0f95f5b5d4498f5607b82772dc05e260cb",
+    "https://www.csir.res.in/hi/notification": "5a22c0f9342bd43cec3fd00146f25dac7149627b43ebfb420eae61b5720abfcb",
     "https://www.csir.res.in/sites/default/files/2023-08/CSIR-GIGW-2023-1.pdf": "944e9aa0968279286dfcd7d773394e3eb449e3b137300b13699e06088f9fb9b2",
     "https://www.icmr.gov.in/employment-opportunities": "b102cbf0c69b95ca2af4dff1b98ef644cc9a0cf467e824bdf9a47f86c0b86bb2",
     "https://www.icmr.gov.in/career-results": "a4162288bf47b17aa0301f24bfd8e15470132d4f8d770a610697323e606992e6",
@@ -2644,11 +2652,11 @@
     "https://www.rbi.org.in/press-releases/result-underwriting-auction-conducted-january-01-2027-645760": "d06f73284fc6b3da4081bef01a86767f0cc88375a110368648b65bb78a467447",
     "https://www.rbi.org.in/notifications/centralized-digital-repository-legacy-fc-gpr-filings-firms-portal-645726": "bbdb8a5035de69bf250753376382ad489ac1c87a14436427fe01c40bab0c0ac2",
     "https://www.icmr.gov.in/icmrobject/uploads/Call/1798810019_eoi_dhr-icmrhealthinnovationimmersionprogramme_01-01-2027.pdf": "a895d0b9dffcf76daba44d3b6d6dd95044af26b3690ab5f70594d660c4326841",
-    "https://www.rbi.org.in/press-releases/indicative-calendar-market-borrowings-state-governments-union-territories-quarter-january-march-2027-645794": "aa30bbf5958e23258237eecb1e73a7ddd15adbbfa589242e59ce138e08a7aafe",
+    "https://www.rbi.org.in/press-releases/indicative-calendar-market-borrowings-state-governments-union-territories-quarter-january-march-2027-645794": "4ac58bfb7f3bd92ed5fa215ce603e616fbc6012c9b75b3b58e895f89daa8be7a",
     "https://www.rbi.org.in/press-releases/indicative-calendar-market-borrowings-state-governments-union-territories-quarter-january-march-2027-645793": "ade375ba3efb090415213c1aa7da86c271dd4e4b974423cafad79c1bebabc5fe",
     "https://www.rbi.org.in/press-releases/calendar-auction-government-india-treasury-bills-645787": "52e1391227ce4f1a483dd596880b344c9b5b378088649e564a0aa4ab3fdb3f9e",
     "https://www.rbi.org.in/press-releases/calendar-auction-government-india-treasury-bills-645795": "91203ed4d36feece790df769d62e0a8ee21bcdf3e1cda5db803499c471c826e4",
-    "https://www.rbi.org.in/press-releases/government-stock-full-auction-results-645782": "89a2c9b0c9bbbc81beff1719729a96482ff4b6b41e1122540f8fb8a244229691",
+    "https://www.rbi.org.in/press-releases/government-stock-full-auction-results-645782": "36967ab34c04fcb1846ac64227ba68fc31dcabd83d45cfef1e171e557ec9d98f",
     "https://www.rbi.org.in/press-releases/government-stock-auction-results-cut-645790": "c9cdc869343c3cca2c81aed1c1d237eaa4cf2250c76f19f898e28a74f054f61e",
     "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf": "854813d48a0d26f5ede17d0c510c51ecccf42a9dff25d87f78e6c81b57b7fc60",
     "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf": "2ae7630a524ae755404486edfc57391d65537c4e11ed5d9fe7582683bba0f6ab",
@@ -2660,7 +2668,8 @@
     "https://jpsc.gov.in/exam_files.php?id=13039": "075f02be3eb9ec531a46fe0c68ab1db415cfc90877f605f7cd11bbcdca790160",
     "https://jpsc.gov.in/exam_files.php?id=13038": "8fabdaffc95840b888e3ec71401646ea7f201ab8ada4444cbc7405e7814990bf",
     "https://jpsc.gov.in/exam_files.php?id=13037": "98726ef0680a47561c44a1cb83c8e492f964978aa2d118e1d7ca4a6384c513fa",
-    "https://jpsc.gov.in/exam_files.php?id=13036": "69844c637a20233666a4ae9c817f850b1a59c615830ef74dda720675f678eabc"
+    "https://jpsc.gov.in/exam_files.php?id=13036": "69844c637a20233666a4ae9c817f850b1a59c615830ef74dda720675f678eabc",
+    "https://www.rbi.org.in/press-releases/processing-applications-received-under-citizens-charter-status-december-31-2026-645803": "12daebde4b983d0b12a32485a466fa19057207626157efd5a473a0864aca91af"
   },
   "notice_registry": {
     "1e4ef913cd26c0f83abbe37e8676ef3119c9ba19a36e259397461ea39b5872f6": {
